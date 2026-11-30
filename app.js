@@ -2,6 +2,7 @@ import {
   nextIndex, itemStatus, urgency, openNow, redItems, itemChapter, missionIndexById,
   defaultState, sanitizeState, safeHttpsUrl, mapTarget, spotLink, spotCategoryLink,
   moneyPlan, goalMatch, encodeShare, decodeShare, FAMILY_SAVINGS_CAP, sideChapter, sideUnlocked,
+  matchesQuery, similarMissions,
 } from './logic.js';
 import { icon } from './icons.js';
 import { scene, sceneFor, missionArt, SCENE_NAMES } from './art.js';
@@ -496,7 +497,15 @@ function showAhead(next) {
     h('div', { class: 'list', style: 'margin-top:16px' }, upcoming.map((m) => h('button', { class: 'li', onclick: () => { closeSheet(); playingNow(m); } },
       h('div', { class: 'thumb' }, thumbImg(m)),
       h('div', { class: 'main' }, h('div', { class: 't' }, mName(m)), h('div', { class: 'sub' }, [chapterLabel(m.chapter), m.step ? 'Story-Aufgabe' : null].filter(Boolean).join(' · '))),
-      h('div', { class: 'trail' }, icon('play', 16)))))));
+      h('div', { class: 'trail' }, icon('play', 16))))),
+    h('button', { class: 'link-btn', style: 'margin-top:14px', onclick: () => { closeSheet(); findMission(); } }, icon('search', 16), 'Nicht dabei? Mission suchen')));
+}
+
+/** Springt zur Story-Suche – sie findet Story- und Nebenmissionen. */
+function findMission() {
+  storyQuery = '';
+  goTab('story');
+  requestAnimationFrame(() => document.getElementById('sq')?.focus());
 }
 
 /* ---------- Reiter: Story ---------- */
@@ -508,12 +517,9 @@ function viewStory() {
   page.append(h('div', { class: 'lead' }, h('h1', { class: 'page-title' }, 'Story'),
     h('div', { class: 'lead-meta' }, `${played} von ${missions.length} gespielt`),
     progressBar('geschafft')));
-  page.append(searchBox('Mission suchen (deutsch oder englisch)', storyQuery, (v) => { storyQuery = v; }, 'sq'));
-  const q = norm(storyQuery);
-  if (q) {
-    const hits = missions.filter((m) => norm(`${m.nameDe} ${m.name} ${m.id}`).includes(q));
-    page.append(sectionH('Treffer', hits.length));
-    page.append(hits.length ? h('div', { class: 'list' }, hits.map((m) => missionRow(m, next, { searched: true }))) : emptyCard('Keine Mission gefunden.'));
+  page.append(searchBox('Mission suchen – Name aus dem Spiel', storyQuery, (v) => { storyQuery = v; }, 'sq'));
+  if (norm(storyQuery)) {
+    page.append(...missionSearch(storyQuery, 'story'));
     return page;
   }
   const cur = curChapter();
@@ -564,6 +570,7 @@ function showMission(m) {
     h('div', { class: 'eyebrow', style: 'text-shadow:none' }, [chapterLabel(m.chapter), `${m.step ? 'Story-Aufgabe' : 'Mission'} ${m.order}`].join(' · ')),
     h('h2', {}, mName(m)),
     mAlt(m) && h('div', { class: 'en' }, `Englisch: ${mAlt(m)}`),
+    m.aka?.length > 0 && h('div', { class: 'en' }, `Auch: ${m.aka.join(' · ')}`),
     m.desc && h('p', {}, m.desc),
     m.pointOfNoReturn && h('div', { class: 'notice danger', style: 'margin-top:16px' }, h('span', { class: 'ic' }, icon('triangle-alert', 20)),
       h('div', {}, h('div', { class: 'nt' }, 'Point of no Return'), h('div', { class: 'nb' }, m.ponrNote || 'Danach geht einiges verloren.'))),
@@ -589,11 +596,10 @@ function viewSide() {
   page.append(searchBox('Nebenmission oder Person suchen', sideQuery, (v) => { sideQuery = v; }, 'nq'));
   page.append(h('div', { class: 'seg', role: 'group', 'aria-label': 'Filter' }, SIDE_FILTERS.map(([v, t]) =>
     h('button', { 'aria-pressed': String(sideFilter === v), onclick: () => { sideFilter = v; render(); } }, t))));
-  const q = norm(sideQuery);
-  const list = sideMissions.filter((x) => (sideFilter === 'all' || sideFilter === 'open' || x.kind === sideFilter)
-    && (sideFilter !== 'open' || !sideDone(x)) && (!q || norm(`${x.nameDe} ${x.name} ${x.giver || ''}`).includes(q)));
+  const passes = (x) => (sideFilter === 'all' || sideFilter === 'open' || x.kind === sideFilter) && (sideFilter !== 'open' || !sideDone(x));
+  if (norm(sideQuery)) { page.append(...missionSearch(sideQuery, 'side', passes)); return page; }
+  const list = sideMissions.filter(passes);
   if (!list.length) { page.append(emptyCard(sideMissions.length ? 'Keine Nebenmission gefunden.' : 'Nebenmissionen konnten nicht geladen werden.')); return page; }
-  if (q) { page.append(sectionH('Treffer', list.length), h('div', { class: 'list' }, list.map((x) => sideRow(x, true)))); return page; }
   const cur = curChapter();
   const chap = (x) => sideChapter(x, missions) ?? 99;
   const groups = new Map();
@@ -652,6 +658,7 @@ function showSide(x) {
     h('div', { class: 'eyebrow', style: 'text-shadow:none' }, [KIND_LABEL[x.kind], c != null ? chapterLabel(c) : null].filter(Boolean).join(' · ')),
     h('h2', {}, x.nameDe),
     x.name !== x.nameDe && h('div', { class: 'en' }, `Englisch: ${x.name}`),
+    x.aka?.length > 0 && h('div', { class: 'en' }, `Auch: ${x.aka.join(' · ')}`),
     x.description && h('p', {}, x.description),
     h('div', { class: 'kv' },
       x.giver && h('div', {}, icon('users', 18), `Auftraggeber: ${x.giver}`),
@@ -660,6 +667,41 @@ function showSide(x) {
     h('div', { class: 'btn-row' },
       h('button', { class: `btn ${done ? '' : 'btn-primary'}`, onclick: () => { closeSheet(); toggleSide(x); } }, icon(done ? 'rotate-ccw' : 'check', 18), done ? 'Doch nicht erledigt' : 'Erledigt')),
     link && h('div', { class: 'sources' }, h('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, 'Komplettlösung auf GTABase'))));
+}
+
+/* ---------- Suche über alle Missionen ---------- */
+
+/**
+ * Sucht in Story und Nebenmissionen zugleich – auch unter anderen Namen (Spiel, GTABase, englisch)
+ * und mit Tippfehlern. Was im anderen Reiter steht, wird mit angezeigt, damit nichts „fehlt“.
+ */
+function missionSearch(query, primary, sidePasses = () => true) {
+  const next = nextIdx();
+  const story = missions.filter((m) => matchesQuery(m, query));
+  const side = sideMissions.filter((x) => sidePasses(x) && matchesQuery(x, query));
+  const storyBlock = story.length ? [sectionH(primary === 'story' ? 'Story' : 'In der Story', story.length), h('div', { class: 'list' }, story.map((m) => missionRow(m, next, { searched: true })))] : [];
+  const sideBlock = side.length ? [sectionH(primary === 'side' ? 'Nebenmissionen' : 'Bei den Nebenmissionen', side.length), h('div', { class: 'list' }, side.map((x) => sideRow(x, true)))] : [];
+  if (story.length || side.length) return primary === 'side' ? [...sideBlock, ...storyBlock] : [...storyBlock, ...sideBlock];
+  const near = similarMissions(query, [...missions, ...sideMissions]);
+  return [
+    ...(near.length ? [sectionH('Meintest du?'), h('div', { class: 'list' }, near.map((x) => (x.kind ? sideRow(x, true) : missionRow(x, next, { searched: true }))))] : []),
+    notFoundHelp(),
+  ];
+}
+
+function notFoundHelp() {
+  return h('div', { class: 'notice info', style: 'margin-top:16px' }, h('span', { class: 'ic' }, icon('circle-help', 20)),
+    h('div', {},
+      h('div', { class: 'nt' }, 'Mission nicht gefunden?'),
+      h('div', { class: 'nb' }, 'Gib nur ein Wort aus dem Titel ein, den Namen der Person (z. B. „Yasmani“) oder den englischen Titel. Die Suche findet Story- und Nebenmissionen.'),
+      h('div', { class: 'nb' }, h('button', { class: 'link-btn', onclick: showProgressHelp }, icon('gamepad-2', 16), 'Wo sehe ich im Spiel, was ich geschafft habe?'))));
+}
+
+/** Wo das Spiel selbst den Fortschritt zeigt – Inhalt aus der Recherche (Stand siehe README). */
+function showProgressHelp() {
+  openSheet(h('div', { class: 'sheet-body no-art' },
+    h('h2', {}, 'Fortschritt im Spiel finden'),
+    h('p', {}, 'Wird ergänzt.')));
 }
 
 /* ---------- Reiter: Fundorte ---------- */
@@ -1032,6 +1074,13 @@ function viewMore() {
     nav('piggy-bank', 'Geld-Rechner', 'Geld vor dem Ende von Kapitel 1 retten', 'money'),
     nav('share-2', 'Auf anderes Gerät übertragen', 'Link oder QR-Code', 'share'),
     nav('download', 'Sicherung', 'Exportieren und importieren', 'backup')));
+  page.append(sectionH('Hilfe'), h('div', { class: 'list' },
+    h('button', { class: 'li', onclick: showProgressHelp }, h('span', { class: 'lead-ic' }, icon('gamepad-2', 18)),
+      h('div', { class: 'main' }, h('div', { class: 't' }, 'Fortschritt im Spiel finden'), h('div', { class: 'sub' }, 'Wo GTA 6 zeigt, was du geschafft hast')),
+      h('div', { class: 'trail' }, icon('chevron-right', 18))),
+    h('button', { class: 'li', onclick: findMission }, h('span', { class: 'lead-ic' }, icon('search', 18)),
+      h('div', { class: 'main' }, h('div', { class: 't' }, 'Mission suchen'), h('div', { class: 'sub' }, 'Story und Nebenmissionen, auch unter anderen Namen')),
+      h('div', { class: 'trail' }, icon('chevron-right', 18)))));
   const sw = h('button', { class: 'switch', role: 'switch', 'aria-checked': String(spoiler()), 'aria-label': 'Spoiler-Schutz',
     onclick: () => save({ ...state, settings: { ...state.settings, spoilerProtection: !spoiler() } }) });
   page.append(sectionH('Einstellungen'), h('div', { class: 'list' },

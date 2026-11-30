@@ -5,6 +5,7 @@ import {
   nextIndex, urgency, openNow, redItems, itemStatus, defaultState,
   sanitizeState, safeHttpsUrl, nextPonrIndex, missionIndexById, itemChapter, mapTarget,
   moneyPlan, goalMatch, encodeShare, decodeShare, encodeFound, decodeFound, spotFlags, spotLink,
+  matchesQuery, similarMissions, normText,
 } from '../logic.js';
 
 const missions = JSON.parse(readFileSync(new URL('../data/missions.json', import.meta.url)));
@@ -243,4 +244,20 @@ test('Fundorte: gefunden-Liste übersteht Link/QR und Import, Müll wird verworf
   const s = { ...stateAt('girls-trip'), found };
   assert.deepEqual(decodeShare(encodeShare(s), missions).found, found);
   assert.deepEqual(decodeFound({ '../x': 'AAAA', ok: 12 }), {});
+});
+
+test('Missionssuche: Wörter in beliebiger Reihenfolge, andere Namen, Tippfehler', () => {
+  const side = JSON.parse(readFileSync(new URL('../data/sidemissions.json', import.meta.url)));
+  const all = [...missions, ...side];
+  const find = (q) => all.filter((x) => matchesQuery(x, q)).map((x) => x.id);
+  assert.equal(normText('Mädels-Trip!'), 'madels trip');
+  assert.equal(normText('Straße'), 'strasse');
+  assert.ok(find('girls trip').includes('girls-trip'));
+  assert.ok(find('party eddie').includes('attend-eddie-acostas-party'));
+  assert.ok(find('yasmani').length >= 3, 'Auftraggeber/Name');
+  assert.ok(find('shirley').includes('get-shirleys-rum'));
+  assert.deepEqual(find(''), []);
+  assert.ok(matchesQuery({ id: 'x', name: 'X', nameDe: 'Y', aka: ['Mädelstrip'] }, 'madelstrip'), 'aka');
+  assert.equal(similarMissions('Mädelstrip', all)[0].id, 'girls-trip');
+  assert.deepEqual(similarMissions('dive', all), [], 'kurze Wörter ohne Zufallstreffer');
 });

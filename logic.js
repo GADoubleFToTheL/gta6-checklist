@@ -312,3 +312,52 @@ export function decodeFound(f) {
   }
   return out;
 }
+
+/* ---------- Suche über Missionen ---------- */
+
+/** Kleinbuchstaben, ohne Akzente/Umlaut-Punkte und Satzzeichen – „Mädels-Trip!“ → „madels trip“. */
+export const normText = (t) => String(t || '').toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+
+/** Alle Namen, unter denen man eine Mission sucht: deutsch, englisch, frühere Namen, Auftraggeber. */
+export const missionNames = (x) => [x.nameDe, x.name, ...(x.aka || [])].filter(Boolean);
+
+/** Trifft, wenn jedes Suchwort irgendwo vorkommt – oder der Suchtext ohne Leerzeichen im Namen steckt. */
+export function matchesQuery(x, query) {
+  const words = normText(query).split(' ').filter(Boolean);
+  if (!words.length) return false;
+  const hay = normText([...missionNames(x), x.giver, x.id && x.id.replace(/-/g, ' ')].join(' '));
+  return words.every((w) => hay.includes(w)) || hay.replace(/ /g, '').includes(words.join(''));
+}
+
+const trigrams = (s) => {
+  const p = `  ${s} `;
+  const g = new Set();
+  for (let i = 0; i < p.length - 2; i++) g.add(p.slice(i, i + 3));
+  return g;
+};
+const dice = (a, b) => {
+  let n = 0;
+  for (const g of a) if (b.has(g)) n++;
+  return (2 * n) / (a.size + b.size || 1);
+};
+
+/** Ähnlich klingende Missionen für Tippfehler oder abweichende Übersetzungen („Mädelstrip“ → „Mädelsausflug“). */
+export function similarMissions(query, list, max = 5) {
+  const q = normText(query).replace(/ /g, '');
+  if (q.length < 4) return [];
+  const qg = trigrams(q);
+  const score = (name) => {
+    const t = normText(name).replace(/ /g, '');
+    const whole = dice(qg, trigrams(t));
+    // Teilstück: „kartell“ findet „Der Kartellraub“ – erst ab 6 Zeichen, sonst zu viele Zufallstreffer
+    let part = 0;
+    if (q.length >= 6) for (let i = 0; i + q.length <= t.length; i++) part = Math.max(part, dice(qg, trigrams(t.slice(i, i + q.length))));
+    return Math.max(whole >= 0.4 ? whole : 0, part >= 0.5 ? part * 0.9 : 0);
+  };
+  return list
+    .map((x) => ({ x, s: Math.max(...missionNames(x).map(score)) }))
+    .filter((r) => r.s > 0)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, max)
+    .map((r) => r.x);
+}
