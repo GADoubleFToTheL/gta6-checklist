@@ -9,10 +9,12 @@ Statisch (HTML/CSS/JS, kein Build, keine Laufzeit-Abhängigkeiten). Fortschritt 
 | Reiter | Inhalt |
 | --- | --- |
 | **Jetzt** | Nächste Mission mit Bild und Kurzbeschreibung, „Mission gespielt – weiter“, „Im Spiel schon weiter?“, Aufgaben, die vorher erledigt sein müssen, Warnungen vor Points of no Return |
-| **Story** | Alle 109 Story-Einträge nach Kapiteln (inkl. kleiner Story-Aufgaben), Suche deutsch/englisch, eigene Seite je Mission mit „Spiele ich gerade“ |
-| **Neben** | 74 Nebenmissionen (optional, Fremde & Freaks) nach Kapitel, Filter, Suche |
+| **Story** | Alle 109 Story-Einträge nach Kapiteln (inkl. kleiner Story-Aufgaben), eigene Seite je Mission mit „Spiele ich gerade“ |
+| **Neben** | 89 Nebenmissionen (optional, Fremde & Freaks) nach Kapitel, Filter |
 | **Fundorte** | Alle Orte der GTABase-Karte (über 6.500), filterbar nach Gebiet (Geheimnisse, einzigartige Waffen, besondere Fahrzeuge, Sammelobjekte, Karten, Aktivitäten …) nach Art gruppiert, mit Filter, Suche, Abhaken und Direktlink auf den Marker der Live-Karte |
-| **Mehr** | Alle Aufgaben, Trophäen & 100 %, Geld-Rechner, Übertragen, Sicherung, Spoiler-Schutz |
+| **Mehr** | Alle Aufgaben, Trophäen & 100 %, Geld-Rechner, Übertragen, Sicherung, Spoiler-Schutz, Hilfe „Fortschritt im Spiel finden“ (wo GTA 6 erledigte Missionen zeigt) |
+
+Missionssuche (Story und Neben): sucht immer in beiden Listen und findet Titel aus dem Spiel, Texte von der Karte (z. B. „Lucias Freilassung“), alte App- und GTABase-Namen, englische Titel und Auftraggeber – Wörter in beliebiger Reihenfolge, mit Tippfehler-Vorschlägen („Meintest du?“). Findet sie nichts, erklärt ein Hinweis, warum eine Mission fehlen kann.
 
 Spoiler-Schutz: Alles nach der aktuellen Mission ist ausgeblendet („Noch 11 Missionen in diesem Kapitel – anzeigen“).
 
@@ -50,8 +52,8 @@ Vorschaubilder werden beim ersten Anzeigen aus dem SVG in kleine PNGs umgerechne
 
 ## Daten
 
-- `data/missions.json` – Story in GTABase-Reihenfolge: `id`, `name` (englisch), `nameDe`, `chapter`, `character`, `order`, `step` (kleine Story-Aufgabe), `pointOfNoReturn`, `ponrNote`, `desc` (deutsche Kurzbeschreibung, spoilerarm), `art`
-- `data/sidemissions.json` – Nebenmissionen: `id`, `name`, `nameDe`, `kind` (`optional` | `stranger`), `giver`, `chapter`, `after` (Story-Mission, nach der sie erscheint), `missable`, `description`, `url`, `item` (verknüpfte Aufgabe), `art`
+- `data/missions.json` – Story in GTABase-Reihenfolge: `id`, `name` (englisch), `nameDe` (Titel im deutschen Spiel), `aka` (andere Namen für die Suche, optional), `chapter`, `character`, `order`, `step` (kleine Story-Aufgabe), `pointOfNoReturn`, `ponrNote`, `desc` (deutsche Kurzbeschreibung, spoilerarm), `art`
+- `data/sidemissions.json` – Nebenmissionen: `id`, `name`, `nameDe`, `aka`, `kind` (`optional` | `stranger`), `giver`, `chapter`, `after` (Story-Mission, nach der sie erscheint), `missable`, `description`, `url`, `item` (verknüpfte Aufgabe), `art`
 - `data/items.json` – Aufgaben/Missables: `id`, `title`, `category`, `description`, `availableFrom`, `lostAt` (`{mission, when: "start"|"end"}`), `importance`, `trophy`, `completion100` (`true`/`false`/`"umstritten"`), `confidence`, `note`, `location`, `gtabaseUrl` (Marker-Link `https://www.gtabase.com/de/gta-6/karte/#<marker-id>`), `mapFeature`, `sources`
 - `data/chapters.json` – Kapitelnamen
 - `data/spots.json` – Fundorte: Gruppen, Gebiete (`regions`), Ortsnamen (`places`) und Kategorien mit Einträgen `[markerId, name, gebiet, ort (-1 = keiner), foto (1/0), typ (-1 = keiner)]`; `types` enthält Name und grobe Art (z. B. „Revolver“/„Revolver“ oder „Sportwagen“/„Auto“). Der Typ von Waffen und Fahrzeugen wird über die GTABase-Datenbanken (Waffen- bzw. Fahrzeugklasse) zugeordnet, Revolver anhand des realen Vorbilds, sonst über Stichwörter. Erzeugt mit `node tools/fetch-spots.cjs` (Playwright) aus der GTABase-Karte: Gebiete werden aus deren Landkreis-Grenzen bestimmt (Mariana County geteilt in Leonida Keys und Grassrivers), der Ort ist der nächste Ortsname im Umkreis. Übernommen werden nur ID, Name, Kategorie, Gebiet/Ort und ob es ein Foto gibt – Beschreibungen und Fotos bleiben auf GTABase (deren Bilder dürfen nicht eingebettet werden). Link: `https://www.gtabase.com/de/gta-6/karte/#<markerId>`. Gefundene Orte stehen im Fortschritt unter `found` und werden im Teilen-Link als Bitfeld je ID-Präfix übertragen.
@@ -60,10 +62,12 @@ Vorschaubilder werden beim ersten Anzeigen aus dem SVG in kleine PNGs umgerechne
 
 Semantik: Eine Aufgabe ist sichtbar, sobald `availableFrom` gespielt ist, und muss erledigt sein, bevor die Mission aus `lostAt` startet bzw. endet. Rot markiert = geht mit der nächsten Mission verloren, lila = geht bis zum nächsten Point of no Return verloren.
 
-## Datenstand & Lücken (Stand 25.11.2026)
+## Datenstand & Lücken (Stand 01.12.2026)
 
-- Story-Reihenfolge, deutsche Titel und Nebenmissionen nach GTABase (Missionslog). Deutsche Titel sind dort teils maschinell übersetzt; offensichtliche Fehlübersetzungen sind korrigiert.
-- Points of no Return: Touristenfalle (Kap. 1), Auschecken (Kap. 2), Sonnenuntergang (Kap. 4), Unerledigte Angelegenheiten (Kap. 5, laut GTABase).
+- Story-Reihenfolge und Nebenmissionen nach GTABase (Missionslog, Abgleich 30.11.2026: 15 fehlende Fremde & Freaks ergänzt, „Steal the Zorrusso for Randy“ heißt jetzt „Clonin' Keys, Makin' Gs“).
+- Deutsche Titel: wie im deutschen Spiel, belegt durch deutsche Let's Plays (Spieltitel in den Videotiteln) und deutsche Guides (GIGA, EtalonGame, GameStar, Red Bull). Die früheren, teils maschinell übersetzten GTABase-Namen stehen in `aka`. Ohne Beleg (z. B. „Dodo, Rise!“, „UFO Abduction“) bleibt der bisherige Name.
+- Fortschritt im Spiel (Hilfe-Seite): Menüwege laut GameStar, GIGA, EtalonGame, PowerPyx, Game8. Der deutsche Menüname „Story-Zusammenfassung“ ist nur durch GIGA belegt.
+- Points of no Return: Touristenfalle (Kap. 1), Check-out (Kap. 2), Sonnenuntergang (Kap. 4), Offene Rechnungen (Kap. 5, laut GTABase).
 - Missables: KeenGamer, Gamerant, Output Lag, game-checklists, vicemissions, Everyblip. Widersprüchliche Einträge sind als „unsicher“ markiert, mit Notiz; eine wöchentliche Aufgabe prüft sie nach.
 - Einträge mit `lostAt: null` haben keinen festen Verlustpunkt: sie bleiben offen und werden nie rot.
 - GTABase-Karte wird nur verlinkt. Eigene Marker-Links stehen im Fortschritt.

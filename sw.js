@@ -1,4 +1,4 @@
-const CACHE = 'gta6-checklist-v28';
+const CACHE = 'gta6-checklist-v29';
 const SHELL = [
   './', 'index.html', 'style.css', 'app.js', 'logic.js', 'icons.js', 'art.js', 'manifest.webmanifest',
   'data/missions.json', 'data/items.json', 'data/chapters.json', 'data/sidemissions.json', 'data/spots.json',

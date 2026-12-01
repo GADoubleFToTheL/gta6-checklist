@@ -341,7 +341,7 @@ const dice = (a, b) => {
   return (2 * n) / (a.size + b.size || 1);
 };
 
-/** Ähnlich klingende Missionen für Tippfehler oder abweichende Übersetzungen („Mädelstrip“ → „Mädelsausflug“). */
+/** Ähnlich klingende Missionen für Tippfehler oder abweichende Übersetzungen („Mädelstrip“ → „Girls-Trip“). */
 export function similarMissions(query, list, max = 5) {
   const q = normText(query).replace(/ /g, '');
   if (q.length < 4) return [];
@@ -349,7 +349,7 @@ export function similarMissions(query, list, max = 5) {
   const score = (name) => {
     const t = normText(name).replace(/ /g, '');
     const whole = dice(qg, trigrams(t));
-    // Teilstück: „kartell“ findet „Der Kartellraub“ – erst ab 6 Zeichen, sonst zu viele Zufallstreffer
+    // Teilstück: „kartell“ findet „Der Kartellüberfall“ – erst ab 6 Zeichen, sonst zu viele Zufallstreffer
     let part = 0;
     if (q.length >= 6) for (let i = 0; i + q.length <= t.length; i++) part = Math.max(part, dice(qg, trigrams(t.slice(i, i + q.length))));
     return Math.max(whole >= 0.4 ? whole : 0, part >= 0.5 ? part * 0.9 : 0);

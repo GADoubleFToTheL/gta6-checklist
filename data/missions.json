@@ -18,7 +18,10 @@
  {
   "id": "gone-fishing",
   "name": "Gone Fishing",
-  "nameDe": "Angeln gegangen",
+  "nameDe": "Angeltour",
+  "aka": [
+   "Angeln gegangen"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 2,
@@ -34,7 +37,12 @@
  {
   "id": "gear-up",
   "name": "Gear Up",
-  "nameDe": "Ausrüstung aufladen",
+  "nameDe": "Zu den Waffen",
+  "aka": [
+   "Ausrüstung aufladen",
+   "Besorge dir eine zusätzliche Waffe",
+   "Pick Up Another Gun"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 3,
@@ -51,6 +59,9 @@
   "id": "unwanted-attention",
   "name": "Unwanted Attention",
   "nameDe": "Unerwünschte Aufmerksamkeit",
+  "aka": [
+   "Triff dich mit Cal"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 4,
@@ -67,6 +78,9 @@
   "id": "lab-fees",
   "name": "Lab Fees",
   "nameDe": "Laborgebühren",
+  "aka": [
+   "Besorge Brians Miete"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 5,
@@ -82,7 +96,11 @@
  {
   "id": "pipework",
   "name": "Pipework",
-  "nameDe": "Rohrleitungen",
+  "nameDe": "Rohre verlegen",
+  "aka": [
+   "Rohrleitungen",
+   "Besorge Mandys Miete"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 6,
@@ -99,6 +117,9 @@
   "id": "just-a-scratch",
   "name": "Just a Scratch",
   "nameDe": "Nur ein Kratzer",
+  "aka": [
+   "Repariere dein Auto"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 7,
@@ -114,7 +135,7 @@
  {
   "id": "hey-arnold",
   "name": "Hey Arnold!",
-  "nameDe": "Hey Arnold!",
+  "nameDe": "Hey, Arnold!",
   "chapter": 1,
   "character": "unbekannt",
   "order": 8,
@@ -130,7 +151,11 @@
  {
   "id": "island-dreams",
   "name": "Island Dreams",
-  "nameDe": "Inselträume",
+  "nameDe": "Island Dreams",
+  "aka": [
+   "Inselträume",
+   "Arbeite für Kenton"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 9,
@@ -147,6 +172,9 @@
   "id": "feng-shui",
   "name": "Feng Shui",
   "nameDe": "Feng Shui",
+  "aka": [
+   "Triff dich mit Cal"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 10,
@@ -162,7 +190,11 @@
  {
   "id": "coming-home",
   "name": "Coming Home",
-  "nameDe": "Nach Hause kommen",
+  "nameDe": "Heimkehr",
+  "aka": [
+   "Nach Hause kommen",
+   "Lucias Freilassung"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 11,
@@ -178,7 +210,12 @@
  {
   "id": "clean-up-after-donnie",
   "name": "Clean Up After Donnie",
-  "nameDe": "Aufräumen nach Donnie",
+  "nameDe": "Verwische Donnies Spuren",
+  "aka": [
+   "Aufräumen nach Donnie",
+   "Donnies Lieferung",
+   "Finde Donnies Paket"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 12,
@@ -194,7 +231,11 @@
  {
   "id": "buck-me",
   "name": "Buck Me",
-  "nameDe": "Buck Me",
+  "nameDe": "Buck mich",
+  "aka": [
+   "Richte ein Bankkonto ein",
+   "Set Up Bank Account"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 13,
@@ -210,7 +251,10 @@
  {
   "id": "down-to-earth",
   "name": "Down to Earth",
-  "nameDe": "Auf dem Boden geblieben",
+  "nameDe": "Boden der Tatsachen",
+  "aka": [
+   "Auf dem Boden geblieben"
+  ],
   "chapter": 1,
   "character": "Lucia",
   "order": 14,
@@ -226,7 +270,10 @@
  {
   "id": "deposit-cash-into-buckme",
   "name": "Deposit Cash Into BuckMe",
-  "nameDe": "Bargeld bei BuckMe einzahlen",
+  "nameDe": "Zahle bei BuckMe Bargeld ein",
+  "aka": [
+   "Bargeld bei BuckMe einzahlen"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 15,
@@ -244,7 +291,10 @@
  {
   "id": "save-for-the-future",
   "name": "Save for the Future",
-  "nameDe": "Für die Zukunft sparen",
+  "nameDe": "Spare für die Zukunft",
+  "aka": [
+   "Für die Zukunft sparen"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 16,
@@ -262,7 +312,11 @@
  {
   "id": "day-release",
   "name": "Day Release",
-  "nameDe": "Tagesveröffentlichung",
+  "nameDe": "Freigang",
+  "aka": [
+   "Tagesveröffentlichung",
+   "Triff dich mit Mattia und Kat"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 17,
@@ -279,6 +333,9 @@
   "id": "clear-skies",
   "name": "Clear Skies",
   "nameDe": "Klarer Himmel",
+  "aka": [
+   "Erledige einen Job mit Donnie"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 18,
@@ -312,7 +369,10 @@
  {
   "id": "swamped",
   "name": "Swamped",
-  "nameDe": "Überschwemmt",
+  "nameDe": "Unter aller Sau",
+  "aka": [
+   "Überschwemmt"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 20,
@@ -328,7 +388,10 @@
  {
   "id": "don-gone",
   "name": "Don Gone",
-  "nameDe": "Don Gone",
+  "nameDe": "Don ist weg",
+  "aka": [
+   "Schaue bei Donnies Wohnwagen vorbei"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 21,
@@ -344,7 +407,11 @@
  {
   "id": "recalibration",
   "name": "Recalibration",
-  "nameDe": "Neukalibrierung",
+  "nameDe": "Neujustierung",
+  "aka": [
+   "Neukalibrierung",
+   "Sprich mit Lucia"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 22,
@@ -361,11 +428,14 @@
   "id": "tourist-trap",
   "name": "Tourist Trap",
   "nameDe": "Touristenfalle",
+  "aka": [
+   "Nimm Mattias Angebot an"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 23,
   "pointOfNoReturn": true,
-  "ponrNote": "Weg: Bargeld, BuckMe-Girokonto, Bodenversteck, Jasons Haus in Key Lento, alle eigenen Fahrzeuge samt Tuning (auch Ultimate Edition). Jasons Fitness sinkt vorübergehend. Bleibt: Family Savings (bis 5.000 $), Beziehungslevel mit Lucia, Unikat-Waffen. Bei Ammu-Nation gekaufte Waffen liegen zu Beginn von Kapitel 2 im Waffenschrank. Touristenfalle, Trautes Heim, Glück allein und Entladezeit laufen ohne Free Roam.",
+  "ponrNote": "Weg: Bargeld, BuckMe-Girokonto, Bodenversteck, Jasons Haus in Key Lento, alle eigenen Fahrzeuge samt Tuning (auch Ultimate Edition). Jasons Fitness sinkt vorübergehend. Bleibt: Family Savings (bis 5.000 $), Beziehungslevel mit Lucia, Unikat-Waffen. Bei Ammu-Nation gekaufte Waffen liegen zu Beginn von Kapitel 2 im Waffenschrank. Touristenfalle, „Trautes Heim“ und „Gegen ärztlichen Rat“ laufen ohne Free Roam.",
   "ponrChecklist": [
    "Manueller Save in eigenem Slot",
    "5.000 $ ins Family Savings",
@@ -381,7 +451,10 @@
  {
   "id": "home-sweet-home",
   "name": "Home Sweet Home",
-  "nameDe": "Trautes Heim, Glück allein",
+  "nameDe": "Trautes Heim",
+  "aka": [
+   "Trautes Heim, Glück allein"
+  ],
   "chapter": 1,
   "character": "Lucia",
   "order": 24,
@@ -397,7 +470,10 @@
  {
   "id": "discharge-time",
   "name": "Discharge Time",
-  "nameDe": "Entladezeit",
+  "nameDe": "Gegen ärztlichen Rat",
+  "aka": [
+   "Entladezeit"
+  ],
   "chapter": 1,
   "character": "unbekannt",
   "order": 25,
@@ -429,7 +505,11 @@
  {
   "id": "ambulance-chaser",
   "name": "Ambulance Chaser",
-  "nameDe": "Unfallverursacher",
+  "nameDe": "Kranke Jagd",
+  "aka": [
+   "Unfallverursacher",
+   "Kümmere dich um den Krankenwagen"
+  ],
   "chapter": 2,
   "character": "Lucia",
   "order": 27,
@@ -445,7 +525,11 @@
  {
   "id": "take-care-of-jason",
   "name": "Play Nurse",
-  "nameDe": "Krankenschwester spielen",
+  "nameDe": "Patientenpflege",
+  "aka": [
+   "Krankenschwester spielen",
+   "Kümmere dich um Jason"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 28,
@@ -463,7 +547,12 @@
  {
   "id": "overnight-charges",
   "name": "Overnight Charges",
-  "nameDe": "Übernachtgebühren",
+  "nameDe": "Übernachtungskosten",
+  "aka": [
+   "Übernachtgebühren",
+   "Sprich mit Linda, der Managerin",
+   "Sprich mit Linda"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 29,
@@ -481,7 +570,10 @@
  {
   "id": "just-moved-in",
   "name": "Just Moved In",
-  "nameDe": "Gerade erst eingezogen",
+  "nameDe": "Frisch eingezogen",
+  "aka": [
+   "Gerade erst eingezogen"
+  ],
   "chapter": 2,
   "character": "Lucia",
   "order": 30,
@@ -497,7 +589,11 @@
  {
   "id": "girls-trip",
   "name": "Girls' Trip",
-  "nameDe": "Mädelsausflug",
+  "nameDe": "Girls-Trip",
+  "aka": [
+   "Mädelsausflug",
+   "Finde Schmerzmittel"
+  ],
   "chapter": 2,
   "character": "Lucia",
   "order": 31,
@@ -514,6 +610,9 @@
   "id": "moses",
   "name": "Moses",
   "nameDe": "Moses",
+  "aka": [
+   "Bringe ein Fahrzeug zu Moses"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 32,
@@ -547,7 +646,10 @@
  {
   "id": "how-do-i-look",
   "name": "How Do I Look?",
-  "nameDe": "Wie sehe ich aus?",
+  "nameDe": "Wie seh ich aus?",
+  "aka": [
+   "Wie sehe ich aus?"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 34,
@@ -565,7 +667,12 @@
  {
   "id": "painkiller-supplier",
   "name": "Got Pills?",
-  "nameDe": "Hast du Pillen?",
+  "nameDe": "Schmerzmittellieferant",
+  "aka": [
+   "Hast du Pillen?",
+   "Schmerzmittel-Lieferant",
+   "Dunk wird sich bei dir melden"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 35,
@@ -583,7 +690,11 @@
  {
   "id": "daily-driver",
   "name": "Daily Driver",
-  "nameDe": "Alltagsauto",
+  "nameDe": "Alltagsfahrer",
+  "aka": [
+   "Alltagsauto",
+   "Stiehl den Crawler für Moses"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 36,
@@ -617,7 +728,10 @@
  {
   "id": "slam-dunk",
   "name": "Slam Dunk",
-  "nameDe": "Slam Dunk",
+  "nameDe": "Gott sei Dunk",
+  "aka": [
+   "Finde Schmerzmittel"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 38,
@@ -633,7 +747,11 @@
  {
   "id": "breakfast-run",
   "name": "Breakfast Run",
-  "nameDe": "Frühstückslauf",
+  "nameDe": "Frühstück to go",
+  "aka": [
+   "Frühstückslauf",
+   "Sieh nach Jason"
+  ],
   "chapter": 2,
   "character": "beide",
   "order": 39,
@@ -683,7 +801,11 @@
  {
   "id": "afternoon-delight",
   "name": "Afternoon Delight",
-  "nameDe": "Nachmittagsgenuss",
+  "nameDe": "Afternoon Delight",
+  "aka": [
+   "Nachmittagsgenuss",
+   "Raube Vickis Boss aus"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 42,
@@ -699,7 +821,11 @@
  {
   "id": "checking-out",
   "name": "Checking Out",
-  "nameDe": "Auschecken",
+  "nameDe": "Check-out",
+  "aka": [
+   "Auschecken",
+   "Umzug nach Vice City"
+  ],
   "chapter": 2,
   "character": "unbekannt",
   "order": 43,
@@ -721,7 +847,10 @@
  {
   "id": "welcome-to-vice-city",
   "name": "Welcome to Vice City",
-  "nameDe": "Willkommen in Vice City",
+  "nameDe": "Welcome to Vice City",
+  "aka": [
+   "Willkommen in Vice City"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 44,
@@ -737,7 +866,12 @@
  {
   "id": "dealer-s-choice",
   "name": "Dealer's Choice",
-  "nameDe": "Händlerwahl",
+  "nameDe": "Dealerempfehlung",
+  "aka": [
+   "Händlerwahl",
+   "Dealer-Empfehlung",
+   "Begib dich zu Dre'Quan"
+  ],
   "chapter": 3,
   "character": "Jason",
   "order": 45,
@@ -753,7 +887,11 @@
  {
   "id": "meet-the-heders",
   "name": "Meet the Heders",
-  "nameDe": "Lernen Sie die Heders kennen",
+  "nameDe": "Triff die Heders",
+  "aka": [
+   "Lernen Sie die Heders kennen",
+   "Triff Brian und Lori"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 46,
@@ -769,7 +907,11 @@
  {
   "id": "dubious-provenance",
   "name": "Dubious Provenance",
-  "nameDe": "Zweifelhafte Herkunft",
+  "nameDe": "Dubiose Herkunft",
+  "aka": [
+   "Zweifelhafte Herkunft",
+   "Besuche den Antiquitätenladen"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 47,
@@ -785,7 +927,11 @@
  {
   "id": "mami-knows-best",
   "name": "Mami Knows Best",
-  "nameDe": "Mama weiß es am besten",
+  "nameDe": "Mami weiß es am besten",
+  "aka": [
+   "Mama weiß es am besten",
+   "Triff dich mit Mia"
+  ],
   "chapter": 3,
   "character": "Lucia",
   "order": 48,
@@ -817,7 +963,11 @@
  {
   "id": "here-kitty-kitty",
   "name": "Here, Kitty Kitty",
-  "nameDe": "Hier, Kitty Kitty",
+  "nameDe": "Hier, Katzi, Katzi!",
+  "aka": [
+   "Hier, Kitty Kitty",
+   "Sprich mit Tyrone"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 50,
@@ -833,7 +983,10 @@
  {
   "id": "send-money-to-lorena",
   "name": "Send Money to Lorena",
-  "nameDe": "Geld an Lorena senden",
+  "nameDe": "Schicke Lorena Geld",
+  "aka": [
+   "Geld an Lorena senden"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 51,
@@ -851,7 +1004,11 @@
  {
   "id": "car-service",
   "name": "Car Service",
-  "nameDe": "Autoservice",
+  "nameDe": "Fahrdienst",
+  "aka": [
+   "Autoservice",
+   "Stiehl das Auto für Raul"
+  ],
   "chapter": 3,
   "character": "Lucia",
   "order": 52,
@@ -867,7 +1024,10 @@
  {
   "id": "send-more-money-to-lorena",
   "name": "Send More Money to Lorena",
-  "nameDe": "Schick mehr Geld an Lorena",
+  "nameDe": "Schicke Lorena mehr Geld",
+  "aka": [
+   "Schick mehr Geld an Lorena"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 53,
@@ -885,7 +1045,10 @@
  {
   "id": "top-billing",
   "name": "Top Billing",
-  "nameDe": "Top Billing",
+  "nameDe": "Headliner",
+  "aka": [
+   "Sei beim Auftritt der Real Dimez dabei"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 54,
@@ -902,6 +1065,9 @@
   "id": "boobie-time",
   "name": "Boobie Time",
   "nameDe": "Boobie Time",
+  "aka": [
+   "Sprich mit Boobie"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 55,
@@ -917,7 +1083,14 @@
  {
   "id": "yasmanis-jewelry-jobs",
   "name": "Yasmani's Jewelry Jobs",
-  "nameDe": "Yasmanis Schmuckjobs",
+  "nameDe": "Schmuckraub für Yasmani",
+  "aka": [
+   "Yasmanis Schmuckjobs",
+   "Überfalle Richardson Jewelry",
+   "Überfalle Donovan Banks & Co.",
+   "Überfalle Casa de Empeño",
+   "Verkaufe Schmuck an Yasmani"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 56,
@@ -936,6 +1109,9 @@
   "id": "first-impressions",
   "name": "First Impressions",
   "nameDe": "Erste Eindrücke",
+  "aka": [
+   "Treffen mit Raul"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 57,
@@ -951,7 +1127,10 @@
  {
   "id": "caught-slipping",
   "name": "Caught Slipping",
-  "nameDe": "Beim Ausrutschen erwischt",
+  "nameDe": "Falsche Adresse",
+  "aka": [
+   "Beim Ausrutschen erwischt"
+  ],
   "chapter": 3,
   "character": "beide",
   "order": 58,
@@ -967,7 +1146,11 @@
  {
   "id": "crosstown-traffic",
   "name": "Crosstown Traffic",
-  "nameDe": "Querverkehr",
+  "nameDe": "Quer durch die Stadt",
+  "aka": [
+   "Querverkehr",
+   "Triff Karim"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 59,
@@ -983,7 +1166,12 @@
  {
   "id": "credit-check",
   "name": "Credit Check",
-  "nameDe": "Bonitätsprüfung",
+  "nameDe": "Kreditwürdigkeit",
+  "aka": [
+   "Bonitätsprüfung",
+   "Triff Rauls Crew",
+   "Meet Raul's Crew"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 60,
@@ -998,8 +1186,15 @@
  },
  {
   "id": "steal-the-zorrusso-for-randy",
-  "name": "Steal the Zorrusso for Randy",
-  "nameDe": "Schlüssel klonen, Kohle machen",
+  "name": "Clonin' Keys, Makin' Gs",
+  "nameDe": "Schlüssel kopieren, Scheine kassieren",
+  "aka": [
+   "Schlüssel klonen, Kohle machen",
+   "Steal the Zorrusso for Randy",
+   "Stiehl den Zorusso für Randy",
+   "Stiehl den Zorruso für Randy",
+   "Stiehl den Zorrusso für Randy"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 61,
@@ -1016,6 +1211,9 @@
   "id": "sinfrontera-national-bank",
   "name": "Sinfrontera National Bank",
   "nameDe": "Sinfrontera National Bank",
+  "aka": [
+   "Spähe die Bank aus"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 62,
@@ -1031,13 +1229,16 @@
  {
   "id": "security-expert",
   "name": "Security Expert",
-  "nameDe": "Sicherheitsexperte",
+  "nameDe": "Sicherheitsexpertin",
+  "aka": [
+   "Sicherheitsexperte"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 63,
   "pointOfNoReturn": false,
   "ponrNote": "",
-  "desc": "Ein Sicherheitsexperte könnte beim Coup helfen.",
+  "desc": "Eine Sicherheitsexpertin könnte beim Coup helfen.",
   "art": {
    "loc": "vice",
    "motif": "safe",
@@ -1047,7 +1248,10 @@
  {
   "id": "heist-planning",
   "name": "Heist Planning",
-  "nameDe": "Raubplanung",
+  "nameDe": "Raubüberfallplanung",
+  "aka": [
+   "Raubplanung"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 64,
@@ -1065,7 +1269,10 @@
  {
   "id": "ride-or-die",
   "name": "Ride or Die",
-  "nameDe": "Bis zum Tod",
+  "nameDe": "Ride or Die",
+  "aka": [
+   "Bis zum Tod"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 65,
@@ -1097,7 +1304,11 @@
  {
   "id": "the-missing-link",
   "name": "The Missing Link",
-  "nameDe": "Das fehlende Glied",
+  "nameDe": "Das fehlende Puzzleteil",
+  "aka": [
+   "Das fehlende Glied",
+   "Triff Andrea"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 67,
@@ -1113,7 +1324,11 @@
  {
   "id": "safe-word",
   "name": "Safe Word",
-  "nameDe": "Sicherheitswort",
+  "nameDe": "Safeword",
+  "aka": [
+   "Sicherheitswort",
+   "Stiehl einen Übungssafe"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 68,
@@ -1129,7 +1344,11 @@
  {
   "id": "cooties",
   "name": "Cooties",
-  "nameDe": "Läuse",
+  "nameDe": "Cooties",
+  "aka": [
+   "Läuse",
+   "Drehe das Musikvideo"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 69,
@@ -1145,7 +1364,11 @@
  {
   "id": "south-leonida-real-estate",
   "name": "South Leonida Real Estate",
-  "nameDe": "Immobilien in Süd-Leonida",
+  "nameDe": "South Leonida Real Estate",
+  "aka": [
+   "Immobilien in Süd-Leonida",
+   "Triff dich mit Mia"
+  ],
   "chapter": 3,
   "character": "Lucia",
   "order": 70,
@@ -1161,7 +1384,12 @@
  {
   "id": "hidden-charges",
   "name": "Hidden Charges",
-  "nameDe": "Versteckte Gebühren",
+  "nameDe": "Explosiver Empfang",
+  "aka": [
+   "Versteckte Gebühren",
+   "Trefft euch im Planungsraum",
+   "Sprengstoffvorbereitung"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 71,
@@ -1177,7 +1405,11 @@
  {
   "id": "bricked-up",
   "name": "Bricked Up",
-  "nameDe": "Zugemauert",
+  "nameDe": "Ziegelhagel",
+  "aka": [
+   "Zugemauert",
+   "Kehre zum Apartment zurück"
+  ],
   "chapter": 3,
   "character": "beide",
   "order": 72,
@@ -1193,7 +1425,11 @@
  {
   "id": "the-cartel-heist",
   "name": "The Cartel Heist",
-  "nameDe": "Der Kartellraub",
+  "nameDe": "Der Kartellüberfall",
+  "aka": [
+   "Der Kartellraub",
+   "Beginne den Überfall"
+  ],
   "chapter": 3,
   "character": "unbekannt",
   "order": 73,
@@ -1241,7 +1477,10 @@
  {
   "id": "pool-day",
   "name": "Pool Day",
-  "nameDe": "Tag am Pool",
+  "nameDe": "Pooltag",
+  "aka": [
+   "Tag am Pool"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 76,
@@ -1260,6 +1499,9 @@
   "id": "company-cars",
   "name": "Company Cars",
   "nameDe": "Firmenwagen",
+  "aka": [
+   "Sprich mit dem Concierge"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 77,
@@ -1275,7 +1517,11 @@
  {
   "id": "lawyer-up",
   "name": "Lawyer Up",
-  "nameDe": "Anwalt einschalten",
+  "nameDe": "Ein Anwalt muss her",
+  "aka": [
+   "Anwalt einschalten",
+   "Triff dich mit Abe Gonzalez"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 78,
@@ -1291,7 +1537,11 @@
  {
   "id": "party-hard",
   "name": "Party Hard",
-  "nameDe": "Feiern Sie hart!",
+  "nameDe": "Wilde Party",
+  "aka": [
+   "Feiern Sie hart!",
+   "Arbeite als Bodyguard"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 79,
@@ -1307,7 +1557,12 @@
  {
   "id": "heavy-lifting",
   "name": "Heavy Lifting",
-  "nameDe": "Schweres Heben",
+  "nameDe": "Schwerstarbeit",
+  "aka": [
+   "Schweres Heben",
+   "Bringe Raul die Festplatte",
+   "Verschlüsselte Festplatte"
+  ],
   "chapter": 4,
   "character": "beide",
   "order": 80,
@@ -1323,7 +1578,11 @@
  {
   "id": "photo-shoot",
   "name": "Photo/Shoot",
-  "nameDe": "Foto-Shooting",
+  "nameDe": "Photo/Shoot",
+  "aka": [
+   "Foto-Shooting",
+   "Mache ein Promo-Shooting"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 81,
@@ -1339,7 +1598,12 @@
  {
   "id": "making-gainz",
   "name": "Making Gainz",
-  "nameDe": "Muskelaufbau",
+  "nameDe": "Alles für die Gainz",
+  "aka": [
+   "Muskelaufbau",
+   "Rauls Plan",
+   "Blut, Schweiß und Training"
+  ],
   "chapter": 4,
   "character": "Lucia",
   "order": 82,
@@ -1355,7 +1619,11 @@
  {
   "id": "too-much-baggage",
   "name": "Too Much Baggage",
-  "nameDe": "Zu viel Gepäck",
+  "nameDe": "Übergepäck",
+  "aka": [
+   "Zu viel Gepäck",
+   "Spähe den Flughafen aus"
+  ],
   "chapter": 4,
   "character": "Jason",
   "order": 83,
@@ -1371,7 +1639,10 @@
  {
   "id": "watch-it",
   "name": "Watch It",
-  "nameDe": "Schau es dir an",
+  "nameDe": "Die Uhr tickt",
+  "aka": [
+   "Schau es dir an"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 84,
@@ -1387,7 +1658,13 @@
  {
   "id": "cash-injections",
   "name": "Cash Injections",
-  "nameDe": "Finanzspritzen",
+  "nameDe": "Geldspritzen",
+  "aka": [
+   "Finanzspritzen",
+   "Hänge mit Nate ab",
+   "Rufe Nate an",
+   "Nate wird sich bei dir melden"
+  ],
   "chapter": 4,
   "character": "Lucia",
   "order": 85,
@@ -1403,7 +1680,10 @@
  {
   "id": "amateur-hour",
   "name": "Amateur Hour",
-  "nameDe": "Amateurstunde",
+  "nameDe": "Schäferstündchen",
+  "aka": [
+   "Amateurstunde"
+  ],
   "chapter": 4,
   "character": "Lucia",
   "order": 86,
@@ -1419,7 +1699,11 @@
  {
   "id": "dirty-work",
   "name": "Dirty Work",
-  "nameDe": "Drecksarbeit",
+  "nameDe": "Schmutzige Spielchen",
+  "aka": [
+   "Drecksarbeit",
+   "Kümmere dich um Raina"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 87,
@@ -1435,7 +1719,11 @@
  {
   "id": "adventures-in-babysitting",
   "name": "Adventures in Babysitting",
-  "nameDe": "Abenteuer beim Babysitten",
+  "nameDe": "Nanny für eine Nacht",
+  "aka": [
+   "Abenteuer beim Babysitten",
+   "Arbeite als Andrés' Bodyguard"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 88,
@@ -1451,7 +1739,10 @@
  {
   "id": "fresh-evidence",
   "name": "Fresh Evidence",
-  "nameDe": "Neue Beweise",
+  "nameDe": "Beweissicherung",
+  "aka": [
+   "Neue Beweise"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 89,
@@ -1468,6 +1759,9 @@
   "id": "power-play",
   "name": "Power Play",
   "nameDe": "Machtspiel",
+  "aka": [
+   "Hilf Kordells Crew"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 90,
@@ -1484,6 +1778,10 @@
   "id": "child-s-play",
   "name": "Child's Play",
   "nameDe": "Kinderspiel",
+  "aka": [
+   "Rette Rafa vor den Kidnappern",
+   "Rafas Entführung"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 91,
@@ -1499,7 +1797,10 @@
  {
   "id": "headliners",
   "name": "Headliners",
-  "nameDe": "Headliner",
+  "nameDe": "Headliners",
+  "aka": [
+   "Hilf bei der Launch-Party"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 92,
@@ -1515,7 +1816,11 @@
  {
   "id": "close-surveillance",
   "name": "Close Surveillance",
-  "nameDe": "Enge Überwachung",
+  "nameDe": "Unter Beobachtung",
+  "aka": [
+   "Enge Überwachung",
+   "Spioniere die Bodybuilder aus"
+  ],
   "chapter": 4,
   "character": "Jason",
   "order": 93,
@@ -1531,7 +1836,11 @@
  {
   "id": "delivery-method",
   "name": "Delivery Method",
-  "nameDe": "Liefermethode",
+  "nameDe": "Projekt Lieferung",
+  "aka": [
+   "Liefermethode",
+   "Hilf Andrea"
+  ],
   "chapter": 4,
   "character": "Jason",
   "order": 94,
@@ -1547,7 +1856,11 @@
  {
   "id": "team-building",
   "name": "Team Building",
-  "nameDe": "Teambildung",
+  "nameDe": "Teambuilding",
+  "aka": [
+   "Teambildung",
+   "Triff dich mit Kordell"
+  ],
   "chapter": 4,
   "character": "Lucia",
   "order": 95,
@@ -1563,7 +1876,11 @@
  {
   "id": "fully-catered",
   "name": "Fully Catered",
-  "nameDe": "Vollverpflegung",
+  "nameDe": "Cateringservice",
+  "aka": [
+   "Vollverpflegung",
+   "Stiehl einen Cateringtruck"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 96,
@@ -1579,7 +1896,11 @@
  {
   "id": "vcia-takedown",
   "name": "VCIA Takedown",
-  "nameDe": "VCIA-Entführung",
+  "nameDe": "VCIA-Showdown",
+  "aka": [
+   "VCIA-Entführung",
+   "Beginne den Flughafenüberfall"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 97,
@@ -1595,7 +1916,10 @@
  {
   "id": "tie-up-loose-ends",
   "name": "Tie Up Loose Ends",
-  "nameDe": "Lose Enden zusammenbinden",
+  "nameDe": "Unerledigtes erledigen",
+  "aka": [
+   "Lose Enden zusammenbinden"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 98,
@@ -1614,6 +1938,9 @@
   "id": "sunset",
   "name": "Sunset",
   "nameDe": "Sonnenuntergang",
+  "aka": [
+   "Schaue am Empfang vorbei"
+  ],
   "chapter": 4,
   "character": "beide",
   "order": 99,
@@ -1634,7 +1961,10 @@
  {
   "id": "starting-from-zero",
   "name": "Starting From Zero",
-  "nameDe": "Bei Null anfangen",
+  "nameDe": "Alles auf Null",
+  "aka": [
+   "Bei Null anfangen"
+  ],
   "chapter": 4,
   "character": "unbekannt",
   "order": 100,
@@ -1650,7 +1980,10 @@
  {
   "id": "bird-in-the-hand",
   "name": "Bird in the Hand",
-  "nameDe": "Lieber den Spatz in der Hand",
+  "nameDe": "Ausgeflogen",
+  "aka": [
+   "Lieber den Spatz in der Hand"
+  ],
   "chapter": 5,
   "character": "beide",
   "order": 101,
@@ -1666,7 +1999,10 @@
  {
   "id": "taking-liberties",
   "name": "Taking Liberties",
-  "nameDe": "Sich Freiheiten herausnehmen",
+  "nameDe": "Ein schmutziges Geschäft",
+  "aka": [
+   "Sich Freiheiten herausnehmen"
+  ],
   "chapter": 5,
   "character": "beide",
   "order": 102,
@@ -1682,7 +2018,11 @@
  {
   "id": "doggie-bag",
   "name": "Doggie Bag",
-  "nameDe": "Hundekotbeutel",
+  "nameDe": "Auf den Hund gekommen",
+  "aka": [
+   "Hundekotbeutel",
+   "Mit Vinny treffen"
+  ],
   "chapter": 5,
   "character": "unbekannt",
   "order": 103,
@@ -1699,6 +2039,9 @@
   "id": "vc-baby",
   "name": "VC Baby",
   "nameDe": "VC Baby",
+  "aka": [
+   "Sprich mit Mattia"
+  ],
   "chapter": 5,
   "character": "unbekannt",
   "order": 104,
@@ -1714,7 +2057,10 @@
  {
   "id": "operation-savage-glory",
   "name": "Operation Savage Glory",
-  "nameDe": "Operation Wilder Ruhm",
+  "nameDe": "Operation: Savage Glory",
+  "aka": [
+   "Operation Wilder Ruhm"
+  ],
   "chapter": 5,
   "character": "unbekannt",
   "order": 105,
@@ -1731,6 +2077,9 @@
   "id": "honest-abe",
   "name": "Honest Abe",
   "nameDe": "Ehrlicher Abe",
+  "aka": [
+   "Handle mit Abe einen Deal aus"
+  ],
   "chapter": 5,
   "character": "unbekannt",
   "order": 106,
@@ -1748,7 +2097,10 @@
  {
   "id": "unfinished-business",
   "name": "Unfinished Business",
-  "nameDe": "Unerledigte Angelegenheiten",
+  "nameDe": "Offene Rechnungen",
+  "aka": [
+   "Unerledigte Angelegenheiten"
+  ],
   "chapter": 5,
   "character": "unbekannt",
   "order": 107,
@@ -1767,6 +2119,9 @@
   "id": "protective-custody",
   "name": "Protective Custody",
   "nameDe": "Schutzhaft",
+  "aka": [
+   "Trefft euch mit Abe"
+  ],
   "chapter": 5,
   "character": "beide",
   "order": 108,
@@ -1782,7 +2137,10 @@
  {
   "id": "the-end-of-the-road",
   "name": "The End of the Road",
-  "nameDe": "Das Ende der Straße",
+  "nameDe": "Das Ende des Weges",
+  "aka": [
+   "Das Ende der Straße"
+  ],
   "chapter": 5,
   "character": "unbekannt",
   "order": 109,

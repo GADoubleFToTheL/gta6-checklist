@@ -178,7 +178,7 @@ test('Jede Mission und Nebenmission hat ein Bild-Motiv und eine Beschreibung', a
 
 test('Missionen: jede hat einen deutschen Titel', () => {
   for (const m of missions) assert.ok(typeof m.nameDe === 'string' && m.nameDe.trim(), m.id);
-  assert.equal(missions.find((m) => m.id === 'girls-trip').nameDe, 'Mädelsausflug');
+  assert.equal(missions.find((m) => m.id === 'girls-trip').nameDe, 'Girls-Trip');
 });
 
 test('Nebenmissionen: IDs eindeutig, Verweise gültig, nur https-Links', () => {
@@ -260,4 +260,33 @@ test('Missionssuche: Wörter in beliebiger Reihenfolge, andere Namen, Tippfehler
   assert.ok(matchesQuery({ id: 'x', name: 'X', nameDe: 'Y', aka: ['Mädelstrip'] }, 'madelstrip'), 'aka');
   assert.equal(similarMissions('Mädelstrip', all)[0].id, 'girls-trip');
   assert.deepEqual(similarMissions('dive', all), [], 'kurze Wörter ohne Zufallstreffer');
+});
+
+test('Andere Namen (aka): gültig, und alte App-Namen und Kartentexte finden die Mission', () => {
+  const side = JSON.parse(readFileSync(new URL('../data/sidemissions.json', import.meta.url)));
+  const all = [...missions, ...side];
+  for (const x of all) {
+    if (!('aka' in x)) continue;
+    assert.ok(Array.isArray(x.aka) && x.aka.length, `${x.id}: aka leer`);
+    const seen = new Set([normText(x.name), normText(x.nameDe)]);
+    for (const a of x.aka) {
+      assert.ok(typeof a === 'string' && a.trim(), `${x.id}: leerer Name`);
+      assert.ok(!seen.has(normText(a)), `${x.id}: doppelt „${a}“`);
+      seen.add(normText(a));
+    }
+  }
+  const find = (q) => all.filter((x) => matchesQuery(x, q)).map((x) => x.id);
+  assert.ok(find('Angeln gegangen').includes('gone-fishing'), 'alter App-Name');
+  assert.ok(find('Angeltour').includes('gone-fishing'), 'Titel im Spiel');
+  assert.ok(find('Lucias Freilassung').includes('coming-home'), 'Text auf der Karte');
+  assert.ok(find('Pick Up Another Gun').includes('gear-up'), 'englischer Kartentext');
+  assert.ok(find('Steal the Zorrusso').includes('steal-the-zorrusso-for-randy'), 'alter GTABase-Name');
+  assert.ok(find('Search for the Skunk Ape').includes('search-for-the-skunk-ape'));
+  assert.ok(find('Rufe Nate an').includes('cash-injections'));
+  for (const id of ['search-the-dive-sites', 'defeat-satan', 'manhunt-hyde-island', 'mushroom-trip', 'scarlet-sun', 'steal-the-gold-blammer',
+    'dale-mamba', 'mansion-thrax', 'delivery-day', 'collect-the-tempesta', 'by-invitation-only', 'president-russos-bunkers',
+    'project-rumba-brainwashing', 'maritime-disputes', 'no-paws-clause']) assert.ok(side.some((x) => x.id === id), `fehlt: ${id}`);
+  assert.ok(find('Tauchspots').includes('search-the-dive-sites'));
+  assert.ok(find('Capri Cops').includes('by-invitation-only'));
+  assert.ok(find('Fuchskostüm').includes('no-paws-clause'));
 });

@@ -693,15 +693,53 @@ function notFoundHelp() {
   return h('div', { class: 'notice info', style: 'margin-top:16px' }, h('span', { class: 'ic' }, icon('circle-help', 20)),
     h('div', {},
       h('div', { class: 'nt' }, 'Mission nicht gefunden?'),
-      h('div', { class: 'nb' }, 'Gib nur ein Wort aus dem Titel ein, den Namen der Person (z. B. „Yasmani“) oder den englischen Titel. Die Suche findet Story- und Nebenmissionen.'),
+      h('div', { class: 'nb' }, 'Gib nur ein Wort ein: aus dem Titel, aus dem Text auf der Karte, den Namen der Person (z. B. „Yasmani“) oder den englischen Titel. Die Suche findet Story- und Nebenmissionen.'),
       h('div', { class: 'nb' }, h('button', { class: 'link-btn', onclick: showProgressHelp }, icon('gamepad-2', 16), 'Wo sehe ich im Spiel, was ich geschafft habe?'))));
 }
 
-/** Wo das Spiel selbst den Fortschritt zeigt – Inhalt aus der Recherche (Stand siehe README). */
+/**
+ * Wo das Spiel selbst den Fortschritt zeigt. Menüwege laut deutschen Guides und Let's Plays
+ * (GameStar, GIGA, EtalonGame, PowerPyx), Stand Dezember 2026 – siehe README.
+ */
 function showProgressHelp() {
-  openSheet(h('div', { class: 'sheet-body no-art' },
+  const steps = (...xs) => h('ol', { class: 'plan' }, xs.map((t) => h('li', {}, t)));
+  const sw = (cls, t) => h('div', {}, h('span', { class: `swatch ${cls}`, 'aria-hidden': 'true' }), t);
+  openSheet(h('div', { class: 'sheet-body no-art help' },
     h('h2', {}, 'Fortschritt im Spiel finden'),
-    h('p', {}, 'Wird ergänzt.')));
+    h('p', {}, 'GTA 6 hat keine Liste mit allen erledigten Missionen. Hier siehst du im Spiel, wie weit du bist:'),
+
+    sectionH('Erledigte Story-Missionen'),
+    steps('Pausenmenü öffnen (PS5: Options · Xbox: Menü-Taste).', 'Mit L1/R1 (LB/RB) ganz nach rechts zu „Fortschritt“.', '„Story-Zusammenfassung“ öffnen (englisch „Story Recap“).'),
+    h('p', {}, 'Dort stehen deine Kapitel und die erledigten Hauptmissionen. Kleine Zwischenschritte fehlen teilweise. Deshalb hat die App mehr Einträge als das Spiel.'),
+
+    sectionH('Was gerade offen ist'),
+    steps('Karte öffnen (PS5: Touchpad · Xbox: Ansicht-Taste).', 'Steuerkreuz rechts drücken und das Buch-Symbol wählen.'),
+    h('p', {}, 'Oben stehen die Hauptmissionen, unter „Optional“ die Nebenmissionen, die du gerade spielen kannst. Erledigte verschwinden aus dieser Liste.'),
+    h('div', { class: 'kv' },
+      sw('main', 'Pink mit schwarzem Buchstaben: Hauptmission'),
+      sw('opt', 'Schwarz mit pinkem Buchstaben: optionale Mission'),
+      sw('task', 'Lila: kleine Nebenaufgabe'),
+      h('div', {}, icon('timer', 18), 'Sanduhr: zeitkritisch. Bald erledigen, sonst ist sie weg.')),
+
+    sectionH('Wie weit du insgesamt bist'),
+    h('p', {}, 'Unter Fortschritt → „Statistiken“ steht dein Story-Fortschritt in Prozent. Dieselbe Zahl steht bei jedem Spielstand (Pausenmenü → Spiel → Spiel speichern). Die 100-%-Liste erscheint erst nach dem Abspann. Was du vorher erledigt hast, zählt trotzdem mit.'),
+    h('p', {}, 'Für Kentons Wracks und Brets Jagdsets gibt es unter „Fortschritt“ eigene Zähler bei den Kontakten.'),
+
+    sectionH('Fremde & Freaks'),
+    h('p', {}, 'Welche Fremde-&-Freaks-Missionen du erledigt hast, zeigt das Spiel nirgends. Hake sie hier in der App ab. Die nächste Mission einer Reihe kommt oft erst Tage später per Anruf oder Nachricht (Handy: Steuerkreuz hoch → WhatUp). Ein paar sind geheim und haben keine Markierung, z. B. „Besiege Satan“ oder „Pfoten verboten“.'),
+
+    sectionH('Mission nicht in der App?'),
+    h('div', { class: 'kv' },
+      h('div', {}, icon('map-pin', 18), 'Auf der Karte steht oft die Aufgabe statt des Titels, z. B. „Lucias Freilassung“ für „Heimkehr“. Den echten Titel zeigt das Spiel beim Start kurz unten rechts in Pink. Die Suche kennt beides.'),
+      h('div', {}, icon('smartphone', 18), 'Einträge wie „Rufe Nate an“ oder „Dunk wird sich bei dir melden“ sind keine eigenen Missionen. Sie sagen dir, dass die nächste Mission per Anruf kommt.'),
+      h('div', {}, icon('list-checks', 18), 'Jede Autolieferung, jedes Labor und jede Meditation zählt im Spiel einzeln. In der App steht so eine Reihe als ein Eintrag, die einzelnen Orte findest du unter Fundorte.'),
+      h('div', {}, icon('dices', 18), 'Begegnungen am Straßenrand sind keine Missionen. Du findest sie unter Fundorte → Aktivitäten → Zufallsereignisse.')),
+
+    sectionH('Nochmal spielen?'),
+    h('p', {}, 'Erledigte Missionen lassen sich nicht wiederholen. Speichere vor wichtigen Missionen selbst: Pausenmenü → Spiel → Spiel speichern. Es gibt 15 Plätze, und während einer Mission kannst du nicht speichern.'),
+
+    h('div', { class: 'btn-row' }, h('button', { class: 'btn btn-primary', onclick: () => { closeSheet(); findMission(); } }, icon('search', 18), 'Mission suchen')),
+    h('div', { class: 'sources' }, 'Menünamen laut deutschen Guides und Let’s Plays, Stand Dezember 2026. Nach Spiel-Updates kann sich etwas ändern.')));
 }
 
 /* ---------- Reiter: Fundorte ---------- */
@@ -1152,7 +1190,7 @@ function viewMoney() {
     oninput: (e) => { moneyInputs = { ...moneyInputs, [k]: e.target.value }; update(); } }));
   update();
   page.append(h('div', { class: 'notice' }, h('span', { class: 'ic' }, icon('info', 20)),
-    h('div', { class: 'nb', style: 'margin:0' }, 'Am Ende von Kapitel 1 verfallen Bargeld, Girokonto und Bodenversteck. Nur das Family Savings (ab „Buck Me“) bleibt – höchstens 5.000 $.')));
+    h('div', { class: 'nb', style: 'margin:0' }, 'Am Ende von Kapitel 1 verfallen Bargeld, Girokonto und Bodenversteck. Nur das Family Savings (ab „Buck mich“) bleibt – höchstens 5.000 $.')));
   page.append(h('div', { class: 'card', style: 'margin-top:12px' }, h('div', { class: 'card-body' },
     h('div', { class: 'money-grid' }, field('cash', 'Bargeld'), field('checking', 'Girokonto'), field('savings', 'Schon im Family Savings')), out)));
   return page;

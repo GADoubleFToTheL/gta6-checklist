@@ -2,7 +2,10 @@
  {
   "id": "get-shirleys-rum",
   "name": "Get Shirley's Rum",
-  "nameDe": "Hol dir Shirley's Rum",
+  "nameDe": "Hole Shirleys Rum",
+  "aka": [
+   "Hol dir Shirley's Rum"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "just-a-scratch",
@@ -20,7 +23,11 @@
  {
   "id": "steal-the-scooter",
   "name": "Steal the Scooter",
-  "nameDe": "Den Roller stehlen",
+  "nameDe": "Stiehl das Elektromobil",
+  "aka": [
+   "Den Roller stehlen",
+   "Stiehl das Elektromobil von Peggy"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "just-a-scratch",
@@ -38,7 +45,12 @@
  {
   "id": "pick-up-groceries",
   "name": "Pick Up Groceries",
-  "nameDe": "Lebensmittel abholen",
+  "nameDe": "Besorge Lebensmittel",
+  "aka": [
+   "Lebensmittel abholen",
+   "Lebensmittel abliefern",
+   "Besorge Lebensmittel / Lebensmittel abliefern"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
@@ -55,7 +67,10 @@
  {
   "id": "buy-flowers",
   "name": "Buy Flowers",
-  "nameDe": "Blumen kaufen",
+  "nameDe": "Kaufe Blumen",
+  "aka": [
+   "Blumen kaufen"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
@@ -72,7 +87,10 @@
  {
   "id": "buy-lucia-a-necklace",
   "name": "Buy Lucia a Necklace",
-  "nameDe": "Kaufe Lucia eine Halskette",
+  "nameDe": "Kaufe Lucia eine Kette",
+  "aka": [
+   "Kaufe Lucia eine Halskette"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
@@ -90,7 +108,10 @@
  {
   "id": "get-the-chop",
   "name": "Get The Chop",
-  "nameDe": "Neuer Haarschnitt",
+  "nameDe": "Schnipp, schnapp, Haare ab",
+  "aka": [
+   "Neuer Haarschnitt"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
@@ -107,7 +128,11 @@
  {
   "id": "get-lucias-clothes",
   "name": "Get Lucia's Clothes",
-  "nameDe": "Besorg dir Lucias Kleidung",
+  "nameDe": "Passt wie angegossen",
+  "aka": [
+   "Besorg dir Lucias Kleidung",
+   "Hole Lucias Klamotten ab"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
@@ -125,13 +150,16 @@
  {
   "id": "catch-a-bigger-fish",
   "name": "Catch a Bigger Fish",
-  "nameDe": "Einen größeren Fisch fangen",
+  "nameDe": "Fange einen größeren Fisch",
+  "aka": [
+   "Einen größeren Fisch fangen"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
   "missable": false,
   "description": "Cal bets Jason he can't land a stoplight parrotfish heavier than 2 lbs.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/catch-a-bigger-fish",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/fang-einen-grosseren-fisch",
   "giver": "Cal Hampton",
   "art": {
    "loc": "keys",
@@ -143,6 +171,9 @@
   "id": "meditate-with-lucia",
   "name": "Meditate with Lucia",
   "nameDe": "Meditiere mit Lucia",
+  "aka": [
+   "Meditation mit Lucia"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "down-to-earth",
@@ -167,7 +198,7 @@
   "missable": false,
   "description": "Folgen Sie den Signalen und suchen Sie in vier Bereichen des Sumpfes nach verlorenen Drogenpaketen.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/finde-die-verlorenen-drogen",
-  "giver": "Donnie",
+  "giver": "Donnie, Brian Heder",
   "item": "find-lost-drugs",
   "art": {
    "loc": "keys",
@@ -178,7 +209,10 @@
  {
   "id": "clock-out",
   "name": "Clock Out",
-  "nameDe": "Ausstempeln",
+  "nameDe": "Feierabend",
+  "aka": [
+   "Ausstempeln"
+  ],
   "kind": "optional",
   "chapter": 1,
   "after": "day-release",
@@ -199,7 +233,7 @@
   "nameDe": "Läute die Glocke!",
   "kind": "optional",
   "chapter": 1,
-  "after": "clear-skies",
+  "after": "building-a-life",
   "missable": true,
   "description": "Cal überredet Jason zu ein paar Drinks im Rusty Anchor, und die Nacht endet damit, dass Jason sich vergewissert, dass sein Freund unversehrt nach Hause kommt.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/laute-die-glocke",
@@ -231,13 +265,16 @@
  {
   "id": "pick-up-a-gun",
   "name": "Pick Up a Gun",
-  "nameDe": "Nimm eine Waffe auf",
+  "nameDe": "Besorge dir eine Waffe",
+  "aka": [
+   "Nimm eine Waffe auf"
+  ],
   "kind": "optional",
   "chapter": 2,
   "after": "girls-trip",
   "missable": false,
   "description": "Geh zu Gellhorn Outfitters, um eine Waffe zu kaufen, oder hol dir eine deiner Waffen aus dem Schließfach.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/pick-up-a-gun",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/waffe-aufheben",
   "giver": "Lucia Caminos",
   "art": {
    "loc": "gellhorn",
@@ -248,13 +285,16 @@
  {
   "id": "thrillbillies",
   "name": "Thrillbillies",
-  "nameDe": "Thrillbillies",
+  "nameDe": "Thrillbillys",
+  "aka": [
+   "Schaue beim Mud Club vorbei"
+  ],
   "kind": "optional",
   "chapter": 2,
   "after": "coffee-break",
   "missable": false,
   "description": "Im Thrillbilly Mud Club gibt es Preisgelder zu gewinnen – für jeden, der bereit ist, sich schmutzig zu machen.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/thrillbillies",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/thrillbillies",
   "giver": "Billy",
   "art": {
    "loc": "gellhorn",
@@ -265,13 +305,17 @@
  {
   "id": "twist-wrist-smash-grab",
   "name": "Twist Wrist, Smash, Grab",
-  "nameDe": "Gas geben, zuschlagen, abhauen",
+  "nameDe": "Losbrettern, plattmachen, ausnehmen",
+  "aka": [
+   "Gas geben, zuschlagen, abhauen",
+   "Begleite Billy bei einem Job"
+  ],
   "kind": "optional",
   "chapter": 2,
   "after": "coffee-break",
   "missable": false,
   "description": "Billy is planning a job and needs one more rider to join his crew.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/twist-wrist-smash-grab",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/handgelenk-verdrehen-schlagen-greifen",
   "giver": "Billy",
   "art": {
    "loc": "gellhorn",
@@ -282,13 +326,16 @@
  {
   "id": "hit-avery-pawn",
   "name": "Hit Avery Pawn",
-  "nameDe": "Avery Pawn ausrauben",
+  "nameDe": "Überfalle Avery Pawn",
+  "aka": [
+   "Avery Pawn ausrauben"
+  ],
   "kind": "optional",
   "chapter": 2,
   "after": "coffee-break",
   "missable": false,
   "description": "Lucia suggests hitting Avery Pawn in Port Gellhorn together, a shop full of valuables.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/hit-avery-pawn",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/hit-avery-pawn",
   "giver": "Lucia Caminos",
   "art": {
    "loc": "gellhorn",
@@ -299,13 +346,17 @@
  {
   "id": "hit-kingpin-bowling",
   "name": "Hit Kingpin Bowling",
-  "nameDe": "Kingpin Bowling ausrauben",
+  "nameDe": "Überfalle Kingpin Bowling",
+  "aka": [
+   "Kingpin Bowling ausrauben",
+   "Kingpin Bowling"
+  ],
   "kind": "optional",
   "chapter": 2,
   "after": "coffee-break",
   "missable": false,
   "description": "The bowling alley has been taken over by Kolt & Associates and looks like a good next target.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/hit-kingpin-bowling",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/kingpin-bowling",
   "giver": "Lucia Caminos",
   "art": {
    "loc": "gellhorn",
@@ -317,12 +368,15 @@
   "id": "impounded-vehicle",
   "name": "Impounded Vehicle",
   "nameDe": "Beschlagnahmtes Fahrzeug",
+  "aka": [
+   "Lucias beschlagnahmtes Fahrzeug"
+  ],
   "kind": "optional",
   "chapter": 2,
   "after": "coffee-break",
   "missable": false,
   "description": "Lucias Auto wurde beschlagnahmt und sie muss es zurückbekommen.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/impounded-vehicle",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/beschlagnahmtes-fahrzeug",
   "giver": "Lucia Caminos",
   "art": {
    "loc": "gellhorn",
@@ -333,13 +387,16 @@
  {
   "id": "get-your-wheels",
   "name": "Get Your Wheels",
-  "nameDe": "Besorg dir ein Auto",
+  "nameDe": "Besorge dir ein Fahrzeug",
+  "aka": [
+   "Besorg dir ein Auto"
+  ],
   "kind": "optional",
   "chapter": 3,
   "after": "mami-knows-best",
   "missable": false,
   "description": "Get yourself a set of wheels in Vice City.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/get-your-wheels",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/hol-dir-dein-auto",
   "art": {
    "loc": "vice",
    "motif": "convertible",
@@ -349,13 +406,16 @@
  {
   "id": "race-against-yago",
   "name": "Race Against Yago",
-  "nameDe": "Rennen gegen Yago",
+  "nameDe": "Fahre ein Rennen gegen Yago",
+  "aka": [
+   "Rennen gegen Yago"
+  ],
   "kind": "optional",
   "chapter": 3,
   "after": "steal-the-zorrusso-for-randy",
   "missable": true,
   "description": "Fordere Yago zu einem Wettlauf heraus. Zeitkritisch und leicht zu verpassen.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/race-against-yago",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/rennen-gegen-yago",
   "giver": "Yago",
   "item": "race-against-yago",
   "art": {
@@ -367,13 +427,17 @@
  {
   "id": "this-is-a-free-call-from",
   "name": "Pick Up Shayna",
-  "nameDe": "Hol Shayna ab",
+  "nameDe": "Dieser kostenlose Anruf ist von …",
+  "aka": [
+   "Hol Shayna ab",
+   "Hole Shayna ab"
+  ],
   "kind": "optional",
   "chapter": 3,
   "after": "south-leonida-real-estate",
   "missable": true,
   "description": "Jemand braucht Lucia, um abgeholt zu werden. Zeitkritisch und leicht zu verpassen.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/this-is-a-free-call-from",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/dies-ist-ein-kostenloser-anruf-von",
   "giver": "Shayna",
   "item": "free-call",
   "art": {
@@ -385,13 +449,16 @@
  {
   "id": "attend-eddie-acostas-party",
   "name": "Attend Eddie Acosta's Party",
-  "nameDe": "Besuchen Sie Eddie Acostas Party",
+  "nameDe": "Gehe zu Eddie Acostas Party",
+  "aka": [
+   "Besuchen Sie Eddie Acostas Party"
+  ],
   "kind": "optional",
   "chapter": 4,
-  "after": "another-life",
-  "missable": false,
+  "after": "pool-day",
+  "missable": true,
   "description": "Eddie Acosta veranstaltet eine Party, und du bist eingeladen.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/attend-eddie-acostas-party",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/besuchen-eddie-acostas-party",
   "giver": "Eddie Acosta",
   "art": {
    "loc": "vice",
@@ -402,7 +469,10 @@
  {
   "id": "its-a-date",
   "name": "It's a Date!",
-  "nameDe": "Es ist ein Date!",
+  "nameDe": "Date Night",
+  "aka": [
+   "Es ist ein Date!"
+  ],
   "kind": "optional",
   "chapter": 4,
   "after": "heavy-lifting",
@@ -418,13 +488,17 @@
  {
   "id": "bad-driver",
   "name": "Bad Driver!",
-  "nameDe": "Schlechter Fahrer!",
+  "nameDe": "Böser Fahrer!",
+  "aka": [
+   "Schlechter Fahrer!",
+   "Finde Felipe"
+  ],
   "kind": "optional",
   "chapter": 4,
-  "after": "photo-shoot",
+  "after": "party-hard",
   "missable": false,
   "description": "Track down Felipe.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/bad-driver",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/schlechter-fahrer",
   "giver": "Andrea",
   "item": "bad-driver",
   "art": {
@@ -436,13 +510,17 @@
  {
   "id": "thats-where-the-money-is",
   "name": "That's Where the Money Is…",
-  "nameDe": "Dort liegt das Geld…",
+  "nameDe": "Da gibt's Geld zu holen …",
+  "aka": [
+   "Dort liegt das Geld…",
+   "Warte beim Café"
+  ],
   "kind": "optional",
   "chapter": 4,
   "after": "vcia-takedown",
   "missable": false,
   "description": "Yasmani hat einen Tipp zu einem Geldtransporter, der Sie direkt zu einem Banktresor führen könnte.",
-  "url": "https://www.gtabase.com/de/gta-6/missions/thats-where-the-money-is",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/da-liegt-das-geld",
   "giver": "Yasmani",
   "art": {
    "loc": "vice",
@@ -452,8 +530,13 @@
  },
  {
   "id": "search-for-the-skunk-ape",
-  "name": "Search for the Skunk Ape",
-  "nameDe": "Search for the Skunk Ape",
+  "name": "Skunk Apeology 101",
+  "nameDe": "Skunk-Apeologie für Anfänger",
+  "aka": [
+   "Search for the Skunk Ape",
+   "Hilf bei der Suche nach dem Skunk Ape",
+   "Skunk-Affenkunde 101"
+  ],
   "kind": "stranger",
   "giver": "Kirk",
   "chapter": 1,
@@ -469,7 +552,10 @@
  {
   "id": "search-for-tree-effigies",
   "name": "Search for Tree Effigies",
-  "nameDe": "Search for Tree Effigies",
+  "nameDe": "Suche nach Baumpuppen",
+  "aka": [
+   "Suche nach Baumfiguren"
+  ],
   "kind": "stranger",
   "giver": "Kirk",
   "chapter": 1,
@@ -485,7 +571,11 @@
  {
   "id": "help-kirk-find-mr-mangrove",
   "name": "Help Kirk Find Mr. Mangrove",
-  "nameDe": "Hilf Kirk, Herrn Mangrove zu finden",
+  "nameDe": "Fortgeschrittene Skunk-Apeonomie",
+  "aka": [
+   "Hilf Kirk, Herrn Mangrove zu finden",
+   "Hilf Kirk, Mr. Mangrove zu finden"
+  ],
   "kind": "stranger",
   "giver": "Kirk",
   "chapter": 1,
@@ -531,9 +621,37 @@
   }
  },
  {
+  "id": "search-the-dive-sites",
+  "name": "Search the Dive Sites",
+  "nameDe": "Durchsuche die Tauchspots",
+  "aka": [
+   "Tauchplätze durchsuchen",
+   "Durchsuche die Tauchposts",
+   "Kentons Schätze",
+   "Arbeite für Kenton",
+   "Check in with Kenton"
+  ],
+  "kind": "stranger",
+  "giver": "Kenton",
+  "chapter": 1,
+  "after": "island-dreams",
+  "missable": false,
+  "description": "Schatzsucher Kenton aus Key Lento schickt Jason zu versunkenen Wracks vor der Küste. Mit Taucherausrüstung und Metalldetektor holst du Fundstücke vom Meeresgrund – neue Tauchplätze kommen nach und nach dazu.",
+  "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+  "art": {
+   "loc": "keys",
+   "motif": "wreck",
+   "time": "day"
+  }
+ },
+ {
   "id": "check-out-mckittrick-farm",
   "name": "Check Out McKittrick Farm",
-  "nameDe": "Besuchen Sie die McKittrick Farm",
+  "nameDe": "Agrarflug",
+  "aka": [
+   "Besuchen Sie die McKittrick Farm",
+   "Begib dich zur McKittrick Farm"
+  ],
   "kind": "stranger",
   "giver": "Kyle",
   "chapter": 2,
@@ -549,7 +667,11 @@
  {
   "id": "collect-chemicals-for-kyle",
   "name": "Collect Chemicals for Kyle",
-  "nameDe": "Sammle Chemikalien für Kyle",
+  "nameDe": "Gefahrgut",
+  "aka": [
+   "Sammle Chemikalien für Kyle",
+   "Beschaffe Chemikalien für Kyle"
+  ],
   "kind": "stranger",
   "giver": "Kyle",
   "chapter": 2,
@@ -565,7 +687,11 @@
  {
   "id": "veteran-hunted",
   "name": "Veteran Hunted",
-  "nameDe": "Veteran gejagt",
+  "nameDe": "Von Veteranen gejagt",
+  "aka": [
+   "Veteran gejagt",
+   "Triff Bret"
+  ],
   "kind": "stranger",
   "giver": "Bret Vogel",
   "chapter": 2,
@@ -581,7 +707,10 @@
  {
   "id": "steal-vehicles-for-moses",
   "name": "Steal Vehicles for Moses",
-  "nameDe": "Fahrzeuge für Moses stehlen",
+  "nameDe": "Stiehl Fahrzeuge für Moses",
+  "aka": [
+   "Fahrzeuge für Moses stehlen"
+  ],
   "kind": "stranger",
   "giver": "Moses",
   "chapter": 2,
@@ -597,7 +726,10 @@
  {
   "id": "collect-moses-gift",
   "name": "Collect Moses' Gift",
-  "nameDe": "Sammle Moses' Geschenk",
+  "nameDe": "Hole Moses' Geschenk ab",
+  "aka": [
+   "Sammle Moses' Geschenk"
+  ],
   "kind": "stranger",
   "giver": "Moses",
   "chapter": 2,
@@ -613,7 +745,13 @@
  {
   "id": "brets-hunting-decks",
   "name": "Bret's Hunting Decks",
-  "nameDe": "Brets Jagddecks",
+  "nameDe": "Jagdset",
+  "aka": [
+   "Brets Jagddecks",
+   "Brets Jagdsets",
+   "Jagdsets",
+   "Vervollständigte Jagdsets"
+  ],
   "kind": "stranger",
   "giver": "Bret Vogel",
   "chapter": 2,
@@ -631,6 +769,7 @@
   "name": "Gellhorn's Missing Tourists",
   "nameDe": "Gellhorns vermisste Touristen",
   "kind": "stranger",
+  "giver": "Alvan West",
   "chapter": 2,
   "missable": false,
   "description": "In Port Gellhorn verschwinden immer wieder Touristen, und die Spur führt zu einem verlassenen Lagerhaus mitten in der Stadt.",
@@ -644,12 +783,17 @@
  {
   "id": "missing-person",
   "name": "Missing Persons",
-  "nameDe": "Missing Persons",
+  "nameDe": "Vermisste Person",
+  "aka": [
+   "Kehre zum Trophäenraum zurück",
+   "Vermisste Personen"
+  ],
   "kind": "stranger",
+  "giver": "Alvan West",
   "chapter": 2,
   "missable": false,
   "description": "Die Tipp-Hotline hat noch eine letzte Bitte: Treffen Sie sich persönlich im Trophäenraum in Port Gellhorn.",
-  "url": "https://www.gtabase.com/de/gta-6/strangers/missing-person",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/vermisste-person",
   "art": {
    "loc": "gellhorn",
    "motif": "phone",
@@ -672,6 +816,83 @@
   }
  },
  {
+  "id": "defeat-satan",
+  "name": "Defeat Satan",
+  "nameDe": "Besiege Satan",
+  "aka": [
+   "Circles of Hell"
+  ],
+  "kind": "stranger",
+  "chapter": 2,
+  "missable": false,
+  "description": "Zwei Metal-Fans feiern spätnachts in einer offenen Garage im Norden von Port Gellhorn – wer mitfeiert, erlebt eine Nacht, die ganz anders endet als gedacht. Geheime Mission ohne Kartenmarkierung. Die Garage ist etwa zwischen 22 und 1 Uhr offen.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/satan-besiegen",
+  "art": {
+   "loc": "gellhorn",
+   "motif": "home",
+   "time": "night"
+  }
+ },
+ {
+  "id": "manhunt-hyde-island",
+  "name": "Manhunt (Hyde Island)",
+  "nameDe": "Menschenjagd (Hyde Island)",
+  "aka": [
+   "Entführung auf Hyde Island",
+   "Fahndung auf Hyde Island",
+   "Manhunt"
+  ],
+  "kind": "stranger",
+  "chapter": 2,
+  "missable": false,
+  "description": "Auf Hyde Island im Norden von Lummox County macht ein maskierter Jäger mit seinem Hund Jagd auf dich. Ohne eigene Ausrüstung musst du dir Waffen zusammensuchen und überleben – geheime Mission ohne Markierung.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/fahndung-auf-hyde-island",
+  "art": {
+   "loc": "country",
+   "motif": "dog",
+   "time": "night"
+  }
+ },
+ {
+  "id": "mushroom-trip",
+  "name": "Mushroom Trip (Obstacle Course)",
+  "nameDe": "Pilztrip (Hindernisparcours)",
+  "aka": [
+   "Mushroom Trip"
+  ],
+  "kind": "stranger",
+  "chapter": 2,
+  "missable": false,
+  "description": "Wer am Ufer des Lake Tallaloko von einem mysteriösen Fund in einem orangen Container kostet, landet in einem verrückten Hindernisparcours. Versteckte Mission ohne Auftraggeber oder Markierung.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/pilztrip",
+  "art": {
+   "loc": "country",
+   "motif": "package",
+   "time": "dusk"
+  }
+ },
+ {
+  "id": "scarlet-sun",
+  "name": "Scarlet Sun (Aura Reading)",
+  "nameDe": "Scarlet Sun (Aura-Lesung)",
+  "aka": [
+   "Scharlachrote Sonne (Aura-Lesung)",
+   "Scharlachrote Sonne",
+   "Return to Scarlet"
+  ],
+  "kind": "stranger",
+  "giver": "Scarlet Sun",
+  "chapter": 2,
+  "missable": false,
+  "description": "Die selbsternannte Hellseherin Scarlet Sun liest an ihrem Straßenstand in Grayson die Aura. Einige Tage nach der ersten Sitzung meldet sie sich für einen zweiten Termin, der unheimlich wird.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/scharlachrote-sonne",
+  "art": {
+   "loc": "country",
+   "motif": "lotus",
+   "time": "day"
+  }
+ },
+ {
   "id": "join-a-street-race",
   "name": "Join a Street Race",
   "nameDe": "Nimm an einem Straßenrennen teil",
@@ -691,6 +912,9 @@
   "id": "bumper-to-bumper",
   "name": "Bumper to Bumper",
   "nameDe": "Stoßstange an Stoßstange",
+  "aka": [
+   "Sei Yagos Mentor"
+  ],
   "kind": "stranger",
   "giver": "Yago",
   "chapter": 3,
@@ -706,10 +930,14 @@
  {
   "id": "buddy",
   "name": "Buddy?",
-  "nameDe": "Kumpel?",
+  "nameDe": "Buddy ...?",
+  "aka": [
+   "Kumpel?",
+   "Schaue nach Kyle"
+  ],
   "kind": "stranger",
   "giver": "Kyle",
-  "chapter": 3,
+  "chapter": 2,
   "missable": false,
   "description": "Geh und sieh nach Kyle.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/kumpel",
@@ -722,7 +950,11 @@
  {
   "id": "mall-rats",
   "name": "Mall Rats",
-  "nameDe": "Einkaufszentrum-Ratten",
+  "nameDe": "Einkaufsbummel",
+  "aka": [
+   "Einkaufszentrum-Ratten",
+   "Begleite Billy bei einem Job"
+  ],
   "kind": "stranger",
   "giver": "Billy",
   "chapter": 3,
@@ -739,6 +971,9 @@
   "id": "brother-to-brother",
   "name": "Brother to Brother",
   "nameDe": "Bruder zu Bruder",
+  "aka": [
+   "Unterstütze Yago"
+  ],
   "kind": "stranger",
   "giver": "Yago",
   "chapter": 3,
@@ -754,7 +989,11 @@
  {
   "id": "the-impaler",
   "name": "The Impaler",
-  "nameDe": "Der Pfähler",
+  "nameDe": "Der Impaler",
+  "aka": [
+   "Der Pfähler",
+   "Stiehl den Impaler"
+  ],
   "kind": "stranger",
   "giver": "Billy",
   "chapter": 3,
@@ -770,7 +1009,10 @@
  {
   "id": "hometown-heroes",
   "name": "Hometown Heroes",
-  "nameDe": "Helden der Heimatstadt",
+  "nameDe": "Helden der Heimat",
+  "aka": [
+   "Helden der Heimatstadt"
+  ],
   "kind": "stranger",
   "giver": "Billy",
   "chapter": 3,
@@ -786,7 +1028,12 @@
  {
   "id": "climbing-the-cellerichain",
   "name": "Climbing the Cellerichain",
-  "nameDe": "Besteigung der Cellerichain",
+  "nameDe": "Die Spitze der Celleri-archie",
+  "aka": [
+   "Besteigung der Cellerichain",
+   "Besuche Andys neues Haus",
+   "Liefere Cellerica-Produkte"
+  ],
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
@@ -802,7 +1049,10 @@
  {
   "id": "pay-the-cellerica-fee",
   "name": "Pay the Cellerica Fee",
-  "nameDe": "Bezahlen Sie die Cellerica-Gebühr",
+  "nameDe": "Bezahle die Cellerica-Gebühr",
+  "aka": [
+   "Bezahlen Sie die Cellerica-Gebühr"
+  ],
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
@@ -818,7 +1068,10 @@
  {
   "id": "peach",
   "name": "Peach!",
-  "nameDe": "Pfirsich!",
+  "nameDe": "PEACH!",
+  "aka": [
+   "Pfirsich!"
+  ],
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
@@ -834,7 +1087,10 @@
  {
   "id": "read-the-label",
   "name": "Read the Label",
-  "nameDe": "Lesen Sie das Etikett",
+  "nameDe": "Lesen Sie die Packungsbeilage",
+  "aka": [
+   "Lesen Sie das Etikett"
+  ],
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
@@ -850,7 +1106,7 @@
  {
   "id": "puff-puff-pass",
   "name": "Puff Puff Pass",
-  "nameDe": "Puff Puff Pass",
+  "nameDe": "Verdampft",
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
@@ -867,6 +1123,9 @@
   "id": "yasmanis-atm-jobs",
   "name": "Yasmani's ATM Jobs",
   "nameDe": "Yasmanis Geldautomatenjobs",
+  "aka": [
+   "Geldautomaten knacken"
+  ],
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
@@ -882,7 +1141,11 @@
  {
   "id": "yasmanis-payday-loans-jobs",
   "name": "Yasmani's Payday Loans Jobs",
-  "nameDe": "Jobs bei Yasmani's Payday Loans",
+  "nameDe": "Payday-Loans-Jobs von Yasmani",
+  "aka": [
+   "Jobs bei Yasmani's Payday Loans",
+   "Payday-Loans-Jobs"
+  ],
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
@@ -898,7 +1161,10 @@
  {
   "id": "tail-the-security-van",
   "name": "Tail the Security Van",
-  "nameDe": "Verfolge den Sicherheitswagen",
+  "nameDe": "Folge dem Sicherheitstransporter unauffällig",
+  "aka": [
+   "Verfolge den Sicherheitswagen"
+  ],
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
@@ -909,6 +1175,25 @@
    "loc": "vice",
    "motif": "atm",
    "time": "dusk"
+  }
+ },
+ {
+  "id": "steal-the-gold-blammer",
+  "name": "Steal the Gold Blammer",
+  "nameDe": "Stiehl den Gold Blammer",
+  "aka": [
+   "Stehle den Gold Blammer"
+  ],
+  "kind": "stranger",
+  "giver": "Yasmani",
+  "chapter": 3,
+  "missable": false,
+  "description": "Yasmanis neuer Tipp: Eine goldene Kette steckt in einem von vier Läden in Rockridge. Welcher es ist, musst du selbst herausfinden – am besten, ohne die Polizei aufzuschrecken.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/gold-stehlen-blammer",
+  "art": {
+   "loc": "vice",
+   "motif": "necklace",
+   "time": "night"
   }
  },
  {
@@ -928,9 +1213,92 @@
   }
  },
  {
+  "id": "dale-mamba",
+  "name": "Dale Mamba",
+  "nameDe": "¡Dale Mamba!",
+  "aka": [
+   "Stiehl die Declasse Mamba GT"
+  ],
+  "kind": "stranger",
+  "giver": "Randy",
+  "chapter": 3,
+  "missable": false,
+  "description": "Für Randy sollst du einen klassischen Mamba GT von einem bewachten Anwesen auf Leaf Links holen. Der Schlüsselkloner versagt hier – der echte Schlüssel liegt im Haus.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/dale-mamba",
+  "art": {
+   "loc": "vice",
+   "motif": "muscle",
+   "time": "day"
+  }
+ },
+ {
+  "id": "mansion-thrax",
+  "name": "Mansion Thrax",
+  "nameDe": "Thraxionskontrolle",
+  "aka": [
+   "Villa Thrax",
+   "Stiehl den Truffade Thrax"
+  ],
+  "kind": "stranger",
+  "giver": "Randy",
+  "chapter": 3,
+  "missable": false,
+  "description": "Randys seltenster Wunsch: ein Truffade Thrax, der beim Spa-Club auf Dalton Island parkt. Die Insel erreichst du nur per Fähre, Boot oder Heli, und der Besitzer hat Leibwächter.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/villa-thrax",
+  "art": {
+   "loc": "vice",
+   "motif": "sports",
+   "time": "dusk"
+  }
+ },
+ {
+  "id": "delivery-day",
+  "name": "Delivery Day",
+  "nameDe": "Liefertag",
+  "kind": "stranger",
+  "giver": "Randy",
+  "chapter": 3,
+  "missable": false,
+  "description": "Randys gesammelte Autos sollen außer Landes. Begleite seinen Konvoi vom Showroom in Balsero bis zum Hafen und halte unterwegs Angreifer fern.",
+  "url": "https://www.gtabase.com/gta-6/strangers/delivery-day",
+  "art": {
+   "loc": "vice",
+   "motif": "car",
+   "time": "day"
+  }
+ },
+ {
+  "id": "collect-the-tempesta",
+  "name": "Collect the Tempesta",
+  "nameDe": "Hol die Tempesta ab",
+  "aka": [
+   "Sammeln Sie die Tempesta",
+   "Sammle die Tempesta",
+   "Pegassi Goldrausch-Tempesta"
+  ],
+  "kind": "stranger",
+  "giver": "Randy",
+  "chapter": 3,
+  "missable": false,
+  "description": "Randy bedankt sich für die erledigten Aufträge mit einer Überraschung, die in einer Garage in Balsero auf dich wartet.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/sammle-die-tempesta",
+  "art": {
+   "loc": "vice",
+   "motif": "key",
+   "time": "dusk"
+  }
+ },
+ {
   "id": "take-out-kitty-litter",
   "name": "Take Out Kitty Litter",
-  "nameDe": "Katzenstreu entfernen",
+  "nameDe": "Ziehe das Katzenstreu aus dem Verkehr",
+  "aka": [
+   "Katzenstreu entfernen",
+   "Zerstöre das Drogenlabor",
+   "Katzenstreulabore",
+   "Labor in Balsero",
+   "Labor in Crosstown"
+  ],
   "kind": "stranger",
   "giver": "Tyrone",
   "chapter": 3,
@@ -946,7 +1314,10 @@
  {
   "id": "spin-on-this",
   "name": "Spin On This",
-  "nameDe": "Dreh es mal so",
+  "nameDe": "Spin on This",
+  "aka": [
+   "Dreh es mal so"
+  ],
   "kind": "stranger",
   "giver": "Tyrone",
   "chapter": 3,
@@ -962,7 +1333,10 @@
  {
   "id": "dunks-robbery-tips",
   "name": "Dunk's Robbery Tips",
-  "nameDe": "Dunks Raubtipps",
+  "nameDe": "Überfalltipps von Dunk",
+  "aka": [
+   "Dunks Raubtipps"
+  ],
   "kind": "stranger",
   "giver": "Dunk",
   "chapter": 3,
@@ -978,7 +1352,10 @@
  {
   "id": "sisters-of-the-sea",
   "name": "Sisters of the Sea",
-  "nameDe": "Schwestern des Meeres",
+  "nameDe": "Meeresschwestern",
+  "aka": [
+   "Schwestern des Meeres"
+  ],
   "kind": "stranger",
   "giver": "Rosebud",
   "chapter": 3,
@@ -1058,7 +1435,10 @@
  {
   "id": "trial-by-tire",
   "name": "Trial by Tire",
-  "nameDe": "Feuerprobe auf Rädern",
+  "nameDe": "Reifenprobe",
+  "aka": [
+   "Feuerprobe auf Rädern"
+  ],
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
@@ -1074,7 +1454,11 @@
  {
   "id": "quit-your-job-sell-your-house",
   "name": "Quit Your Job, Sell Your House",
-  "nameDe": "Kündige deinen Job, verkaufe dein Haus",
+  "nameDe": "Schmeiß den Job, verkauf das Haus",
+  "aka": [
+   "Kündige deinen Job, verkaufe dein Haus",
+   "Hilf Papa Audacity"
+  ],
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
@@ -1090,13 +1474,17 @@
  {
   "id": "audacity-stunts",
   "name": "AudaCity Stunts",
-  "nameDe": "AudaCity Stunts",
+  "nameDe": "AudaCity-Stunts",
+  "aka": [
+   "AudaCity-Stunts: Downtown",
+   "AudaCity-Stunts: VCIA"
+  ],
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
   "missable": false,
   "description": "Schüren Sie die Vorfreude auf AudaCity mit einer Reihe von Stunt-Sprüngen rund um Vice City.",
-  "url": "https://www.gtabase.com/de/gta-6/strangers/audacity-stunts",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/dreiste-stunts",
   "art": {
    "loc": "vice",
    "motif": "flag",
@@ -1106,13 +1494,16 @@
  {
   "id": "catching-a-whale",
   "name": "Catching a Whale",
-  "nameDe": "Catching a Whale",
+  "nameDe": "Walfang",
+  "aka": [
+   "Hilf Papa Audacity"
+  ],
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
   "missable": false,
   "description": "Papa Kühnheit plant etwas Großes und braucht einen Piloten. Treffen Sie ihn auf dem Flugplatz Sundown.",
-  "url": "https://www.gtabase.com/de/gta-6/strangers/catching-a-whale",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/einen-wal-fangen",
   "art": {
    "loc": "vice",
    "motif": "flag",
@@ -1122,7 +1513,10 @@
  {
   "id": "the-audacity",
   "name": "The Audacity",
-  "nameDe": "Die Dreistigkeit",
+  "nameDe": "AudaCity",
+  "aka": [
+   "Die Dreistigkeit"
+  ],
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
@@ -1136,9 +1530,107 @@
   }
  },
  {
+  "id": "maritime-disputes",
+  "name": "Maritime Disputes",
+  "nameDe": "Nautische Konflikte",
+  "aka": [
+   "Seestreitigkeiten",
+   "Maritime Dispute"
+  ],
+  "kind": "stranger",
+  "giver": "Kenton",
+  "chapter": 3,
+  "missable": false,
+  "description": "Kenton hat etwas Neues über die Medaillons herausgefunden und ruft Jason nach Key Lento. Von dort geht es erneut hinaus aufs Meer – diesmal mit unerwarteter Begleitung.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/seestreitigkeiten",
+  "art": {
+   "loc": "keys",
+   "motif": "boat",
+   "time": "day"
+  }
+ },
+ {
+  "id": "president-russos-bunkers",
+  "name": "President Russo's Bunkers",
+  "nameDe": "Präsident Russos Bunker",
+  "kind": "stranger",
+  "giver": "Jose Bermudez",
+  "chapter": 3,
+  "missable": false,
+  "description": "Am Freiheits-Denkmal in Downtown Vice City zweifelt ein alter Mann an der offiziellen Version von Präsident Russos Tod. Seine Spur führt zu versteckten Bunkern.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/prasident-russos-bunker",
+  "art": {
+   "loc": "vice",
+   "motif": "statue",
+   "time": "dusk"
+  }
+ },
+ {
+  "id": "project-rumba-brainwashing",
+  "name": "Project Rumba (Brainwashing)",
+  "nameDe": "Projekt Rumba (Gehirnwäsche)",
+  "aka": [
+   "Project Rumba"
+  ],
+  "kind": "stranger",
+  "giver": "Jose Bermudez",
+  "chapter": 3,
+  "missable": false,
+  "description": "Im IAA-Bunker in Big Pine wartet nach den Russo-Bunkern ein seltsamer Stuhl vor einem flimmernden Monitor. Wer Platz nimmt, erlebt ein altes Geheimprogramm am eigenen Leib.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/projekt-rumba-gehirnwasche",
+  "art": {
+   "loc": "swamp",
+   "motif": "phone",
+   "time": "night"
+  }
+ },
+ {
+  "id": "by-invitation-only",
+  "name": "Capri Cops (By Invitation Only)",
+  "nameDe": "Nur auf Einladung (Capri Cops)",
+  "aka": [
+   "Capri Cops (Nur auf Einladung)",
+   "Capri Cops",
+   "By Invitation Only"
+  ],
+  "kind": "stranger",
+  "chapter": 3,
+  "missable": false,
+  "description": "In Capri greift eine korrupte Polizeitruppe auf ihre eigene Weise durch. Lass dich dort festnehmen, um diese geheime Mission ohne Kartenmarkierung auszulösen.",
+  "url": "https://www.gtabase.com/de/gta-6/fremde/nur-auf-einladung",
+  "art": {
+   "loc": "swamp",
+   "motif": "police",
+   "time": "day"
+  }
+ },
+ {
+  "id": "no-paws-clause",
+  "name": "No Paws Clause",
+  "nameDe": "Pfoten verboten",
+  "aka": [
+   "Keine Pfoten-Klausel",
+   "Mann im Fuchskostüm"
+  ],
+  "kind": "stranger",
+  "chapter": 3,
+  "missable": false,
+  "description": "Nachts in Crosstown sitzt ein Mann im Fuchskostüm in der Klemme, umringt von Polizisten. Wer schnell anhält und ihm eine Mitfahrt anbietet, startet diese zufällige Geheimmission. Etwa zwischen 21 und 4 Uhr auf dem Miramar Drive.",
+  "url": "https://www.gtabase.com/de/gta-6/strangers/no-paws-clause",
+  "art": {
+   "loc": "vice",
+   "motif": "van",
+   "time": "night"
+  }
+ },
+ {
   "id": "the-last-mile-passing-the-torch",
   "name": "The Last Mile: Passing the Torch",
-  "nameDe": "Die letzte Meile: Die Übergabe des Staffelstabs",
+  "nameDe": "Die letzte Meile: Die Fackel weiterreichen",
+  "aka": [
+   "Die letzte Meile: Die Übergabe des Staffelstabs",
+   "Die letzte Meile"
+  ],
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
@@ -1154,7 +1646,12 @@
  {
   "id": "the-last-mile-backseat-pilot",
   "name": "The Last Mile: Backseat Pilot",
-  "nameDe": "Die letzte Meile: Der Beifahrer",
+  "nameDe": "Die letzte Meile: Backseat-Pilot",
+  "aka": [
+   "Die letzte Meile: Der Beifahrer",
+   "Petes Lieferungen",
+   "Die letzte Meile"
+  ],
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
@@ -1170,7 +1667,12 @@
  {
   "id": "petes-deliveries-southpoint-airfield",
   "name": "Pete's Deliveries: Southpoint Airfield",
-  "nameDe": "Petes Lieferungen: Flugplatz Southpoint",
+  "nameDe": "Die letzte Meile: Feindliche Übernahme",
+  "aka": [
+   "Petes Lieferungen: Flugplatz Southpoint",
+   "Petes Lieferungen — Southpoint Airfield",
+   "Southpoint Airfield"
+  ],
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
@@ -1186,7 +1688,12 @@
  {
   "id": "petes-deliveries-avery-allen-co",
   "name": "Pete's Deliveries: Avery Allen & Co.",
-  "nameDe": "Pete's Lieferungen: Avery Allen & Co.",
+  "nameDe": "Die letzte Meile: Sturmwetter",
+  "aka": [
+   "Pete's Lieferungen: Avery Allen & Co.",
+   "Petes Lieferungen — Avery Allen & Co.",
+   "Avery Allen & Co."
+  ],
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
@@ -1202,7 +1709,12 @@
  {
   "id": "deliver-packages-pilot-pete",
   "name": "Deliver Packages",
-  "nameDe": "Pakete zustellen",
+  "nameDe": "Die letzte Meile: Ende und aus",
+  "aka": [
+   "Pakete zustellen",
+   "Liefere Pakete aus",
+   "Die letzte Meile"
+  ],
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
