@@ -237,6 +237,11 @@ button.li:active, .li[role=button]:active { background: rgba(252, 240, 216, .04)
 .seg { display: flex; gap: 2px; margin-top: 12px; padding: 3px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
 .seg button { flex: 1; min-height: 38px; padding: 0 8px; border-radius: 9px; color: var(--text-2); font: 600 13.5px/1.2 var(--font); white-space: nowrap; }
 .seg button[aria-pressed=true] { background: var(--surface-3); color: var(--text); }
+/* Neben: fünf Filter – Breite nach Text statt gleich breit, damit „Verfügbar“ ganz passt */
+.seg.seg-many button { flex: 1 1 auto; padding: 0 6px; }
+.filter-note { margin: 10px 2px 0; font-size: 13.5px; color: var(--text-3); }
+.avail-foot { margin-top: 18px; padding: 4px 2px 8px; font-size: 13.5px; color: var(--text-3); }
+.avail-foot .link-btn { margin-top: 2px; }
 .filters { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
 select {
   width: 100%; min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--text);
@@ -317,6 +322,11 @@ dialog.sheet::backdrop { background: rgba(18, 13, 34, .6); animation: fade .2s; 
 .gate { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); font-weight: 600; cursor: pointer; }
 .gate input { width: 22px; height: 22px; accent-color: var(--pink); flex: none; }
 .sheet ul.lost { margin: 10px 0 0; padding-left: 20px; color: var(--text-2); }
+.side-state { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; padding: 10px 12px; border-radius: 12px; font-size: 14.5px; font-weight: 600; background: var(--surface-2); color: var(--text-2); }
+.side-state svg { flex: none; margin-top: 1px; }
+.side-state.available { background: var(--pink-soft); color: var(--text); }
+.side-state.available svg { color: var(--pink); }
+.side-state.missed { background: var(--red-soft); color: var(--text); }
 /* Hilfe „Fortschritt im Spiel“: Kartensymbole als kleine Farbmarken */
 .help .plan { margin-top: 10px; color: var(--text-2); font-size: 14.5px; }
 .help .kv svg { flex: none; color: var(--text-3); margin-top: 1px; }

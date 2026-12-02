@@ -1,7 +1,7 @@
 import {
   nextIndex, itemStatus, urgency, openNow, redItems, itemChapter, missionIndexById,
   defaultState, sanitizeState, safeHttpsUrl, mapTarget, spotLink, spotCategoryLink,
-  moneyPlan, goalMatch, encodeShare, decodeShare, FAMILY_SAVINGS_CAP, sideChapter, sideUnlocked,
+  moneyPlan, goalMatch, encodeShare, decodeShare, FAMILY_SAVINGS_CAP, sideChapter, sideState, sideExpired,
   matchesQuery, similarMissions,
 } from './logic.js';
 import { icon } from './icons.js';
@@ -19,7 +19,8 @@ let tab = 'now';
 let sub = null; // Unterseite im Reiter „Mehr“
 let storyQuery = '';
 let sideQuery = '';
-let sideFilter = 'all';
+const SIDE_FILTER_KEY = 'gta6-side-filter';
+let sideFilter = (() => { try { return localStorage.getItem(SIDE_FILTER_KEY) || 'avail'; } catch { return 'avail'; } })();
 let itemFilters = { q: '', status: 'offen', chapter: '', category: '' };
 let moneyInputs = { cash: '', checking: '', savings: '' };
 let showLater = false;
@@ -80,8 +81,16 @@ const status = (it) => itemStatus(it, state, missions);
 const spoiler = () => state.settings.spoilerProtection;
 const missionById = (id) => missions.find((m) => m.id === id);
 const sideDone = (x) => !!(state.doneSide[x.id] || (x.item && state.doneItems[x.item]));
-/** Verpasst: verknüpfte Aufgabe ist verpasst (z. B. Kapitel vorbei). */
-const sideMissed = (x) => !sideDone(x) && !!x.item && (() => { const it = items.find((i) => i.id === x.item); return it ? status(it) === 'verpasst' : false; })();
+/** Verpasst: Zeitfenster vorbei (`until`) oder verknüpfte Aufgabe verpasst (z. B. Kapitel vorbei). */
+const sideMissed = (x) => !sideDone(x) && (sideExpired(x, missions, nextIdx())
+  || (!!x.item && (() => { const it = items.find((i) => i.id === x.item); return it ? status(it) === 'verpasst' : false; })()));
+const sideById = (id) => sideMissions.find((x) => x.id === id);
+/** done | missed | locked | available – siehe sideState in logic.js. */
+const sideStatus = (x) => sideState(x, {
+  missions, next: nextIdx(),
+  isDone: (id) => { const s = sideById(id); return !!s && sideDone(s); },
+  isMissed: (id) => { const s = sideById(id); return !!s && sideMissed(s); },
+});
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function art(m, title = '') {
@@ -585,21 +594,32 @@ function showMission(m) {
 
 /* ---------- Reiter: Neben ---------- */
 
-const SIDE_FILTERS = [['all', 'Alle'], ['optional', 'Optional'], ['stranger', 'Fremde'], ['open', 'Offen']];
+const SIDE_FILTERS = [['avail', 'Verfügbar'], ['open', 'Offen'], ['all', 'Alle'], ['optional', 'Optional'], ['stranger', 'Fremde']];
 const KIND_LABEL = { optional: 'Optionale Mission', stranger: 'Fremde & Freaks' };
+
+function setSideFilter(v) {
+  sideFilter = v;
+  try { localStorage.setItem(SIDE_FILTER_KEY, v); } catch { /* egal */ }
+  render();
+}
 
 function viewSide() {
   const page = h('div', { class: 'page' });
   const doneCount = sideMissions.filter(sideDone).length;
+  const stateOf = new Map(sideMissions.map((x) => [x.id, sideStatus(x).state]));
+  const avail = sideMissions.filter((x) => stateOf.get(x.id) === 'available');
   page.append(h('div', { class: 'lead' }, h('h1', { class: 'page-title' }, 'Nebenmissionen'),
-    h('div', { class: 'lead-meta' }, `${doneCount} von ${sideMissions.length} erledigt`)));
+    h('div', { class: 'lead-meta' }, `${avail.length} verfügbar · ${doneCount} von ${sideMissions.length} erledigt`)));
   page.append(searchBox('Nebenmission oder Person suchen', sideQuery, (v) => { sideQuery = v; }, 'nq'));
-  page.append(h('div', { class: 'seg', role: 'group', 'aria-label': 'Filter' }, SIDE_FILTERS.map(([v, t]) =>
-    h('button', { 'aria-pressed': String(sideFilter === v), onclick: () => { sideFilter = v; render(); } }, t))));
-  const passes = (x) => (sideFilter === 'all' || sideFilter === 'open' || x.kind === sideFilter) && (sideFilter !== 'open' || !sideDone(x));
-  if (norm(sideQuery)) { page.append(...missionSearch(sideQuery, 'side', passes)); return page; }
-  const list = sideMissions.filter(passes);
-  if (!list.length) { page.append(emptyCard(sideMissions.length ? 'Keine Nebenmission gefunden.' : 'Nebenmissionen konnten nicht geladen werden.')); return page; }
+  page.append(h('div', { class: 'seg seg-many', role: 'group', 'aria-label': 'Filter' }, SIDE_FILTERS.map(([v, t]) =>
+    h('button', { 'aria-pressed': String(sideFilter === v), onclick: () => setSideFilter(v) }, t))));
+  // Die Suche findet immer alle Nebenmissionen (nur die Art-Filter gelten) – sonst „fehlt“ eine gerade gespielte.
+  const kindPass = (x) => !['optional', 'stranger'].includes(sideFilter) || x.kind === sideFilter;
+  if (norm(sideQuery)) { page.append(...missionSearch(sideQuery, 'side', kindPass)); return page; }
+  if (!sideMissions.length) { page.append(emptyCard('Nebenmissionen konnten nicht geladen werden.')); return page; }
+  if (sideFilter === 'avail') { page.append(...availableSide(avail, stateOf)); return page; }
+  const list = sideMissions.filter((x) => kindPass(x) && (sideFilter !== 'open' || !sideDone(x)));
+  if (!list.length) { page.append(emptyCard('Keine Nebenmission gefunden.')); return page; }
   const cur = curChapter();
   const chap = (x) => sideChapter(x, missions) ?? 99;
   const groups = new Map();
@@ -624,17 +644,61 @@ function viewSide() {
   return page;
 }
 
-function sideRow(x, searched = false) {
+/**
+ * Filter „Verfügbar“: nur was nach Story-Stand und erledigten Nebenmissionen jetzt startbar ist.
+ * Zeitkritische zuerst (bald weg), dann der Rest nach Kapitel. Gesperrte bleiben unsichtbar – kein Spoiler.
+ */
+function availableSide(avail, stateOf) {
+  const next = nextIdx();
+  const out = [h('p', { class: 'filter-note' }, 'Nur was du nach deinem Story-Stand jetzt im Spiel starten kannst.')];
+  if (!avail.length) {
+    out.push(h('div', { class: 'card' }, h('div', { class: 'empty' }, icon('circle-check', 26),
+      'Gerade ist keine Nebenmission frei. Spiel in der Story weiter – dann kommen neue dazu.')));
+  }
+  const untilIdx = (x) => (x.until ? missionIndexById(missions, x.until) : Infinity);
+  const urgent = avail.filter((x) => x.until || x.missable).sort((a, b) => untilIdx(a) - untilIdx(b));
+  const rest = avail.filter((x) => !urgent.includes(x));
+  const chap = (x) => sideChapter(x, missions) ?? 99;
+  rest.sort((a, b) => chap(a) - chap(b) || (a.kind === b.kind ? 0 : a.kind === 'optional' ? -1 : 1));
+  if (urgent.length) out.push(sectionH('Bald weg', urgent.length), h('div', { class: 'list' }, urgent.map((x) => sideRow(x, 'avail'))));
+  if (rest.length) out.push(sectionH(urgent.length ? 'Ohne Zeitdruck' : 'Jetzt spielbar', rest.length), h('div', { class: 'list' }, rest.map((x) => sideRow(x, 'avail'))));
+  const later = sideMissions.filter((x) => stateOf.get(x.id) === 'locked').length;
+  const missed = sideMissions.filter((x) => stateOf.get(x.id) === 'missed').length;
+  out.push(h('div', { class: 'avail-foot' },
+    h('div', {}, [later && `${later} weitere schaltest du später frei`, missed && `${missed} verpasst`].filter(Boolean).join(' · ') || 'Alle anderen hast du schon erledigt.'),
+    h('button', { class: 'link-btn', onclick: () => setSideFilter('all') }, icon('list-checks', 16), 'Alle Nebenmissionen zeigen')));
+  if (next === 0) out.splice(1, 0, h('div', { class: 'notice info', style: 'margin-top:12px' }, h('span', { class: 'ic' }, icon('circle-help', 20)),
+    h('div', {}, h('div', { class: 'nt' }, 'Wo stehst du in der Story?'),
+      h('div', { class: 'nb' }, 'Hake im Reiter „Story“ die Missionen ab, die du schon gespielt hast. Dann zeigt dir diese Liste genau, was gerade frei ist.'))));
+  return out;
+}
+
+/** Kurztext, warum eine Nebenmission noch gesperrt ist. */
+function waitText(w) {
+  if (!w) return '';
+  if (w.mission) return `Kommt nach „${mName(missionById(w.mission))}“`;
+  if (w.chapter != null) return `Kommt in ${chapterLabel(w.chapter)}`;
+  if (w.side) return `Erst ${w.side.map((id) => `„${sideById(id)?.nameDe || id}“`).join(' und ')} erledigen`;
+  return '';
+}
+
+/** mode: '' (Liste) | 'search' (Suchtreffer, mit Kapitel) | 'avail' (Filter „Verfügbar“) */
+function sideRow(x, mode = '') {
   const done = sideDone(x);
   const missed = sideMissed(x);
   const c = sideChapter(x, missions);
   const after = missionById(x.after);
-  const locked = !sideUnlocked(x, missions, nextIdx());
+  const st = sideStatus(x);
+  const locked = st.state === 'locked';
+  const until = mode === 'avail' && missionById(x.until);
   const subParts = [
-    searched && c != null ? chapterLabel(c) : null,
+    mode === 'search' && c != null ? chapterLabel(c) : null,
     missed ? 'Verpasst' : null,
-    x.kind === 'stranger' ? (x.giver || 'Fremde & Freaks') : (after && !done && !missed ? `nach „${mName(after)}“` : 'Optional'),
-    locked && !done && !missed ? 'noch nicht frei' : null,
+    x.kind === 'stranger' || mode === 'avail' ? (x.giver || KIND_LABEL[x.kind]) : (after && !done && !missed ? `nach „${mName(after)}“` : 'Optional'),
+    x.who && !done && !missed ? `nur als ${x.who}` : null,
+    until ? `bis „${mName(until)}“` : null,
+    mode === 'avail' && x.viaCall ? 'kommt per Anruf/SMS' : null,
+    locked ? 'noch nicht frei' : null,
   ].filter(Boolean);
   const row = h('div', { class: `li ${done ? 'done' : ''} ${missed ? 'missed' : ''} ${x.missable && !done && !missed ? 'soon' : ''}`, role: 'button', tabindex: 0,
     onclick: () => { if (!row.dataset.swiped) showSide(x); }, onkeydown: (e) => { if (e.key === 'Enter') showSide(x); } },
@@ -642,7 +706,7 @@ function sideRow(x, searched = false) {
   h('div', { class: 'main' },
     h('div', { class: 't' }, x.nameDe),
     x.name !== x.nameDe && h('div', { class: 'en' }, x.name),
-    h('div', { class: 'sub' }, subParts.join(' · '), x.missable && !done && !missed && h('span', {}, h('span', { class: 'sep' }, '·'), 'verpassbar'))),
+    h('div', { class: 'sub' }, subParts.join(' · '), x.missable && !done && !missed && !until && h('span', {}, h('span', { class: 'sep' }, '·'), 'verpassbar'))),
   checkbox(done, `${x.nameDe} erledigt`, () => toggleSide(x), missed));
   row.lastChild.style.margin = '-10px -10px -10px -6px';
   addSwipe(row, { right: () => toggleSide(x), left: () => showSide(x) });
@@ -652,18 +716,31 @@ function sideRow(x, searched = false) {
 function showSide(x) {
   const c = sideChapter(x, missions);
   const after = missionById(x.after);
+  const until = missionById(x.until);
   const done = sideDone(x);
+  const st = sideStatus(x);
   const link = safeHttpsUrl(x.url);
+  const needs = (x.requires || []).map(sideById).filter(Boolean);
+  const stateLine = {
+    available: [icon('circle-check', 18), 'Jetzt im Spiel verfügbar'],
+    locked: [icon('lock', 18), `Noch nicht frei: ${waitText(st.waitFor)}`],
+    missed: [icon('triangle-alert', 18), 'Zeitfenster vorbei – im Spiel nicht mehr zu bekommen'],
+  }[st.state];
   openSheet(art(x, x.nameDe), h('div', { class: 'sheet-body' },
     h('div', { class: 'eyebrow', style: 'text-shadow:none' }, [KIND_LABEL[x.kind], c != null ? chapterLabel(c) : null].filter(Boolean).join(' · ')),
     h('h2', {}, x.nameDe),
     x.name !== x.nameDe && h('div', { class: 'en' }, `Englisch: ${x.name}`),
     x.aka?.length > 0 && h('div', { class: 'en' }, `Auch: ${x.aka.join(' · ')}`),
     x.description && h('p', {}, x.description),
+    stateLine && h('div', { class: `side-state ${st.state}` }, ...stateLine),
+    x.start && h('div', { class: 'note' }, h('b', {}, 'So startest du sie: '), x.start),
     h('div', { class: 'kv' },
       x.giver && h('div', {}, icon('users', 18), `Auftraggeber: ${x.giver}`),
+      x.who && h('div', {}, icon('users', 18), `Nur als ${x.who} spielbar`),
       after && h('div', {}, icon('flag', 18), `Erscheint nach „${mName(after)}“`),
-      x.missable && h('div', {}, icon('triangle-alert', 18), 'Verpassbar – erledige sie, sobald sie auftaucht.')),
+      needs.length > 0 && h('div', {}, icon('list-checks', 18), `Vorher erledigen: ${needs.map((s) => `„${s.nameDe}“`).join(', ')}`),
+      until && h('div', {}, icon('timer', 18), `Nur bis zum Start von „${mName(until)}“`),
+      x.missable && !until && h('div', {}, icon('triangle-alert', 18), 'Verpassbar – erledige sie, sobald sie auftaucht.')),
     h('div', { class: 'btn-row' },
       h('button', { class: `btn ${done ? '' : 'btn-primary'}`, onclick: () => { closeSheet(); toggleSide(x); } }, icon(done ? 'rotate-ccw' : 'check', 18), done ? 'Doch nicht erledigt' : 'Erledigt')),
     link && h('div', { class: 'sources' }, h('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, 'Komplettlösung auf GTABase'))));
@@ -680,11 +757,11 @@ function missionSearch(query, primary, sidePasses = () => true) {
   const story = missions.filter((m) => matchesQuery(m, query));
   const side = sideMissions.filter((x) => sidePasses(x) && matchesQuery(x, query));
   const storyBlock = story.length ? [sectionH(primary === 'story' ? 'Story' : 'In der Story', story.length), h('div', { class: 'list' }, story.map((m) => missionRow(m, next, { searched: true })))] : [];
-  const sideBlock = side.length ? [sectionH(primary === 'side' ? 'Nebenmissionen' : 'Bei den Nebenmissionen', side.length), h('div', { class: 'list' }, side.map((x) => sideRow(x, true)))] : [];
+  const sideBlock = side.length ? [sectionH(primary === 'side' ? 'Nebenmissionen' : 'Bei den Nebenmissionen', side.length), h('div', { class: 'list' }, side.map((x) => sideRow(x, 'search')))] : [];
   if (story.length || side.length) return primary === 'side' ? [...sideBlock, ...storyBlock] : [...storyBlock, ...sideBlock];
   const near = similarMissions(query, [...missions, ...sideMissions]);
   return [
-    ...(near.length ? [sectionH('Meintest du?'), h('div', { class: 'list' }, near.map((x) => (x.kind ? sideRow(x, true) : missionRow(x, next, { searched: true }))))] : []),
+    ...(near.length ? [sectionH('Meintest du?'), h('div', { class: 'list' }, near.map((x) => (x.kind ? sideRow(x, 'search') : missionRow(x, next, { searched: true }))))] : []),
     notFoundHelp(),
   ];
 }

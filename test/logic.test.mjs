@@ -5,7 +5,7 @@ import {
   nextIndex, urgency, openNow, redItems, itemStatus, defaultState,
   sanitizeState, safeHttpsUrl, nextPonrIndex, missionIndexById, itemChapter, mapTarget,
   moneyPlan, goalMatch, encodeShare, decodeShare, encodeFound, decodeFound, spotFlags, spotLink,
-  matchesQuery, similarMissions, normText,
+  matchesQuery, similarMissions, normText, sideState, sideExpired,
 } from '../logic.js';
 
 const missions = JSON.parse(readFileSync(new URL('../data/missions.json', import.meta.url)));
@@ -289,4 +289,57 @@ test('Andere Namen (aka): gültig, und alte App-Namen und Kartentexte finden die
   assert.ok(find('Tauchspots').includes('search-the-dive-sites'));
   assert.ok(find('Capri Cops').includes('by-invitation-only'));
   assert.ok(find('Fuchskostüm').includes('no-paws-clause'));
+});
+
+test('Nebenmissionen „Verfügbar“: Story-Stand, Voraussetzungen, Zeitfenster', () => {
+  const ms = [
+    { id: 'a', chapter: 1 }, { id: 'b', chapter: 1 }, { id: 'c', chapter: 2 }, { id: 'd', chapter: 2 }, { id: 'e', chapter: 3 },
+  ];
+  const done = new Set(); const missed = new Set();
+  const st = (sm, next) => sideState(sm, { missions: ms, next, isDone: (id) => done.has(id), isMissed: (id) => missed.has(id) });
+  // after: erst nach gespielter Story-Mission
+  const s1 = { id: 's1', chapter: 1, after: 'b' };
+  assert.deepEqual(st(s1, 1), { state: 'locked', waitFor: { mission: 'b' } });
+  assert.equal(st(s1, 2).state, 'available');
+  // ohne after: Kapitel muss erreicht sein (Kapitel der nächsten Mission)
+  const s2 = { id: 's2', chapter: 2 };
+  assert.deepEqual(st(s2, 1), { state: 'locked', waitFor: { chapter: 2 } });
+  assert.equal(st(s2, 2).state, 'available');
+  // requires: Nebenmission davor muss erledigt sein; verpasst sperrt nicht für immer
+  const s3 = { id: 's3', chapter: 1, requires: ['s1'] };
+  assert.deepEqual(st(s3, 3), { state: 'locked', waitFor: { side: ['s1'] } });
+  done.add('s1');
+  assert.equal(st(s3, 3).state, 'available');
+  done.delete('s1'); missed.add('s1');
+  assert.equal(st(s3, 3).state, 'available');
+  // until: mit dem Start dieser Story-Mission weg – solange sie die nächste ist, geht es noch
+  const s4 = { id: 's4', chapter: 1, after: 'a', until: 'c' };
+  assert.equal(st(s4, 2).state, 'available');
+  assert.equal(sideExpired(s4, ms, 2), false);
+  assert.equal(st(s4, 3).state, 'missed');
+  // erledigt schlägt alles; Story fertig: nichts mehr gesperrt durch Kapitel
+  done.add('s4');
+  assert.equal(st(s4, 3).state, 'done');
+  assert.equal(st({ id: 's5', chapter: 3 }, ms.length).state, 'available');
+});
+
+test('Nebenmissionen: Freischalt-Felder verweisen auf vorhandene Missionen', () => {
+  const side = JSON.parse(readFileSync(new URL('../data/sidemissions.json', import.meta.url)));
+  const ids = new Set(side.map((x) => x.id));
+  for (const x of side) {
+    if (x.until) {
+      assert.ok(missionIndexById(missions, x.until) >= 0, `${x.id}: until ${x.until}`);
+      if (x.after) assert.ok(missionIndexById(missions, x.after) < missionIndexById(missions, x.until), `${x.id}: after vor until`);
+    }
+    for (const r of x.requires || []) assert.ok(ids.has(r) && r !== x.id, `${x.id}: requires ${r}`);
+    if ('who' in x) assert.ok(['Jason', 'Lucia'].includes(x.who), `${x.id}: who ${x.who}`);
+    if ('start' in x) assert.ok(typeof x.start === 'string' && x.start.length > 10 && x.start.length < 260, `${x.id}: start`);
+  }
+  // keine Kreise in requires
+  const byId = new Map(side.map((x) => [x.id, x]));
+  const seen = (id, path = new Set()) => {
+    assert.ok(!path.has(id), `Kreis bei ${id}`);
+    for (const r of byId.get(id)?.requires || []) seen(r, new Set([...path, id]));
+  };
+  for (const x of side) seen(x.id);
 });

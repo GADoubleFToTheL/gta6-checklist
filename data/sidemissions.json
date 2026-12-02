@@ -75,7 +75,7 @@
   "chapter": 1,
   "after": "feng-shui",
   "missable": false,
-  "description": "Bestellen Sie Blumen für Lucia und lassen Sie sie zu ihr nach Hause liefern.",
+  "description": "Bestell Blumen für Lucia und lass sie zu ihr nach Hause liefern.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/blumen-kaufen",
   "giver": "Lucia Caminos",
   "art": {
@@ -116,7 +116,7 @@
   "chapter": 1,
   "after": "feng-shui",
   "missable": false,
-  "description": "Bei Barnacle Beauties können Sie sich die Haare schneiden lassen oder Ihren Bart in Form bringen lassen.",
+  "description": "Bei Barnacle Beauties lässt sich Jason die Haare schneiden oder den Bart in Form bringen.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/hol-dir-den-hack",
   "giver": "Lucia Caminos",
   "art": {
@@ -196,7 +196,7 @@
   "chapter": 1,
   "after": "down-to-earth",
   "missable": false,
-  "description": "Folgen Sie den Signalen und suchen Sie in vier Bereichen des Sumpfes nach verlorenen Drogenpaketen.",
+  "description": "Folge den Signalen und such in vier Ecken des Sumpfs nach verlorenen Drogenpaketen.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/finde-die-verlorenen-drogen",
   "giver": "Donnie, Brian Heder",
   "item": "find-lost-drugs",
@@ -656,7 +656,7 @@
   "giver": "Kyle",
   "chapter": 2,
   "missable": false,
-  "description": "Auf einem Flyer wird eine Pilotenstelle auf der McKittrick Farm angeboten, also schauen Sie vorbei und halten Sie nach Kyle Ausschau.",
+  "description": "Ein Flyer sucht einen Piloten für die McKittrick Farm. Schau dort vorbei und halte nach Kyle Ausschau.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/besucht-die-mckittrick-farm",
   "art": {
    "loc": "country",

@@ -256,6 +256,37 @@ export function sideUnlocked(sm, missions, next) {
   return i < 0 || i < next;
 }
 
+/** Ist das Zeitfenster vorbei? `until` = Story-Mission, mit deren Start die Nebenmission wegfällt. */
+export function sideExpired(sm, missions, next) {
+  if (!sm.until) return false;
+  const i = missionIndexById(missions, sm.until);
+  return i >= 0 && next > i;
+}
+
+/**
+ * Wo steht eine Nebenmission für den Spieler gerade?
+ * - `done`: abgehakt
+ * - `missed`: Zeitfenster vorbei (`until`) oder verknüpfte Aufgabe verpasst
+ * - `locked`: Story-Mission (`after`) noch nicht gespielt, Kapitel noch nicht erreicht (ohne `after`)
+ *   oder eine Nebenmission aus `requires` noch offen – `waitFor` nennt, worauf
+ * - `available`: kann jetzt im Spiel gestartet werden
+ * `isDone(id)` / `isMissed(id)` bekommen Nebenmissions-IDs. Eine verpasste Voraussetzung sperrt nicht für immer.
+ */
+export function sideState(sm, { missions, next, isDone, isMissed = () => false }) {
+  if (isDone(sm.id)) return { state: 'done' };
+  if (isMissed(sm.id) || sideExpired(sm, missions, next)) return { state: 'missed' };
+  if (sm.after) {
+    const i = missionIndexById(missions, sm.after);
+    if (i >= 0 && i >= next) return { state: 'locked', waitFor: { mission: sm.after } };
+  } else if (Number.isInteger(sm.chapter) && missions.length) {
+    const cur = missions[Math.min(next, missions.length - 1)].chapter;
+    if (cur < sm.chapter) return { state: 'locked', waitFor: { chapter: sm.chapter } };
+  }
+  const open = (sm.requires || []).filter((id) => !isDone(id) && !isMissed(id));
+  if (open.length) return { state: 'locked', waitFor: { side: open } };
+  return { state: 'available' };
+}
+
 /* ---------- Fundorte (GTABase-Marker) ---------- */
 
 export const SPOT_ID = /^[a-z0-9]+(?:-[a-z0-9]+)*-\d{3}$/;
