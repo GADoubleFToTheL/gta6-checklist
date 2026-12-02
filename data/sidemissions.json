@@ -9,8 +9,11 @@
   "kind": "optional",
   "chapter": 1,
   "after": "just-a-scratch",
+  "until": "tourist-trap",
+  "who": "Jason",
   "missable": true,
   "description": "Jasons Nachbarin Shirley hat Durst auf Rum und bittet ihn, welchen aus dem Laden zu holen.",
+  "start": "Geh als Jason an Shirleys Haus direkt neben deinem in Key Lento vorbei, dann ruft sie dich zu sich. Nur vor „Touristenfalle“ möglich.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/shirleys-rum-besorgen",
   "giver": "Shirley",
   "item": "shirleys-rum",
@@ -31,8 +34,14 @@
   "kind": "optional",
   "chapter": 1,
   "after": "just-a-scratch",
+  "requires": [
+   "get-shirleys-rum"
+  ],
+  "until": "tourist-trap",
+  "who": "Jason",
   "missable": true,
   "description": "Shirley hat einen ungewöhnlichen Plan, der den Elektromobil ihrer Nachbarin betrifft.",
+  "start": "Etwa einen Spieltag nach „Hole Shirleys Rum“ spricht Shirley dich vor ihrem Haus wieder an. Nur vor „Touristenfalle“ möglich.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/roller-stehlen",
   "giver": "Shirley",
   "item": "steal-scooter",
@@ -54,8 +63,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
-  "missable": false,
+  "until": "coming-home",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Kaufe ein paar Lebensmittel ein und bring sie nach Hause, bevor Lucia ankommt.",
+  "start": "Kommt, wenn Lucia am Morgen nach „Feng Shui“ anruft. Kauf im markierten Laden in Key Lento drei Sachen und bring sie heim – nur vor „Heimkehr“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/lebensmittel-einkaufen",
   "giver": "Lucia Caminos",
   "art": {
@@ -74,8 +87,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
-  "missable": false,
+  "until": "coming-home",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Bestell Blumen für Lucia und lass sie zu ihr nach Hause liefern.",
+  "start": "Kommt nach Lucias Anruf am Morgen nach „Feng Shui“. Kauf am Blumenstand im Süden von Key Lento einen Strauß – nur vor „Heimkehr“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/blumen-kaufen",
   "giver": "Lucia Caminos",
   "art": {
@@ -94,8 +111,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
-  "missable": false,
+  "until": "coming-home",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Schenke Lucia eine Halskette aus dem Schmuckgeschäft „The Siren's Chest“.",
+  "start": "Kommt nach Lucias Anruf am Morgen nach „Feng Shui“. Bestell im Schmuckladen The Siren's Chest in Key Lento die Kette (475 $) – nur vor „Heimkehr“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/kaufe-lucia-eine-halskette",
   "giver": "Lucia Caminos",
   "item": "lucia-necklace",
@@ -115,8 +136,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
-  "missable": false,
+  "until": "coming-home",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Bei Barnacle Beauties lässt sich Jason die Haare schneiden oder den Bart in Form bringen.",
+  "start": "Kommt nach Lucias Anruf am Morgen nach „Feng Shui“. Lass dich im Salon Barnacle Beauties in Key Lento frisieren – nur vor „Heimkehr“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/hol-dir-den-hack",
   "giver": "Lucia Caminos",
   "art": {
@@ -136,8 +161,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
-  "missable": false,
+  "until": "coming-home",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Lucia bittet Jason, in der Bar Manatee's Rest ein paar Kleidungsstücke von ihrem Freund Andy abzuholen.",
+  "start": "Irgendwann nach „Feng Shui“ ruft eine unbekannte Nummer an: Andy. Hol die Kleidung in der Bar Manatee's Rest ab, bevor du Lucia in „Heimkehr“ abholst.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/lucias-kleidung-erhalten",
   "giver": "Lucia Caminos",
   "item": "lucia-clothes-andy",
@@ -157,8 +186,11 @@
   "kind": "optional",
   "chapter": 1,
   "after": "feng-shui",
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Cal bets Jason he can't land a stoplight parrotfish heavier than 2 lbs.",
+  "start": "Nach „Feng Shui“ fordert Cal dich per SMS heraus. Fahr mit einem Boot zur markierten Stelle in der Gambit Bay und fang einen Papageifisch über 2 lbs.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/fang-einen-grosseren-fisch",
   "giver": "Cal Hampton",
   "art": {
@@ -177,8 +209,11 @@
   "kind": "optional",
   "chapter": 1,
   "after": "down-to-earth",
+  "until": "tourist-trap",
+  "who": "Jason",
   "missable": true,
   "description": "Lucia lädt Jason ein, sich einen Moment Zeit zu nehmen und mit ihr in seinem Haus zu meditieren.",
+  "start": "Sprich Lucia am Morgen nach „Boden der Tatsachen“ in Jasons Küche an und folg ihr auf den Balkon. Kein Kartensymbol, nur vor „Touristenfalle“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/meditieren-mit-lucia",
   "giver": "Lucia Caminos",
   "item": "meditation-lucia",
@@ -195,8 +230,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "down-to-earth",
-  "missable": false,
+  "until": "tourist-trap",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Folge den Signalen und such in vier Ecken des Sumpfs nach verlorenen Drogenpaketen.",
+  "start": "Nach „Boden der Tatsachen“ (evtl. schon früher) kommt ein Anruf bzw. eine SMS von Cal, dann erscheinen vier Suchgebiete in den Sümpfen. Nur vor „Touristenfalle“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/finde-die-verlorenen-drogen",
   "giver": "Donnie, Brian Heder",
   "item": "find-lost-drugs",
@@ -216,8 +255,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "day-release",
-  "missable": false,
+  "until": "tourist-trap",
+  "who": "Jason",
+  "viaCall": true,
+  "missable": true,
   "description": "Lucia hat früher Feierabend gemacht und braucht vor 16 Uhr eine Mitfahrgelegenheit nach Hause.",
+  "start": "Am Tag nach „Freigang“ ruft Lucia evtl. an (eher bei hoher Beziehung). Nimm an und hol sie vor 16 Uhr mit dem Auto am Key Lento Community Center ab.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/ausstempeln",
   "giver": "Lucia Caminos",
   "item": "clock-out",
@@ -234,8 +277,12 @@
   "kind": "optional",
   "chapter": 1,
   "after": "building-a-life",
+  "until": "swamped",
+  "who": "Jason",
+  "viaCall": true,
   "missable": true,
   "description": "Cal überredet Jason zu ein paar Drinks im Rusty Anchor, und die Nacht endet damit, dass Jason sich vergewissert, dass sein Freund unversehrt nach Hause kommt.",
+  "start": "Auf dem Weg zu „Unter aller Sau“ schreibt dir Cal. Fahr vor dem Treffen mit Brian ins Rusty Anchor in Key Lento, sonst ist die Mission weg.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/laute-die-glocke",
   "giver": "Cal Hampton",
   "item": "ring-the-bell",
@@ -251,9 +298,12 @@
   "nameDe": "Donnies verlorene Drogen",
   "kind": "optional",
   "chapter": 1,
-  "after": "don-gone",
-  "missable": false,
+  "after": "swamped",
+  "until": "tourist-trap",
+  "who": "Jason",
+  "missable": true,
   "description": "Donnies Boot sank vor Corsair Key, Drogen waren noch an Bord, und Brian will sie zurück.",
+  "start": "Erscheint direkt nach „Unter aller Sau“ als optionaler Auftrag. Nimm ein Boot zum Suchgebiet vor Corsair Key und tauch zum Wrack. Nur vor „Touristenfalle“.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/donnies-verlorene-drogen",
   "giver": "Brian Heder",
   "art": {
@@ -272,8 +322,11 @@
   "kind": "optional",
   "chapter": 2,
   "after": "girls-trip",
-  "missable": false,
+  "until": "checking-out",
+  "who": "Lucia",
+  "missable": true,
   "description": "Geh zu Gellhorn Outfitters, um eine Waffe zu kaufen, oder hol dir eine deiner Waffen aus dem Schließfach.",
+  "start": "Geh nach „Girls-Trip“ als Lucia zu Gellhorn Outfitters in Port Gellhorn und kauf eine Waffe oder hol eine aus dem Schließfach. Nur vor „Check-out“.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/waffe-aufheben",
   "giver": "Lucia Caminos",
   "art": {
@@ -294,6 +347,7 @@
   "after": "coffee-break",
   "missable": false,
   "description": "Im Thrillbilly Mud Club gibt es Preisgelder zu gewinnen – für jeden, der bereit ist, sich schmutzig zu machen.",
+  "start": "Nach „Kaffeepause“ ist der Thrillbilly Mud Club in Kelly County markiert. Fahr hin, kauf am Merch-Stand Kleidung und fahr beim Dirtbike-Rennen mit.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/thrillbillies",
   "giver": "Billy",
   "art": {
@@ -313,8 +367,13 @@
   "kind": "optional",
   "chapter": 2,
   "after": "coffee-break",
+  "requires": [
+   "thrillbillies"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Billy is planning a job and needs one more rider to join his crew.",
+  "start": "Ein paar Spielstunden nach „Thrillbillys“ schreibt Billy dir. Setz dich in Port Gellhorn auf die markierte Bank und warte, bis er mit dem Bike kommt.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/handgelenk-verdrehen-schlagen-greifen",
   "giver": "Billy",
   "art": {
@@ -335,6 +394,7 @@
   "after": "coffee-break",
   "missable": false,
   "description": "Lucia suggests hitting Avery Pawn in Port Gellhorn together, a shop full of valuables.",
+  "start": "Nach „Kaffeepause“ auf der Karte markiert: Überfalle das Pfandhaus Avery Pawn in Port Gellhorn und verkauf die Beute danach bei Dunk.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/hit-avery-pawn",
   "giver": "Lucia Caminos",
   "art": {
@@ -356,6 +416,7 @@
   "after": "coffee-break",
   "missable": false,
   "description": "The bowling alley has been taken over by Kolt & Associates and looks like a good next target.",
+  "start": "Nach „Kaffeepause“ markiert. Die Bowlingbahn in Port Gellhorn ist voller Kolts: nimm Partner, Panzerung und Haftbomben für den Safe mit.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/kingpin-bowling",
   "giver": "Lucia Caminos",
   "art": {
@@ -376,6 +437,7 @@
   "after": "coffee-break",
   "missable": false,
   "description": "Lucias Auto wurde beschlagnahmt und sie muss es zurückbekommen.",
+  "start": "Nach „Kaffeepause“ zeigt ein grünes Autosymbol bei der Polizei in Port Gellhorn Lucias abgeschlepptes Auto. Brich durchs Tor und hau damit ab.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/beschlagnahmtes-fahrzeug",
   "giver": "Lucia Caminos",
   "art": {
@@ -393,9 +455,10 @@
   ],
   "kind": "optional",
   "chapter": 3,
-  "after": "mami-knows-best",
+  "after": "dealer-s-choice",
   "missable": false,
   "description": "Get yourself a set of wheels in Vice City.",
+  "start": "Steht nach „Dealerempfehlung“ automatisch in der Story-Liste der Karte (kein Marker). Hol ein Auto über Scooter Bros zurück oder registriere eins bei Pay ’n’ Spray.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/hol-dir-dein-auto",
   "art": {
    "loc": "vice",
@@ -412,9 +475,14 @@
   ],
   "kind": "optional",
   "chapter": 3,
-  "after": "steal-the-zorrusso-for-randy",
+  "requires": [
+   "bumper-to-bumper"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": true,
   "description": "Fordere Yago zu einem Wettlauf heraus. Zeitkritisch und leicht zu verpassen.",
+  "start": "Ein paar Spieltage nach „Stoßstange an Stoßstange“ schreibt Yago an Jason. Sanduhr = zeitlich begrenzt, also sofort hin; bei Santiago das zweite Rennen wählen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/rennen-gegen-yago",
   "giver": "Yago",
   "item": "race-against-yago",
@@ -434,9 +502,13 @@
   ],
   "kind": "optional",
   "chapter": 3,
-  "after": "south-leonida-real-estate",
+  "after": "lawyer-up",
+  "until": "sunset",
+  "who": "Lucia",
+  "viaCall": true,
   "missable": true,
   "description": "Jemand braucht Lucia, um abgeholt zu werden. Zeitkritisch und leicht zu verpassen.",
+  "start": "Nach „Ein Anwalt muss her“ als Lucia durch Hamlet fahren, bis Shayna schreibt. Dann sofort zum Gefängnis – die Mission läuft nach kurzer Zeit ab.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/dies-ist-ein-kostenloser-anruf-von",
   "giver": "Shayna",
   "item": "free-call",
@@ -456,8 +528,10 @@
   "kind": "optional",
   "chapter": 4,
   "after": "pool-day",
+  "viaCall": true,
   "missable": true,
   "description": "Eddie Acosta veranstaltet eine Party, und du bist eingeladen.",
+  "start": "Ein paar Spieltage nach „Pooltag“ lädt Eddie per SMS ein. Geh allein, als Jason oder Lucia, nach Heathcliff Heights. Tipp: Die 50.000 $ musst du nicht zahlen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/besuchen-eddie-acostas-party",
   "giver": "Eddie Acosta",
   "art": {
@@ -478,6 +552,7 @@
   "after": "heavy-lifting",
   "missable": false,
   "description": "Zeit für einen romantischen Abend zu zweit.",
+  "start": "Direkt nach „Schwerstarbeit“ ist die Courtyard Bar in Stockyard markiert. Geh mit Jason und Lucia zusammen hin und kauf einen Drink.",
   "url": "https://www.gtabase.com/de/gta-6/missionen/es-ist-ein-date",
   "art": {
    "loc": "vice",
@@ -496,8 +571,11 @@
   "kind": "optional",
   "chapter": 4,
   "after": "party-hard",
-  "missable": false,
+  "until": "power-play",
+  "viaCall": true,
+  "missable": true,
   "description": "Track down Felipe.",
+  "start": "Nach „Wilde Party“ meldet sich Andrea: Felipe ist in einer Bar in Millport aufgetaucht. Vor dem Start von „Machtspiel“ erledigen, sonst ist die Mission weg.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/schlechter-fahrer",
   "giver": "Andrea",
   "item": "bad-driver",
@@ -518,8 +596,10 @@
   "kind": "optional",
   "chapter": 4,
   "after": "vcia-takedown",
+  "viaCall": true,
   "missable": false,
   "description": "Yasmani hat einen Tipp zu einem Geldtransporter, der Sie direkt zu einem Banktresor führen könnte.",
+  "start": "Nach „VCIA-Showdown“ meldet sich Yasmani mit einem Tipp. Setz dich im Café Orquídea in Ocean Beach ans Fenster und warte auf den Geldtransporter.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/da-liegt-das-geld",
   "giver": "Yasmani",
   "art": {
@@ -542,6 +622,7 @@
   "chapter": 1,
   "missable": false,
   "description": "Ein Flugblatt von einem Mann namens Kirk bittet um Informationen über ein mysteriöses Wesen namens Skunk Ape.",
+  "start": "Lies einen Skunk-Ape-Flyer (z. B. im Rusty Anchor in Key Lento oder in Skeeter's Bar in Hamlet) und ruf Kirk an. Treffen nur nachts.",
   "url": "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape/",
   "art": {
    "loc": "swamp",
@@ -559,8 +640,13 @@
   "kind": "stranger",
   "giver": "Kirk",
   "chapter": 1,
+  "requires": [
+   "search-for-the-skunk-ape"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Hilf Kirk dabei, Herrn Mangrove aufzuspüren, indem du in Pelican Valley nach geschnitzten Abbildern an den Bäumen suchst.",
+  "start": "Nach „Skunk-Apeologie für Anfänger“ schreibt Kirk dir irgendwann (kann dauern). Dann suchst du in Pelican Valley drei geschnitzte Baumpuppen.",
   "url": "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies/",
   "art": {
    "loc": "swamp",
@@ -579,8 +665,13 @@
   "kind": "stranger",
   "giver": "Kirk",
   "chapter": 1,
+  "requires": [
+   "search-for-tree-effigies"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Kirk bittet um Hilfe bei seiner nächsten Suche nach Mr. Mangrove in der Nähe des Cottonmouth Lake.",
+  "start": "Einige Spieltage nach „Suche nach Baumpuppen“ meldet sich Kirk per SMS (evtl. erst in Kapitel 2). Treffen am Cottonmouth Lake, nur nachts.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/hilf-kirk-mr-mangrove-zu-finden",
   "art": {
    "loc": "swamp",
@@ -597,6 +688,7 @@
   "chapter": 1,
   "missable": false,
   "description": "Eine SMS der „No Flushers“-Bewegung ruft zu einem Treffen in Frank's Waffles in Tequesta auf, wo ein Mann mit einer Theorie über Leonidas Abwasserkanäle wartet.",
+  "start": "Scanne ein ‚Stop, Don't Flush!‘-Plakat in einer öffentlichen Toilette (z. B. Corsair Key) mit WAiNK, antworte ‚TRUTH‘ und geh allein zu Frank's Waffles in Tequesta.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/die-letzte-spulung",
   "art": {
    "loc": "keys",
@@ -611,8 +703,10 @@
   "kind": "stranger",
   "giver": "Freddie",
   "chapter": 1,
+  "viaCall": true,
   "missable": false,
   "description": "Freddie, der Weltuntergangsvorbereiter, fordert dich heraus, in seinen Bunker zurückzukehren und seine verbesserten Verteidigungsanlagen zu überwinden.",
+  "start": "Brich einmal in Freddies Anlage nördlich vom Lake Leonida ein (Treppe unter dem orangen Container). Ein paar Spieltage später schreibt er dir.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/freddys-verteidigung-erneut-testen",
   "art": {
    "loc": "country",
@@ -635,8 +729,11 @@
   "giver": "Kenton",
   "chapter": 1,
   "after": "island-dreams",
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Schatzsucher Kenton aus Key Lento schickt Jason zu versunkenen Wracks vor der Küste. Mit Taucherausrüstung und Metalldetektor holst du Fundstücke vom Meeresgrund – neue Tauchplätze kommen nach und nach dazu.",
+  "start": "Eine Weile nach „Island Dreams“ ruft Kenton an, danach markiert er Wracks mit lila Truhen. Nur als Jason, nimm ein Boot mit Tauchausrüstung.",
   "url": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
   "art": {
    "loc": "keys",
@@ -655,8 +752,10 @@
   "kind": "stranger",
   "giver": "Kyle",
   "chapter": 2,
+  "after": "what-s-in-the-bag",
   "missable": false,
   "description": "Ein Flyer sucht einen Piloten für die McKittrick Farm. Schau dort vorbei und halte nach Kyle Ausschau.",
+  "start": "Lies Kyles Flyer an der Außenwand der Rezeption vom Starlet Motel. Danach zur Landebahn östlich vom Motel fahren und warten, bis Kyle landet.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/besucht-die-mckittrick-farm",
   "art": {
    "loc": "country",
@@ -675,8 +774,13 @@
   "kind": "stranger",
   "giver": "Kyle",
   "chapter": 2,
+  "requires": [
+   "check-out-mckittrick-farm"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Kyle benötigt einige Chemikalien für eine neue Pflanzenschutzbehandlung und schickt dich zu einem Lagerhaus, um sie zu holen.",
+  "start": "Etwa einen Spieltag nach „Agrarflug“ schreibt Kyle dir eine SMS. Das Lager in Leonard County wird markiert, dort mit der Frau am Tor reden.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/chemikalien-fur-kyle-sammeln",
   "art": {
    "loc": "country",
@@ -695,8 +799,12 @@
   "kind": "stranger",
   "giver": "Bret Vogel",
   "chapter": 2,
+  "after": "coffee-break",
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Jasons alter Armeefreund Bret Vogel möchte bei seinem Jagdgeschäft in der Nähe des Mount Kalaga mithelfen.",
+  "start": "Einige Zeit nach „Kaffeepause“ schreibt Bret Vogel nur Jason. Fahr als Jason allein (ohne Lucia) zu seiner Hütte im Norden von Lummox County.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/gejagter-veteran",
   "art": {
    "loc": "country",
@@ -714,8 +822,11 @@
   "kind": "stranger",
   "giver": "Moses",
   "chapter": 2,
+  "after": "daily-driver",
+  "viaCall": true,
   "missable": false,
   "description": "Moses hat eine Liste mit Fahrzeugen, die er geliefert bekommen möchte, ohne dass Fragen gestellt werden.",
+  "start": "Nach „Alltagsfahrer“ schickt Moses dir per Nachricht das erste Wunschauto. Bring es zu seiner Werkstatt in Port Gellhorn, dann kommt das nächste.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/fahrzeuge-fur-moses-stehlen",
   "art": {
    "loc": "gellhorn",
@@ -733,8 +844,13 @@
   "kind": "stranger",
   "giver": "Moses",
   "chapter": 2,
+  "requires": [
+   "steal-vehicles-for-moses"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Moses hat in seiner Autowerkstatt ein Dankeschön-Geschenk für alle Autos hinterlassen, die ihr ihm gebracht habt.",
+  "start": "Nach dem sechsten und letzten Auto für Moses kommt seine SMS über ein Geschenk. Öffne die kleine Garage neben seiner Werkstatt in Port Gellhorn.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/moses-geschenk-sammeln",
   "art": {
    "loc": "gellhorn",
@@ -755,8 +871,13 @@
   "kind": "stranger",
   "giver": "Bret Vogel",
   "chapter": 2,
+  "requires": [
+   "veteran-hunted"
+  ],
+  "who": "Jason",
   "missable": false,
   "description": "Bret Vogel hat 15 Jagdverträge für Jason, in denen jeweils nach bestimmten Tieren in makellosem oder gutem Zustand gefragt ist.",
+  "start": "Direkt nach „Von Veteranen gejagt“ schickt Bret die Jagdaufträge, die Gebiete sind lila markiert. Nur Jason kann jagen und abliefern.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/brets-jagddecks",
   "art": {
    "loc": "country",
@@ -771,8 +892,10 @@
   "kind": "stranger",
   "giver": "Alvan West",
   "chapter": 2,
+  "after": "what-s-in-the-bag",
   "missable": false,
   "description": "In Port Gellhorn verschwinden immer wieder Touristen, und die Spur führt zu einem verlassenen Lagerhaus mitten in der Stadt.",
+  "start": "Sieh dir ein Vermisstenplakat in Port Gellhorn an, z. B. im Büro der Starlet-Motel-Rezeption. Die Spur führt zum Lagerhaus gegenüber von Moses’ Werkstatt.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/gellhorns-vermisste-touristen",
   "art": {
    "loc": "gellhorn",
@@ -791,8 +914,12 @@
   "kind": "stranger",
   "giver": "Alvan West",
   "chapter": 2,
+  "requires": [
+   "gellhorns-missing-tourists"
+  ],
   "missable": false,
   "description": "Die Tipp-Hotline hat noch eine letzte Bitte: Treffen Sie sich persönlich im Trophäenraum in Port Gellhorn.",
+  "start": "Direkt nach „Gellhorns vermisste Touristen“ geh allein, ohne Partner, zurück in den Trophäenraum im Lagerhaus gegenüber von Moses’ Werkstatt.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/vermisste-person",
   "art": {
    "loc": "gellhorn",
@@ -808,6 +935,7 @@
   "chapter": 2,
   "missable": false,
   "description": "Ein Auto mit offenen Türen und flackernden Lichtern auf einer dunklen Straße in Kelly County ist der Beginn eines der seltsamsten Mysterien in Leonida.",
+  "start": "Nur nachts (ab ca. 22 Uhr): Fahr in Kelly County dunkle Feldwege ab, bis du ein leeres Auto findest, das flackert und komisch rauscht. Am besten allein.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/ufo-entfuhrung",
   "art": {
    "loc": "gellhorn",
@@ -826,6 +954,7 @@
   "chapter": 2,
   "missable": false,
   "description": "Zwei Metal-Fans feiern spätnachts in einer offenen Garage im Norden von Port Gellhorn – wer mitfeiert, erlebt eine Nacht, die ganz anders endet als gedacht. Geheime Mission ohne Kartenmarkierung. Die Garage ist etwa zwischen 22 und 1 Uhr offen.",
+  "start": "Nur nachts (ca. 22–1 Uhr): Einen Block südlich vom Wasserturm im Norden von Port Gellhorn steht eine Garage offen, rot beleuchtet. Rede mit den zwei Metalfans.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/satan-besiegen",
   "art": {
    "loc": "gellhorn",
@@ -846,6 +975,7 @@
   "chapter": 2,
   "missable": false,
   "description": "Auf Hyde Island im Norden von Lummox County macht ein maskierter Jäger mit seinem Hund Jagd auf dich. Ohne eigene Ausrüstung musst du dir Waffen zusammensuchen und überleben – geheime Mission ohne Markierung.",
+  "start": "Fahr mit dem Boot nach Hyde Island im Norden von Lummox County, oder hilf in Vice City einer Frau, ein Sofa aufzuladen. Deine Ausrüstung wird dir abgenommen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/fahndung-auf-hyde-island",
   "art": {
    "loc": "country",
@@ -862,8 +992,10 @@
   ],
   "kind": "stranger",
   "chapter": 2,
+  "after": "gone-fishing",
   "missable": false,
   "description": "Wer am Ufer des Lake Tallaloko von einem mysteriösen Fund in einem orangen Container kostet, landet in einem verrückten Hindernisparcours. Versteckte Mission ohne Auftraggeber oder Markierung.",
+  "start": "Am Südostufer vom Lake Tallaloko (nördlich von Millport) steht ein offener oranger Container. Iss das Päckchen mit den Fragezeichen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/pilztrip",
   "art": {
    "loc": "country",
@@ -883,8 +1015,10 @@
   "kind": "stranger",
   "giver": "Scarlet Sun",
   "chapter": 2,
+  "viaCall": true,
   "missable": false,
   "description": "Die selbsternannte Hellseherin Scarlet Sun liest an ihrem Straßenstand in Grayson die Aura. Einige Tage nach der ersten Sitzung meldet sie sich für einen zweiten Termin, der unheimlich wird.",
+  "start": "Lass dir an Scarlet Suns Stand in Grayson (lila Schild, Regenbogenschirm) die Aura lesen. Ein paar Spieltage später kommt ihre SMS, dann allein wieder hin.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/scharlachrote-sonne",
   "art": {
    "loc": "country",
@@ -899,8 +1033,11 @@
   "kind": "stranger",
   "giver": "Yago",
   "chapter": 3,
+  "after": "dealer-s-choice",
+  "viaCall": true,
   "missable": false,
   "description": "Schließ dich den Hit 'n' Run VC-Rennfahrern in Salton an und verdiene dir etwas Geld auf der Straße.",
+  "start": "Kurz nach „Dealerempfehlung“ lädt Manuel Jason per Gruppenchat zum Rennen in Salton ein. Fahren kann Jason oder Lucia.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/nehmen-an-einem-strassenrennen-teil",
   "art": {
    "loc": "vice",
@@ -918,8 +1055,14 @@
   "kind": "stranger",
   "giver": "Yago",
   "chapter": 3,
+  "requires": [
+   "join-a-street-race"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Yago möchte, dass Jason ihm alles beibringt.",
+  "start": "Ein paar Spieltage nach „Nimm an einem Straßenrennen teil“ meldet sich Yago, Treffpunkt: sein Restaurant in Little Cuba. Nur als Jason; bei Schloss nachmittags wiederkommen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/stossstange-an-stossstange",
   "art": {
    "loc": "vice",
@@ -938,8 +1081,13 @@
   "kind": "stranger",
   "giver": "Kyle",
   "chapter": 2,
+  "requires": [
+   "collect-chemicals-for-kyle"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Geh und sieh nach Kyle.",
+  "start": "Nach „Gefahrgut“ schickt Kyle irgendwann eine seltsame SMS, das kann sehr lange dauern (oft bis Mitte Kapitel 3). Dann zur McKittrick Farm fahren.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/kumpel",
   "art": {
    "loc": "country",
@@ -958,8 +1106,13 @@
   "kind": "stranger",
   "giver": "Billy",
   "chapter": 3,
+  "requires": [
+   "twist-wrist-smash-grab"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Begleite Billy und seine Crew bei einem weiteren Auftrag.",
+  "start": "Nach „Losbrettern, plattmachen, ausnehmen“ meldet sich Billy erst in Kapitel 3, oft um „Kreditwürdigkeit“. Treffpunkt hinterm Malibu in Ocean Beach, nur allein.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/einkaufszentrum-ratten",
   "art": {
    "loc": "vice",
@@ -977,8 +1130,14 @@
   "kind": "stranger",
   "giver": "Yago",
   "chapter": 3,
+  "requires": [
+   "race-against-yago"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Yago braucht Verstärkung, und Jason ist derjenige, den er anruft.",
+  "start": "Ein paar Spieltage nach „Fahre ein Rennen gegen Yago“ schreibt Yago. Geh als Jason zur Hintertür vom Restaurant El Rincón Notorio in Little Cuba.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/bruder-zu-bruder",
   "art": {
    "loc": "vice",
@@ -997,8 +1156,13 @@
   "kind": "stranger",
   "giver": "Billy",
   "chapter": 3,
+  "requires": [
+   "mall-rats"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Wyman und Billy brauchen ein ganz bestimmtes Auto, das aus dem Polizeiverwahrplatz geholt werden muss.",
+  "start": "Ein paar Spieltage nach „Einkaufsbummel“ ruft Billy an und Wyman schreibt. Antworte Wyman, dann erscheint der Abschlepphof in Ambrosia.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/der-pfahler",
   "art": {
    "loc": "vice",
@@ -1016,8 +1180,13 @@
   "kind": "stranger",
   "giver": "Billy",
   "chapter": 3,
+  "requires": [
+   "the-impaler"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Billys Crew ist bereit für den größten Auftrag, den sie je geplant hat.",
+  "start": "Ein paar Spieltage nach „Der Impaler“ schreibt Billy, Treffpunkt ist der Thrillbilly Mud Club. Jason und Lucia machen beide mit, die zweite Figur kommt dazu.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/helden-der-heimatstadt",
   "art": {
    "loc": "vice",
@@ -1037,8 +1206,12 @@
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
+  "after": "car-service",
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Andy benötigt Hilfe bei der Auslieferung von Produkten für eine Firma namens Cellerica.",
+  "start": "Nur als Lucia: Nach „Fahrdienst“ ruft Andy irgendwann an und schickt dir per SMS ihre neue Adresse in Belville. Das kann ein paar Spieltage dauern.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/erklimmen-der-cellerichain",
   "art": {
    "loc": "vice",
@@ -1056,8 +1229,15 @@
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
+  "after": "car-service",
+  "requires": [
+   "climbing-the-cellerichain"
+  ],
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Andy möchte Lucias Aufnahmegebühr, bevor sie Cellerica beitreten kann.",
+  "start": "Nur als Lucia: Einige Zeit nach „Die Spitze der Celleri-archie“ ruft Andy an. Dann schickst du ihr 5.000 $ über die BuckMe-App.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/cellerica-gebuhr-zahlen",
   "art": {
    "loc": "vice",
@@ -1075,8 +1255,15 @@
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
+  "after": "car-service",
+  "requires": [
+   "pay-the-cellerica-fee"
+  ],
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Es ist Zeit für Lucias Cellerica-Initiation auf dem Campus der Gruppe.",
+  "start": "Nur als Lucia: Nach „Bezahle die Cellerica-Gebühr“ kommt irgendwann eine SMS von Andy. Setz dich dann an der Markierung in Belville auf die Bank.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/pfirsich",
   "art": {
    "loc": "vice",
@@ -1094,8 +1281,15 @@
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
+  "after": "car-service",
+  "requires": [
+   "peach"
+  ],
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Der Anführer von Cellerica fordert die Rückgabe eines der gestohlenen Lieferwagen der Gruppe.",
+  "start": "Nur als Lucia: Nach „PEACH!“ meldet sich Cecilia per Nachricht – das kann dauern. Der gestohlene Lieferwagen steht im Norden von Vice City.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/lies-das-etikett",
   "art": {
    "loc": "vice",
@@ -1110,8 +1304,15 @@
   "kind": "stranger",
   "giver": "Andy",
   "chapter": 3,
+  "after": "car-service",
+  "requires": [
+   "read-the-label"
+  ],
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Cecilia hat ein Problem im Lager der Paper Boys, das Lucia lösen soll.",
+  "start": "Nur als Lucia: Nach „Lesen Sie die Packungsbeilage“ bittet Cecilia dich irgendwann per Nachricht ins Lagerhaus in Belville.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/puff-puff-pass",
   "art": {
    "loc": "vice",
@@ -1129,8 +1330,11 @@
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
+  "after": "credit-check",
+  "viaCall": true,
   "missable": false,
   "description": "Yasmani hat eine Reihe von Geldautomatenreparaturen zu erledigen.",
+  "start": "Nach „Kreditwürdigkeit“ ruft Yasmani irgendwann an und markiert drei Geldautomaten. Die sind nur einen Spieltag voll – fahr gleich mit Abschlepper oder Seilwinde los.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/yasmanis-geldautomatenjobs",
   "art": {
    "loc": "vice",
@@ -1149,8 +1353,10 @@
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
+  "after": "credit-check",
   "missable": false,
   "description": "Yasmani hat einige Läden für Kurzzeitkredite gefunden, die einen Besuch wert sind.",
+  "start": "Nach „Kreditwürdigkeit“ kaufst du in Yasmanis Laden in Little Cuba für 1.000 $ seinen nächsten Tipp. „Yasmanis Geldautomatenjobs“ brauchst du dafür nicht.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/yasmanis-kurzzeitkredite-jobs",
   "art": {
    "loc": "vice",
@@ -1168,8 +1374,14 @@
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
+  "after": "vcia-takedown",
+  "requires": [
+   "thats-where-the-money-is",
+   "yasmanis-payday-loans-jobs"
+  ],
   "missable": false,
   "description": "Yasmani möchte, dass du einem Geldtransporter folgst und schaust, wohin er fährt.",
+  "start": "Nach „Da gibt's Geld zu holen …“ zahlst du Yasmani im Laden oder per Anruf 10.000 $ für einen Tipp. Kauf ihn erst, wenn du bereit bist – er gilt nur kurz.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/verfolge-den-geldtransporter",
   "art": {
    "loc": "vice",
@@ -1187,8 +1399,13 @@
   "kind": "stranger",
   "giver": "Yasmani",
   "chapter": 3,
+  "after": "credit-check",
+  "requires": [
+   "yasmanis-payday-loans-jobs"
+  ],
   "missable": false,
   "description": "Yasmanis neuer Tipp: Eine goldene Kette steckt in einem von vier Läden in Rockridge. Welcher es ist, musst du selbst herausfinden – am besten, ohne die Polizei aufzuschrecken.",
+  "start": "Nach den „Payday-Loans-Jobs von Yasmani“ frag ihn im Laden in Little Cuba nach einem neuen Tipp. Mach das vor „Da gibt's Geld zu holen …“, sonst fällt er evtl. weg.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/gold-stehlen-blammer",
   "art": {
    "loc": "vice",
@@ -1203,8 +1420,10 @@
   "kind": "stranger",
   "giver": "Randy",
   "chapter": 3,
+  "after": "steal-the-zorrusso-for-randy",
   "missable": false,
   "description": "Randy hat eine Wunschliste und er zählt darauf, dass du sie erfüllst.",
+  "start": "Startet direkt nach „Schlüssel kopieren, Scheine kassieren“ in Randys Showroom in Balsero. Die Autos lieferst du in beliebiger Reihenfolge.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/randys-wunschliste",
   "art": {
    "loc": "vice",
@@ -1222,8 +1441,11 @@
   "kind": "stranger",
   "giver": "Randy",
   "chapter": 3,
+  "after": "steal-the-zorrusso-for-randy",
+  "viaCall": true,
   "missable": false,
   "description": "Für Randy sollst du einen klassischen Mamba GT von einem bewachten Anwesen auf Leaf Links holen. Der Schlüsselkloner versagt hier – der echte Schlüssel liegt im Haus.",
+  "start": "Hast du etwa fünf Autos von „Randys Wunschliste“ geliefert, meldet sich Randy. Fahr dann nach Leaf Links und ruf ihn dort an.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/dale-mamba",
   "art": {
    "loc": "vice",
@@ -1242,8 +1464,15 @@
   "kind": "stranger",
   "giver": "Randy",
   "chapter": 3,
+  "after": "steal-the-zorrusso-for-randy",
+  "requires": [
+   "randys-wish-list",
+   "dale-mamba"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Randys seltenster Wunsch: ein Truffade Thrax, der beim Spa-Club auf Dalton Island parkt. Die Insel erreichst du nur per Fähre, Boot oder Heli, und der Besitzer hat Leibwächter.",
+  "start": "Wenn „Randys Wunschliste“ komplett und „¡Dale Mamba!“ erledigt ist, ruft Randy nach etwa einem Spieltag an. Ziel ist Dalton Island (Fähre, Boot oder Heli).",
   "url": "https://www.gtabase.com/de/gta-6/fremde/villa-thrax",
   "art": {
    "loc": "vice",
@@ -1258,8 +1487,14 @@
   "kind": "stranger",
   "giver": "Randy",
   "chapter": 3,
+  "after": "steal-the-zorrusso-for-randy",
+  "requires": [
+   "mansion-thrax"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Randys gesammelte Autos sollen außer Landes. Begleite seinen Konvoi vom Showroom in Balsero bis zum Hafen und halte unterwegs Angreifer fern.",
+  "start": "Nach „Thraxionskontrolle“ meldet sich Randy, meist innerhalb eines Spieltags. Dann triffst du ihn an seinem Showroom in Balsero.",
   "url": "https://www.gtabase.com/gta-6/strangers/delivery-day",
   "art": {
    "loc": "vice",
@@ -1279,8 +1514,14 @@
   "kind": "stranger",
   "giver": "Randy",
   "chapter": 3,
+  "after": "steal-the-zorrusso-for-randy",
+  "requires": [
+   "delivery-day"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Randy bedankt sich für die erledigten Aufträge mit einer Überraschung, die in einer Garage in Balsero auf dich wartet.",
+  "start": "Nach „Liefertag“ ruft Randy wegen einer Belohnung an. Hol das Auto einfach aus der markierten Garage in Balsero ab.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/sammle-die-tempesta",
   "art": {
    "loc": "vice",
@@ -1302,8 +1543,11 @@
   "kind": "stranger",
   "giver": "Tyrone",
   "chapter": 3,
+  "after": "here-kitty-kitty",
+  "who": "Jason",
   "missable": false,
   "description": "Tyrone will alle Kitty Litter-Labore in Vice City schließen lassen.",
+  "start": "Nur als Jason: Startet gleich nach „Hier, Katzi, Katzi!“ mit dem ersten Labor. Weitere zeigen dir Tyrone und Dook, oder du suchst die lila Gebiete selbst ab.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/katzenstreu-rausbringen",
   "art": {
    "loc": "vice",
@@ -1321,8 +1565,15 @@
   "kind": "stranger",
   "giver": "Tyrone",
   "chapter": 3,
+  "after": "here-kitty-kitty",
+  "requires": [
+   "take-out-kitty-litter"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Tyrone ist bereit, die Hauptproduktion von synthetischen Rohstoffen endgültig einzustellen.",
+  "start": "Nur als Jason: Hast du genug Labore aus „Ziehe das Katzenstreu aus dem Verkehr“ zerstört, ruft Tyrone an. Treffpunkt ist ein Diner bei Grayson (Lummox County).",
   "url": "https://www.gtabase.com/de/gta-6/fremde/dreh-dich-dazu",
   "art": {
    "loc": "vice",
@@ -1340,8 +1591,11 @@
   "kind": "stranger",
   "giver": "Dunk",
   "chapter": 3,
+  "after": "slam-dunk",
+  "viaCall": true,
   "missable": false,
   "description": "Dunk kennt ein paar Orte, die sich hervorragend für einen Raubüberfall eignen.",
+  "start": "Nach „Gott sei Dunk“ schickt dir Dunk per Nachricht Tipps zu Drogenverstecken (lila Markierungen unter Überfälle). Die Beute verkaufst du an seinem Wohnwagen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/tipps-fur-dunks-und-raububerfalle",
   "art": {
    "loc": "vice",
@@ -1359,8 +1613,11 @@
   "kind": "stranger",
   "giver": "Rosebud",
   "chapter": 3,
+  "after": "pipework",
+  "viaCall": true,
   "missable": false,
   "description": "Rosebud von Dodos Rising möchte helfen, einen Orca aus dem Vice City Oceanarium zu befreien.",
+  "start": "Irgendwann taucht am Vice City Oceanarium (Catalan Key) ein lila Protest-Fragezeichen auf. Sprich mit Rosebud, ein paar Spieltage später kommt ihre SMS.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/schwestern-des-meeres",
   "art": {
    "loc": "beach",
@@ -1375,8 +1632,10 @@
   "kind": "stranger",
   "giver": "Noah",
   "chapter": 3,
+  "viaCall": true,
   "missable": false,
   "description": "Dodos Rising fordert Beweise aus einem Affenlabor in der Nähe der VCIA, insbesondere von einem bestimmten Schimpansen.",
+  "start": "Sprich mit den Demonstranten unter dem gelben Zelt an der Schnellstraße südlich vom Flughafen (VCIA). Noah schreibt dir meist innerhalb eines Spieltags.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/lass-den-schimpansen-raus",
   "art": {
    "loc": "vice",
@@ -1391,8 +1650,15 @@
   "kind": "stranger",
   "giver": "Tyler",
   "chapter": 3,
+  "requires": [
+   "sisters-of-the-sea",
+   "bring-out-the-chimp"
+  ],
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Tyler und Steve von Dodos Rising wollen eine Fracking-Anlage in Watson Bay stilllegen.",
+  "start": "Nur als Lucia: Nach „Meeresschwestern“ und „Holt den Schimpansen raus!“ schreibt dir Tyler. Triff ihn an der Tankstelle in Watson Bay.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/zwillingsflammen",
   "art": {
    "loc": "vice",
@@ -1407,8 +1673,14 @@
   "kind": "stranger",
   "giver": "Yvonne",
   "chapter": 3,
+  "requires": [
+   "twin-flames"
+  ],
+  "who": "Lucia",
+  "viaCall": true,
   "missable": false,
   "description": "Lucia erhält ihre eigene Mission in Dodos Rising: Sie soll ein ganz besonderes Ei aus einem Zoo stehlen.",
+  "start": "Nur als Lucia: Nach „Zwillingsflammen“ kommt eine Nachricht von einer unbekannten Nummer. Fahr zum Zoo Emerald Springs östlich von Port Gellhorn.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/dodo-aufstieg",
   "art": {
    "loc": "beach",
@@ -1423,8 +1695,10 @@
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
+  "after": "welcome-to-vice-city",
   "missable": false,
   "description": "Ein waghalsiger Stuntman veranstaltet ein Werbeevent in Ocean Beach und könnte dabei Hilfe gebrauchen.",
+  "start": "Lies das Stuntshow-Plakat in der Lobby der Bayside Apartments oder fahr gleich zum Park am Südende von Ocean Beach und sprich den Stuntman in Weiß an.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/der-unbekannte-stuntman",
   "art": {
    "loc": "vice",
@@ -1442,8 +1716,13 @@
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
+  "requires": [
+   "the-unknown-stuntman"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Die AudaCity-Crew möchte erst einmal sehen, was du auf einem Dirtbike drauf hast, bevor sie dich ins Team aufnimmt.",
+  "start": "Ein paar Spieltage nach „Der unbekannte Stuntman“ meldet sich die AudaCity-Crew. Fahr zum Parkhaus in La Perle – mit derselben Figur wie beim ersten Mal.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/test-mit-reifen",
   "art": {
    "loc": "vice",
@@ -1462,8 +1741,13 @@
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
+  "requires": [
+   "trial-by-tire"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Papa Audacity braucht für seinen nächsten Stunt zwei zusätzliche Paar Hände, und dieses Mal möchte er sowohl Jason als auch Lucia dabei haben.",
+  "start": "Nach „Reifenprobe“ meldet sich Papa Audacity. Geh mit Jason und Lucia zusammen zu den Peacock Bay Condominiums und fahr mit dem Aufzug aufs Dach.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/kundige-deinen-job-verkaufe-dein-haus",
   "art": {
    "loc": "vice",
@@ -1482,8 +1766,13 @@
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
+  "requires": [
+   "quit-your-job-sell-your-house"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Schüren Sie die Vorfreude auf AudaCity mit einer Reihe von Stunt-Sprüngen rund um Vice City.",
+  "start": "Kurz nach „Schmeiß den Job, verkauf das Haus“ schickt das AudaCity-Team fünf Sprünge aufs Handy, danach kommen zwei weitere. Nimm jeweils das bereitgestellte Dirtbike.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/dreiste-stunts",
   "art": {
    "loc": "vice",
@@ -1501,8 +1790,13 @@
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
+  "requires": [
+   "audacity-stunts"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Papa Kühnheit plant etwas Großes und braucht einen Piloten. Treffen Sie ihn auf dem Flugplatz Sundown.",
+  "start": "Wenn alle sieben „AudaCity-Stunts“ erledigt sind, ruft Papa Audacity an. Fahr zum Sundown Airfield in Waning Sands (Leonard County), dort wartet das Flugzeug.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/einen-wal-fangen",
   "art": {
    "loc": "vice",
@@ -1520,8 +1814,13 @@
   "kind": "stranger",
   "giver": "Papa Audacity",
   "chapter": 3,
+  "requires": [
+   "catching-a-whale"
+  ],
+  "viaCall": true,
   "missable": false,
   "description": "Papa Audacity veranstaltet die Launch-Party für AudaCity und DacityCoin in den Neo Paloma Apartments, und Sie stehen auf der Gästeliste.",
+  "start": "Etwa einen Spieltag nach „Walfang“ kommt die Einladung zur Launch-Party. Geh zu den Neo Paloma Apartments in Tequesta. Vorher manuell speichern!",
   "url": "https://www.gtabase.com/de/gta-6/fremde/die-dreistigkeit",
   "art": {
    "loc": "vice",
@@ -1540,8 +1839,11 @@
   "kind": "stranger",
   "giver": "Kenton",
   "chapter": 3,
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Kenton hat etwas Neues über die Medaillons herausgefunden und ruft Jason nach Key Lento. Von dort geht es erneut hinaus aufs Meer – diesmal mit unerwarteter Begleitung.",
+  "start": "Nur als Jason: Schließ in „Durchsuche die Tauchspots“ mind. drei Tauchspots ab und schau bei Kenton im Laden vorbei. In Kapitel 3 ruft er dich nach Key Lento.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/seestreitigkeiten",
   "art": {
    "loc": "keys",
@@ -1558,6 +1860,7 @@
   "chapter": 3,
   "missable": false,
   "description": "Am Freiheits-Denkmal in Downtown Vice City zweifelt ein alter Mann an der offiziellen Version von Präsident Russos Tod. Seine Spur führt zu versteckten Bunkern.",
+  "start": "Geh zum Friends-of-Freedom-Denkmal im Osten von Downtown Vice City, sprich den betrunkenen Mann an der Mauer an (Jose Bermudez) und frag, was wirklich passiert ist.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/prasident-russos-bunker",
   "art": {
    "loc": "vice",
@@ -1575,8 +1878,12 @@
   "kind": "stranger",
   "giver": "Jose Bermudez",
   "chapter": 3,
+  "requires": [
+   "president-russos-bunkers"
+  ],
   "missable": false,
   "description": "Im IAA-Bunker in Big Pine wartet nach den Russo-Bunkern ein seltsamer Stuhl vor einem flimmernden Monitor. Wer Platz nimmt, erlebt ein altes Geheimprogramm am eigenen Leib.",
+  "start": "Nach „Präsident Russos Bunker“ zurück in den IAA-Bunker in Big Pine: neue Aufnahme abspielen, im Kontrollraum den zweiten Knopf drücken und auf den Stuhl setzen.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/projekt-rumba-gehirnwasche",
   "art": {
    "loc": "swamp",
@@ -1597,6 +1904,7 @@
   "chapter": 3,
   "missable": false,
   "description": "In Capri greift eine korrupte Polizeitruppe auf ihre eigene Weise durch. Lass dich dort festnehmen, um diese geheime Mission ohne Kartenmarkierung auszulösen.",
+  "start": "Geheime Mission ohne Marker: Geh in Capri zum Pavillon am Beacon Circle (goldene Straßenkünstlerin) und lass dich von den Polizisten festnehmen, ohne dich zu wehren.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/nur-auf-einladung",
   "art": {
    "loc": "swamp",
@@ -1616,6 +1924,7 @@
   "chapter": 3,
   "missable": false,
   "description": "Nachts in Crosstown sitzt ein Mann im Fuchskostüm in der Klemme, umringt von Polizisten. Wer schnell anhält und ihm eine Mitfahrt anbietet, startet diese zufällige Geheimmission. Etwa zwischen 21 und 4 Uhr auf dem Miramar Drive.",
+  "start": "Nur nachts (ca. 21–4 Uhr) auf dem Miramar Drive in Crosstown: Umringt die Polizei einen Mann im Fuchskostüm, halt an und biete ihm eine Mitfahrt an.",
   "url": "https://www.gtabase.com/de/gta-6/strangers/no-paws-clause",
   "art": {
    "loc": "vice",
@@ -1634,8 +1943,12 @@
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
+  "after": "pool-day",
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Pilot Pete braucht jemanden, der sein Flugzeug fliegt und seine Abwürfe durchführt.",
+  "start": "Nur als Jason: Kurz nach „Pooltag“ ruft Pilot Pete an. Fahr zum Sundown Private Airfield in Leonard County. Tipp: Safe im Hangar, Code 3718.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/die-letzte-meile-die-ubergabe-der-fackel",
   "art": {
    "loc": "country",
@@ -1655,8 +1968,14 @@
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
+  "requires": [
+   "the-last-mile-passing-the-torch"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Pilot Pete hat eine weitere Runde Abwürfe für Sie vom Flugplatz Wild Hog aus.",
+  "start": "Etwa einen halben Spieltag nach „Die letzte Meile: Die Fackel weiterreichen“ schreibt Pete. Nur als Jason; hol das markierte Wasserflugzeug ab, dann zählt die Zeit.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/die-letzte-meile-rucksitzpilot",
   "art": {
    "loc": "country",
@@ -1676,8 +1995,14 @@
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
+  "requires": [
+   "the-last-mile-backseat-pilot"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Führe eine weitere Serie von Luftabwürfen für Pilot Pete durch, beginnend in Mariana County.",
+  "start": "Nach „Die letzte Meile: Backseat-Pilot“ meldet sich Pete; kommt zusammen mit „Die letzte Meile: Sturmwetter“, Reihenfolge egal. Nur als Jason, Start in Mariana County.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/petes-lieferungen-southpoint-flugplatz",
   "art": {
    "loc": "country",
@@ -1697,8 +2022,14 @@
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
+  "requires": [
+   "the-last-mile-backseat-pilot"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Pilot Pete hat eine neue Reihe von Abflügen, die in Kelly County beginnen.",
+  "start": "Kommt nach „Die letzte Meile: Backseat-Pilot“ per Nachricht von Pete, zusammen mit „Die letzte Meile: Feindliche Übernahme“. Nur als Jason, Start in Kelly County.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/petes-lieferungen-avery-allen-co",
   "art": {
    "loc": "country",
@@ -1718,8 +2049,15 @@
   "kind": "stranger",
   "giver": "Pilot Pete",
   "chapter": 4,
+  "requires": [
+   "petes-deliveries-southpoint-airfield",
+   "petes-deliveries-avery-allen-co"
+  ],
+  "who": "Jason",
+  "viaCall": true,
   "missable": false,
   "description": "Pilot Petes letzter Lieferflug beginnt in Leonard County.",
+  "start": "Ein paar Spieltage nach „Die letzte Meile: Feindliche Übernahme“ und „Die letzte Meile: Sturmwetter“ schreibt Pete. Nur als Jason, Abflug in Leonard County.",
   "url": "https://www.gtabase.com/de/gta-6/fremde/paketzusteller-pilot-pete",
   "art": {
    "loc": "country",
