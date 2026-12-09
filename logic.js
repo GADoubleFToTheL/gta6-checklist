@@ -98,11 +98,16 @@ export function defaultState() {
     doneItems: {},
     doneSide: {},
     found: {},
+    doneDecks: {},
+    deckAnimals: {},
     missedItems: {},
     gtabaseUrls: {},
     settings: { spoilerProtection: true, helpSeen: false },
   };
 }
+
+const DECK_KEY = /^([1-9]|[1-9][0-9])$/;
+const DECK_ANIMAL_KEY = /^([1-9]|[1-9][0-9]):[a-z0-9-]{1,60}$/;
 
 /** Importierte/gespeicherte Daten prüfen und auf bekannte Felder reduzieren. */
 export function sanitizeState(raw, missions) {
@@ -112,6 +117,7 @@ export function sanitizeState(raw, missions) {
   const last = ids.has(raw.lastCompletedMissionId) ? raw.lastCompletedMissionId : null;
   const bools = (o) =>
     Object.fromEntries(Object.entries(o && typeof o === 'object' ? o : {}).filter(([, v]) => v === true));
+  const keyed = (o, re) => Object.fromEntries(Object.entries(bools(o)).filter(([k]) => re.test(k)));
   const urls = {};
   for (const [k, v] of Object.entries(raw.gtabaseUrls && typeof raw.gtabaseUrls === 'object' ? raw.gtabaseUrls : {})) {
     const safe = safeHttpsUrl(v);
@@ -122,6 +128,8 @@ export function sanitizeState(raw, missions) {
     doneItems: bools(raw.doneItems),
     doneSide: bools(raw.doneSide),
     found: spotFlags(raw.found),
+    doneDecks: keyed(raw.doneDecks, DECK_KEY),
+    deckAnimals: keyed(raw.deckAnimals, DECK_ANIMAL_KEY),
     missedItems: bools(raw.missedItems),
     gtabaseUrls: urls,
     settings: { spoilerProtection: raw.settings?.spoilerProtection !== false, helpSeen: raw.settings?.helpSeen === true },
@@ -212,6 +220,8 @@ export function encodeShare(state) {
     d: Object.keys(state.doneItems),
     n: Object.keys(state.doneSide || {}),
     f: encodeFound(state.found || {}),
+    j: Object.keys(state.doneDecks || {}),
+    t: Object.keys(state.deckAnimals || {}),
     x: Object.keys(state.missedItems),
     s: [state.settings.spoilerProtection ? 1 : 0, state.settings.helpSeen ? 1 : 0],
   };
@@ -234,6 +244,8 @@ export function decodeShare(text, missions) {
     doneItems: flags(d.d),
     doneSide: flags(d.n),
     found: decodeFound(d.f),
+    doneDecks: flags(d.j),
+    deckAnimals: flags(d.t),
     missedItems: flags(d.x),
     gtabaseUrls: urls,
     settings: { spoilerProtection: d.s?.[0] !== 0, helpSeen: d.s?.[1] === 1 },
@@ -391,4 +403,29 @@ export function similarMissions(query, list, max = 5) {
     .sort((a, b) => b.s - a.s)
     .slice(0, max)
     .map((r) => r.x);
+}
+
+/* ---------- Jagd: Brets Jagdsets ---------- */
+
+/** Schlüssel für „dieses Tier für dieses Jagdset abgegeben“. */
+export const deckAnimalKey = (n, animalId) => `${n}:${animalId}`;
+
+/** Fortschritt eines Jagdsets: abgegebene Tiere und ob es erledigt ist (abgehakt oder alle Tiere abgegeben). */
+export function deckProgress(deck, state) {
+  const got = deck.animals.filter((id) => state.deckAnimals?.[deckAnimalKey(deck.n, id)]).length;
+  const done = !!state.doneDecks?.[String(deck.n)] || (deck.animals.length > 0 && got === deck.animals.length);
+  return { got: done ? deck.animals.length : got, total: deck.animals.length, done };
+}
+
+/** Das Jagdset, an dem man gerade sitzt: das erste nicht erledigte (Bret schickt sie der Reihe nach). */
+export function currentDeck(decks, state) {
+  return decks.find((d) => !deckProgress(d, state).done) || null;
+}
+
+/** Tiersuche: deutsche und englische Namen sowie weitere Bezeichnungen. */
+export function animalMatches(a, query) {
+  const words = normText(query).split(' ').filter(Boolean);
+  if (!words.length) return false;
+  const hay = normText([a.nameDe, a.nameEn, ...(a.akaDe || [])].join(' '));
+  return words.every((w) => hay.includes(w)) || hay.replace(/ /g, '').includes(words.join(''));
 }

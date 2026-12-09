@@ -2,7 +2,7 @@ import {
   nextIndex, itemStatus, urgency, openNow, redItems, itemChapter, missionIndexById,
   defaultState, sanitizeState, safeHttpsUrl, mapTarget, spotLink, spotCategoryLink,
   moneyPlan, goalMatch, encodeShare, decodeShare, FAMILY_SAVINGS_CAP, sideChapter, sideState, sideExpired,
-  matchesQuery, similarMissions,
+  matchesQuery, similarMissions, deckProgress, currentDeck, deckAnimalKey, animalMatches,
 } from './logic.js';
 import { icon } from './icons.js';
 import { scene, sceneFor, missionArt, SCENE_NAMES } from './art.js';
@@ -468,6 +468,8 @@ function viewNow() {
       icon(showLater ? 'chevron-up' : 'list-checks', 18), showLater ? 'Weniger anzeigen' : `${later.length} weitere Aufgaben anzeigen`));
     page.append(box);
   }
+  const huntCard = huntNowCard();
+  if (huntCard) page.append(huntCard);
   if (state.lastCompletedMissionId) {
     page.append(h('div', { style: 'text-align:center;margin-top:18px' },
       h('button', { class: 'link-btn', onclick: undoMission }, icon('rotate-ccw', 16), 'Letzte Mission zurücknehmen')));
@@ -742,7 +744,8 @@ function showSide(x) {
       until && h('div', {}, icon('timer', 18), `Nur bis zum Start von „${mName(until)}“`),
       x.missable && !until && h('div', {}, icon('triangle-alert', 18), 'Verpassbar – erledige sie, sobald sie auftaucht.')),
     h('div', { class: 'btn-row' },
-      h('button', { class: `btn ${done ? '' : 'btn-primary'}`, onclick: () => { closeSheet(); toggleSide(x); } }, icon(done ? 'rotate-ccw' : 'check', 18), done ? 'Doch nicht erledigt' : 'Erledigt')),
+      h('button', { class: `btn ${done ? '' : 'btn-primary'}`, onclick: () => { closeSheet(); toggleSide(x); } }, icon(done ? 'rotate-ccw' : 'check', 18), done ? 'Doch nicht erledigt' : 'Erledigt'),
+      HUNT_SIDE.has(x.id) && h('button', { class: 'btn', onclick: () => openHunt() }, icon('target', 18), 'Tiere & Jagdsets')),
     link && h('div', { class: 'sources' }, h('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, 'Komplettlösung auf GTABase'))));
 }
 
@@ -758,7 +761,9 @@ function missionSearch(query, primary, sidePasses = () => true) {
   const side = sideMissions.filter((x) => sidePasses(x) && matchesQuery(x, query));
   const storyBlock = story.length ? [sectionH(primary === 'story' ? 'Story' : 'In der Story', story.length), h('div', { class: 'list' }, story.map((m) => missionRow(m, next, { searched: true })))] : [];
   const sideBlock = side.length ? [sectionH(primary === 'side' ? 'Nebenmissionen' : 'Bei den Nebenmissionen', side.length), h('div', { class: 'list' }, side.map((x) => sideRow(x, 'search')))] : [];
-  if (story.length || side.length) return primary === 'side' ? [...sideBlock, ...storyBlock] : [...storyBlock, ...sideBlock];
+  const animalBlock = animalSearchBlock(query);
+  if (story.length || side.length) return [...(primary === 'side' ? [...sideBlock, ...storyBlock] : [...storyBlock, ...sideBlock]), ...animalBlock];
+  if (animalBlock.length) return animalBlock;
   const near = similarMissions(query, [...missions, ...sideMissions]);
   return [
     ...(near.length ? [sectionH('Meintest du?'), h('div', { class: 'list' }, near.map((x) => (x.kind ? sideRow(x, 'search') : missionRow(x, next, { searched: true }))))] : []),
@@ -1108,6 +1113,11 @@ function viewSpotCategory(c) {
     statsBox,
     h('div', { class: 'card-body', style: 'padding-top:0' },
       h('a', { class: 'btn btn-block', href: spotCategoryLink(c.feature), target: '_blank', rel: 'noopener noreferrer' }, icon('map', 18), 'Alle auf der GTABase-Karte zeigen'))));
+  if (c.id === 'hunting') {
+    page.append(h('button', { class: 'notice hunt-now', onclick: () => openHunt() }, h('span', { class: 'ic' }, icon('paw-print', 20)),
+      h('div', {}, h('div', { class: 'nt' }, 'Welches Tier ist das?'), h('div', { class: 'nb' }, 'Alle Jagdtiere mit Foto, wo und wann du sie findest – und Brets Jagdsets.')),
+      h('span', { class: 'chev' }, icon('chevron-right', 18))));
+  }
   page.append(h('div', { style: 'margin-top:4px' }, regionChips()));
   // Art-Filter (z. B. Auto/Motorrad/Boot oder Pistole/Revolver/Sturmgewehr), nur wenn die Kategorie Typen hat
   const kindCount = (k) => items.filter((it) => typeKind(it[5] ?? -1) === k).length;
@@ -1174,7 +1184,7 @@ function viewSpotCategory(c) {
 /* ---------- Reiter: Mehr ---------- */
 
 function viewMore() {
-  const fn = { items: viewItems, goals: viewGoals, money: viewMoney, share: viewShare, backup: viewBackup }[sub];
+  const fn = { items: viewItems, goals: viewGoals, money: viewMoney, share: viewShare, backup: viewBackup, hunt: viewHunt }[sub];
   if (fn) return fn();
   const page = h('div', { class: 'page' });
   const open = items.filter((it) => status(it) === 'offen').length;
@@ -1185,6 +1195,10 @@ function viewMore() {
   page.append(sectionH('Checkliste'), h('div', { class: 'list' },
     nav('list-checks', 'Alle Aufgaben', `${open} offen von ${items.length}`, 'items'),
     nav('trophy', 'Trophäen & 100 %', 'Aufgaben, die dafür zählen', 'goals')));
+  page.append(sectionH('Jagd'), h('div', { class: 'list' },
+    h('button', { class: 'li', onclick: () => openHunt() }, h('span', { class: 'lead-ic' }, icon('target', 18)),
+      h('div', { class: 'main' }, h('div', { class: 't' }, 'Tiere & Jagdsets'), h('div', { class: 'sub' }, 'Alle Jagdtiere mit Foto, Brets 15 Jagdsets abhaken')),
+      h('div', { class: 'trail' }, icon('chevron-right', 18)))));
   page.append(sectionH('Werkzeuge'), h('div', { class: 'list' },
     nav('piggy-bank', 'Geld-Rechner', 'Geld vor dem Ende von Kapitel 1 retten', 'money'),
     nav('share-2', 'Auf anderes Gerät übertragen', 'Link oder QR-Code', 'share'),
@@ -1380,6 +1394,316 @@ async function resetAll() {
   }
 }
 
+/* ---------- Jagd & Tiere ----------
+   Alle Jagdtiere mit Foto des echten Vorbilds, damit man ein gesuchtes Tier erkennt, bevor man es im Spiel entdeckt hat,
+   dazu Brets 15 Jagdsets zum Abhaken. Fotos: Wikimedia Commons (freie Lizenzen, Nachweis je Bild). */
+
+let hunt = null;
+let huntLoading = null;
+let huntQuery = '';
+let huntFilter = 'all';
+let huntReturn = null; // { tab, sub, y } – woher man gekommen ist
+const HUNT_FILTERS = [['all', 'Alle'], ['deck', 'Für Bret'], ['rare', 'Selten'], ['unique', 'Einzigartig']];
+const FAMILY_LABEL = {
+  deer: 'Hirsche', boar: 'Wildschweine', bear: 'Bären', cat: 'Raubkatzen', fox: 'Füchse', coyote: 'Kojoten',
+  'small-mammal': 'Kleine Säugetiere', rabbit: 'Kaninchen', crocodilian: 'Alligatoren & Krokodile', snake: 'Schlangen',
+  turtle: 'Schildkröten', lizard: 'Echsen', amphibian: 'Kröten & Frösche', bird: 'Vögel', other: 'Weitere',
+};
+const KIND_ANIMAL = { common: 'Jagdtier', rare: 'Seltene Variante', unique: 'Einzigartiges Tier' };
+const TIME_TEXT = { day: 'Tagsüber', night: 'Nur nachts', any: 'Tag und Nacht' };
+const TIME_ICON = { day: 'sun', night: 'moon', any: 'clock' };
+const HABITAT_TEXT = { forest: 'Wald', wetland: 'Sumpf', coastal: 'Küste', freshwater: 'Flüsse & Seen', urban: 'Stadtrand', field: 'Felder & Wiesen' };
+const WEAPON_TEXT = { 'SM-69': 'SM-69 (großes Jagdgewehr)', 'W-22': 'W-22 (Kleinkaliber)', Mediator: 'Mediator (mittleres Gewehr)' };
+const TRANSPORT = {
+  carry: ['car', 'Selbst ins Auto laden und zu Bret bringen'],
+  photo: ['camera', 'Zu schwer zum Tragen: Foto an Bret schicken, sein Team holt es ab'],
+  deliver: ['truck', 'Selbst zu Brets Laden bringen'],
+};
+const HUNT_SIDE = new Set(['veteran-hunted', 'brets-hunting-decks']);
+const TAB_NAME = { now: 'Jetzt', story: 'Story', side: 'Neben', spots: 'Fundorte', more: 'Mehr' };
+const huntUnlocked = () => !!state.doneSide['veteran-hunted'] || !!state.doneSide['brets-hunting-decks']
+  || Object.keys(state.doneDecks).length > 0 || Object.keys(state.deckAnimals).length > 0;
+
+function loadHunt() {
+  huntLoading ||= fetch('data/animals.json').then((r) => {
+    if (!r.ok) throw new Error(`animals.json: ${r.status}`);
+    return r.json();
+  }).then((d) => {
+    hunt = { ...d, byId: new Map(d.animals.map((a) => [a.id, a])) };
+    if (tab === 'more' && sub === 'hunt') render();
+  }).catch((err) => {
+    huntLoading = null;
+    if (tab === 'more' && sub === 'hunt') document.getElementById('view').replaceChildren(h('div', { class: 'page' }, huntHead(), emptyCard(`Tiere konnten nicht geladen werden: ${err.message}`)));
+  });
+  return huntLoading;
+}
+
+/** Jagd-Seite öffnen – von überall. Zurück führt dorthin, wo man herkam. */
+function openHunt(animalId = null) {
+  closeSheet();
+  if (!(tab === 'more' && sub === 'hunt')) huntReturn = { tab, sub, y: window.scrollY };
+  tab = 'more'; sub = 'hunt'; huntQuery = '';
+  render(); window.scrollTo(0, 0); armBack();
+  if (animalId) loadHunt().then(() => { const a = hunt?.byId.get(animalId); if (a) showAnimal(a); });
+}
+
+function leaveHunt() {
+  const r = huntReturn;
+  huntReturn = null;
+  if (r && !(r.tab === 'more' && !r.sub)) { tab = r.tab; sub = r.sub; render(); requestAnimationFrame(() => window.scrollTo(0, r.y)); return; }
+  sub = null; render(); window.scrollTo(0, 0);
+}
+
+function huntHead(meta) {
+  const back = huntReturn && !(huntReturn.tab === 'more' && !huntReturn.sub) ? (huntReturn.tab === 'more' ? 'Mehr' : TAB_NAME[huntReturn.tab]) : 'Mehr';
+  return h('div', { class: 'lead' },
+    h('button', { class: 'back', onclick: leaveHunt }, icon('chevron-right', 18), back),
+    h('h1', { class: 'page-title' }, 'Jagd & Tiere'), meta && h('div', { class: 'lead-meta' }, meta));
+}
+
+function animalImg(a, big = false) {
+  const p = a.photo;
+  if (!p) return h('span', { class: 'ph-none' }, icon('paw-print', big ? 40 : 20));
+  return big
+    ? h('img', { src: p.src, alt: `Foto: ${p.caption || a.nameDe}`, width: p.w, height: p.h, decoding: 'async' })
+    : h('img', { src: p.thumb, alt: '', width: 216, height: 162, loading: 'lazy', decoding: 'async' });
+}
+
+const animalSub = (a) => [a.time && a.time !== 'day' ? h('span', { class: 'nw' }, TIME_TEXT[a.time]) : null, a.weapon ? h('span', { class: 'nw' }, `Waffe: ${a.weapon}`) : null]
+  .filter(Boolean).flatMap((x, i) => (i ? [' · ', x] : [x]));
+
+function toggleDeckAnimal(d, a) {
+  const prev = state;
+  const prog = deckProgress(d, state);
+  const doneDecks = { ...state.doneDecks };
+  const deckAnimals = { ...state.deckAnimals };
+  if (prog.done) { delete doneDecks[d.n]; d.animals.forEach((id) => { deckAnimals[deckAnimalKey(d.n, id)] = true; }); }
+  const k = deckAnimalKey(d.n, a.id);
+  const now = !deckAnimals[k];
+  if (now) deckAnimals[k] = true; else delete deckAnimals[k];
+  save({ ...state, doneDecks, deckAnimals });
+  const after = deckProgress(d, state);
+  if (now && navigator.vibrate && !reducedMotion()) navigator.vibrate(10);
+  snack(after.done ? `Jagdset ${d.n} komplett – Bret schickt dir das nächste` : `${now ? 'Abgegeben' : 'Wieder offen'}: ${a.nameDe}`, undoTo(prev));
+}
+
+function toggleDeck(d) {
+  const prev = state;
+  const done = deckProgress(d, state).done;
+  const doneDecks = { ...state.doneDecks };
+  const deckAnimals = { ...state.deckAnimals };
+  if (done) { delete doneDecks[d.n]; d.animals.forEach((id) => delete deckAnimals[deckAnimalKey(d.n, id)]); } else doneDecks[d.n] = true;
+  save({ ...state, doneDecks, deckAnimals });
+  snack(`Jagdset ${d.n} ${done ? 'wieder offen' : 'erledigt'}`, undoTo(prev));
+}
+
+function deckAnimalRow(d, a, { inSheet = false } = {}) {
+  const prog = deckProgress(d, state);
+  const on = prog.done || !!state.deckAnimals[deckAnimalKey(d.n, a.id)];
+  return h('div', { class: `li animal-row ${on ? 'done' : ''}` },
+    checkbox(on, `${a.nameDe} für Jagdset ${d.n} abgegeben`, () => { toggleDeckAnimal(d, a); if (inSheet) showDeck(d); }),
+    h('button', { class: 'main animal-open', onclick: () => showAnimal(a) },
+      h('span', { class: 'thumb photo' }, animalImg(a)),
+      h('span', { class: 'txt' }, h('span', { class: 't' }, a.nameDe), h('span', { class: 'sub' }, animalSub(a)))),
+    h('span', { class: 'trail' }, icon('chevron-right', 18)));
+}
+
+function deckTitle(d) {
+  return [h('div', { class: 'eyebrow plain' }, `Jagdset ${d.n} von ${hunt.decks.length}`),
+    h('div', { class: 'deck-name' }, d.nameDe),
+    d.nameEn && d.nameEn !== d.nameDe && h('div', { class: 'en' }, d.nameEn)];
+}
+
+function deckCard(d) {
+  const prog = deckProgress(d, state);
+  return h('div', { class: 'card deck-card' },
+    h('div', { class: 'card-body' }, ...deckTitle(d),
+      d.areas?.length > 0 && h('div', { class: 'deck-meta' }, icon('map-pin', 15), d.areas.join(' · ')),
+      h('div', { class: 'deck-meta' }, icon('list-checks', 15), `${prog.got} von ${prog.total} Tieren abgegeben`, d.pay ? ` · ca. ${fmt(d.pay)}` : '')),
+    h('div', { class: 'list flush' }, d.animals.map((id) => hunt.byId.get(id)).filter(Boolean).map((a) => deckAnimalRow(d, a))),
+    h('div', { class: 'card-body deck-actions' },
+      d.note && h('p', { class: 'deck-note' }, d.note),
+      h('div', { class: 'btn-row' },
+        h('button', { class: 'btn', onclick: () => showDeck(d) }, icon('info', 18), 'Details'),
+        h('button', { class: 'btn btn-primary', onclick: () => toggleDeck(d) }, icon('check', 18), 'Jagdset erledigt'))));
+}
+
+function showDeck(d) {
+  const prog = deckProgress(d, state);
+  openSheet(h('div', { class: 'sheet-body no-art' },
+    ...deckTitle(d),
+    h('div', { class: 'kv' },
+      d.areas?.length > 0 && h('div', {}, icon('map-pin', 18), `Suchgebiete: ${d.areas.join(', ')}`),
+      d.pay ? h('div', {}, icon('banknote', 18), `Bezahlung: ca. ${fmt(d.pay)}`) : null,
+      d.rewards && h('div', {}, icon('trophy', 18), d.rewards)),
+    d.note && h('div', { class: 'note' }, d.note),
+    sectionH('Gesuchte Tiere', `${prog.got} / ${prog.total}`),
+    h('div', { class: 'list' }, d.animals.map((id) => hunt.byId.get(id)).filter(Boolean).map((a) => deckAnimalRow(d, a, { inSheet: true }))),
+    h('div', { class: 'btn-row' },
+      h('button', { class: `btn ${prog.done ? '' : 'btn-primary'}`, onclick: () => { closeSheet(); toggleDeck(d); } },
+        icon(prog.done ? 'rotate-ccw' : 'check', 18), prog.done ? 'Doch nicht erledigt' : 'Jagdset erledigt'))));
+}
+
+function deckRow(d, cur) {
+  const prog = deckProgress(d, state);
+  return h('div', { class: `li deck-row ${prog.done ? 'done' : ''} ${cur === d ? 'current' : ''}` },
+    checkbox(prog.done, `Jagdset ${d.n} erledigt`, () => toggleDeck(d)),
+    h('button', { class: 'main', onclick: () => showDeck(d) },
+      h('span', { class: 't' }, `${d.n}. ${d.nameDe}`),
+      h('span', { class: 'sub' }, d.animals.map((id) => hunt.byId.get(id)?.nameDe || id).join(' · '))),
+    h('span', { class: 'trail' }, cur === d && !prog.done ? h('span', { class: 'pill now' }, 'Aktuell') : (prog.got && !prog.done ? `${prog.got}/${prog.total}` : null), icon('chevron-right', 18)));
+}
+
+function animalTile(a) {
+  const decks = hunt.decks.filter((d) => d.animals.includes(a.id));
+  return h('button', { class: `animal-tile kind-${a.kind}`, onclick: () => showAnimal(a) },
+    h('span', { class: 'at-photo' }, animalImg(a),
+      a.kind !== 'common' && h('span', { class: 'at-badge' }, icon('sparkles', 12), a.kind === 'unique' ? 'Einzigartig' : 'Selten'),
+      a.time === 'night' && h('span', { class: 'at-night', title: 'Nur nachts' }, icon('moon', 13))),
+    h('span', { class: 'at-text' },
+      h('span', { class: 'at-name' }, a.nameDe),
+      h('span', { class: 'at-sub' }, decks.length ? `Jagdset ${decks.map((d) => d.n).join(', ')}` : (HABITAT_TEXT[a.habitat?.[0]] || ''))));
+}
+
+function animalGrid(list) {
+  return h('div', { class: 'animal-grid' }, list.map(animalTile));
+}
+
+function huntFilterPass(a) {
+  if (huntFilter === 'deck') return hunt.decks.some((d) => d.animals.includes(a.id));
+  if (huntFilter === 'rare') return a.kind === 'rare';
+  if (huntFilter === 'unique') return a.kind === 'unique';
+  return true;
+}
+
+function viewHunt() {
+  if (!hunt) {
+    loadHunt();
+    return h('div', { class: 'page' }, huntHead('Wird geladen …'));
+  }
+  const decks = hunt.decks;
+  const doneN = decks.filter((d) => deckProgress(d, state).done).length;
+  const page = h('div', { class: 'page' }, huntHead(`${doneN} von ${decks.length} Jagdsets · ${hunt.animals.length} Tiere`));
+  page.append(searchBox('Tier suchen, z. B. Nutria oder Fox', huntQuery, (v) => { huntQuery = v; }, 'hq'));
+  if (huntQuery.trim()) {
+    const hits = hunt.animals.filter((a) => animalMatches(a, huntQuery));
+    page.append(sectionH('Treffer', hits.length));
+    page.append(hits.length ? animalGrid(hits) : emptyCard('Kein Tier gefunden. Probier den englischen Namen aus dem Spiel oder nur einen Teil, z. B. „Fuchs“.'));
+    return page;
+  }
+  if (!huntUnlocked()) {
+    page.append(h('div', { class: 'notice info', style: 'margin-top:14px' }, h('span', { class: 'ic' }, icon('info', 20)),
+      h('div', {}, h('div', { class: 'nt' }, 'Jagdsets gibt es nach „Von Veteranen gejagt“'),
+        h('div', { class: 'nb' }, hunt.info?.unlock || 'Bret Vogel meldet sich in Kapitel 2 bei Jason. Nach seiner Einführung schickt er dir die Jagdsets nacheinander. Die Tiere kannst du dir schon jetzt ansehen.'))));
+  }
+  const cur = currentDeck(decks, state);
+  if (cur) page.append(sectionH('Aktuelles Jagdset'), deckCard(cur));
+  else page.append(sectionH('Brets Jagdsets'), h('div', { class: 'card' }, h('div', { class: 'empty' }, icon('trophy', 26), 'Alle Jagdsets erledigt – Bret ist zufrieden.')));
+  page.append(sectionH(cur ? 'Alle Jagdsets' : 'Erledigt', `${doneN} / ${decks.length}`),
+    h('div', { class: 'list' }, decks.map((d) => deckRow(d, cur))));
+  if (hunt.info?.where) page.append(h('p', { class: 'filter-note' }, hunt.info.where));
+
+  page.append(sectionH('Alle Jagdtiere', hunt.animals.length));
+  page.append(h('div', { class: 'seg seg-many', role: 'group', 'aria-label': 'Tiere filtern' },
+    HUNT_FILTERS.map(([v, t]) => h('button', { 'aria-pressed': String(huntFilter === v), onclick: () => { huntFilter = v; render(); } }, t))));
+  const shown = hunt.animals.filter(huntFilterPass);
+  if (huntFilter === 'all') {
+    const fams = [...new Set(shown.map((a) => a.family))].sort((x, y) => Object.keys(FAMILY_LABEL).indexOf(x) - Object.keys(FAMILY_LABEL).indexOf(y));
+    for (const f of fams) {
+      const list = shown.filter((a) => a.family === f);
+      page.append(h('div', { class: 'fam-h' }, FAMILY_LABEL[f] || f, h('span', { class: 'count' }, list.length)), animalGrid(list));
+    }
+  } else {
+    page.append(h('div', { style: 'margin-top:12px' }, shown.length ? animalGrid(shown) : emptyCard('Keine Tiere in diesem Filter.')));
+  }
+  page.append(h('p', { class: 'fine' }, 'Die Fotos zeigen das echte Tier, nach dem das Spiel modelliert ist (Wikimedia Commons, Urheber und Lizenz im jeweiligen Blatt). Wie das Tier im Spiel aussieht, zeigt der GTABase-Link im Blatt. Jagd-Infos nach GTABase und mehreren Guides, Stand ' +
+    `${new Date(hunt.updated).toLocaleDateString('de-DE')}.`));
+  return page;
+}
+
+function photoCredit(p) {
+  const page = safeHttpsUrl(p.page);
+  const lic = safeHttpsUrl(p.licenseUrl);
+  return h('figcaption', {},
+    p.caption && h('span', { class: 'cap' }, p.caption),
+    h('span', { class: 'credit' }, 'Foto: ', page ? h('a', { href: page, target: '_blank', rel: 'noopener noreferrer' }, p.author) : p.author, ', ',
+      lic ? h('a', { href: lic, target: '_blank', rel: 'noopener noreferrer' }, p.license) : p.license, ', Wikimedia Commons'));
+}
+
+function showAnimal(a) {
+  const decks = hunt.decks.filter((d) => d.animals.includes(a.id));
+  const base = a.base ? hunt.byId.get(a.base) : null;
+  const variants = hunt.animals.filter((x) => x.base === a.id);
+  const cur = currentDeck(hunt.decks, state);
+  const inCur = cur && cur.animals.includes(a.id);
+  const got = inCur && !!state.deckAnimals[deckAnimalKey(cur.n, a.id)];
+  const link = safeHttpsUrl(a.url);
+  const tr = TRANSPORT[a.transport];
+  const where = [...(a.habitat || []).map((x) => HABITAT_TEXT[x]).filter(Boolean)];
+  openSheet(
+    a.photo ? h('figure', { class: 'animal-photo' }, animalImg(a, true), photoCredit(a.photo)) : null,
+    h('div', { class: `sheet-body ${a.photo ? '' : 'no-art'}` },
+      h('div', { class: 'eyebrow plain' }, [KIND_ANIMAL[a.kind], ...decks.map((d) => `Jagdset ${d.n}`)].filter(Boolean).join(' · ')),
+      h('h2', {}, a.nameDe),
+      a.nameEn && a.nameEn !== a.nameDe && h('div', { class: 'en' }, `Englisch: ${a.nameEn}`),
+      a.akaDe?.length > 0 && h('div', { class: 'en' }, `Auch: ${a.akaDe.join(' · ')}`),
+      a.look && h('div', { class: 'note' }, h('b', {}, 'So erkennst du es: '), a.look),
+      a.where && h('p', {}, a.where),
+      h('div', { class: 'kv' },
+        a.time && h('div', {}, icon(TIME_ICON[a.time] || 'clock', 18), [TIME_TEXT[a.time], a.timeNote].filter(Boolean).join(' – ')),
+        (where.length > 0 || a.areas?.length > 0) && h('div', {}, icon('map-pin', 18), [where.join(', '), a.areas?.join(', ')].filter(Boolean).join(': ')),
+        a.weapon && h('div', {}, icon('crosshair', 18), `Empfohlene Waffe: ${WEAPON_TEXT[a.weapon] || a.weapon}`),
+        tr && h('div', {}, icon(tr[0], 18), tr[1])),
+      a.tip && h('div', { class: 'note' }, h('b', {}, 'Tipp: '), a.tip),
+      decks.length > 0 && [sectionH('Gesucht in'), h('div', { class: 'list' }, decks.map((d) => {
+        const p = deckProgress(d, state);
+        return h('button', { class: `li ${p.done ? 'done' : ''}`, onclick: () => showDeck(d) },
+          h('span', { class: 'lead-ic' }, icon('target', 18)),
+          h('span', { class: 'main' }, h('span', { class: 't' }, `Jagdset ${d.n}: ${d.nameDe}`), h('span', { class: 'sub' }, p.done ? 'Erledigt' : `${p.got} von ${p.total} abgegeben`)),
+          h('span', { class: 'trail' }, icon('chevron-right', 18)));
+      }))],
+      (base || variants.length > 0) && [sectionH(base ? 'Normale Art' : 'Varianten'), h('div', { class: 'list' }, (base ? [base] : variants).map((x) =>
+        h('button', { class: 'li', onclick: () => showAnimal(x) },
+          h('span', { class: 'thumb photo' }, animalImg(x)),
+          h('span', { class: 'main' }, h('span', { class: 't' }, x.nameDe), h('span', { class: 'sub' }, KIND_ANIMAL[x.kind])),
+          h('span', { class: 'trail' }, icon('chevron-right', 18)))))],
+      h('div', { class: 'btn-row' },
+        inCur && h('button', { class: `btn ${got ? '' : 'btn-primary'}`, onclick: () => { toggleDeckAnimal(cur, a); showAnimal(a); } },
+          icon(got ? 'rotate-ccw' : 'check', 18), got ? 'Doch nicht abgegeben' : `Für Jagdset ${cur.n} abgegeben`),
+        link && h('a', { class: 'btn', href: link, target: '_blank', rel: 'noopener noreferrer' }, icon('external-link', 18), 'So sieht es im Spiel aus')),
+      a.photo && !a.photo.exact && h('p', { class: 'photo-hint' }, 'Das Foto zeigt das echte Vorbild. Im Spiel sieht das Tier anders aus – siehe „So erkennst du es“.'),
+      a.sources?.length > 0 && h('div', { class: 'sources' }, 'Quellen: ', a.sources.map((src, i) => {
+        const u = safeHttpsUrl(src);
+        return u ? [i ? ', ' : '', h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, new URL(u).hostname.replace(/^www\./, ''))] : null;
+      }))));
+}
+
+/** Kleine Karte auf „Jetzt“: das aktuelle Jagdset, sobald die Jagd freigeschaltet ist. */
+function huntNowCard() {
+  if (!hunt || !huntUnlocked()) return null;
+  const cur = currentDeck(hunt.decks, state);
+  if (!cur) return null;
+  const prog = deckProgress(cur, state);
+  const open = cur.animals.filter((id) => !state.deckAnimals[deckAnimalKey(cur.n, id)]).map((id) => hunt.byId.get(id)).filter(Boolean);
+  return h('button', { class: 'notice hunt-now', onclick: () => openHunt() },
+    h('span', { class: 'ic' }, icon('target', 20)),
+    h('div', {}, h('div', { class: 'nt' }, `Brets Jagdset ${cur.n}: ${cur.nameDe}`),
+      h('div', { class: 'nb' }, `${prog.got} von ${prog.total} abgegeben · noch: ${open.map((a) => a.nameDe).join(', ')}`)),
+    h('span', { class: 'chev' }, icon('chevron-right', 18)));
+}
+
+/** Treffer bei den Tieren für die gemeinsame Suche. */
+function animalSearchBlock(query) {
+  if (!hunt) return [];
+  const hits = hunt.animals.filter((a) => animalMatches(a, query));
+  if (!hits.length) return [];
+  return [sectionH('Bei den Jagdtieren', hits.length), h('div', { class: 'list' }, hits.slice(0, 8).map((a) =>
+    h('button', { class: 'li', onclick: () => openHunt(a.id) },
+      h('span', { class: 'thumb photo' }, animalImg(a)),
+      h('span', { class: 'main' }, h('span', { class: 't' }, a.nameDe), h('span', { class: 'sub' }, [KIND_ANIMAL[a.kind], a.nameEn].filter(Boolean).join(' · '))),
+      h('span', { class: 'trail' }, icon('chevron-right', 18)))))];
+}
+
 /* ---------- Aufgabe im Detail ---------- */
 
 const yesNo = (v) => (v === true ? 'ja' : v === false ? 'nein' : 'unklar');
@@ -1475,6 +1799,7 @@ function render() {
 function goTab(t) {
   if (t === tab && t === 'more' && sub) sub = null;
   if (t === tab && t === 'spots' && spotCat) spotCat = null;
+  huntReturn = null;
   tab = t;
   render();
   window.scrollTo(0, 0);
@@ -1505,6 +1830,7 @@ async function init() {
   importFromHash();
   window.addEventListener('hashchange', importFromHash);
   setTimeout(warmThumbs, 1200);
+  setTimeout(() => loadHunt().then(() => { if (tab === 'now' && hunt && huntUnlocked() && !dlg().open) render(); }), 600);
   setupUpdates();
   setupBackNavigation();
   if (sessionStorage.getItem('gta6-updated')) {
@@ -1531,6 +1857,7 @@ function inAppBack() {
   if (dlg().open) { closeSheet(); return true; }
   if (Date.now() - lastSheetClose < 350) return true; // Blatt wurde gerade schon vom Browser geschlossen
   if (tab === 'spots' && spotCat) { closeSpotCat(); return true; }
+  if (tab === 'more' && sub === 'hunt') { leaveHunt(); return true; }
   if (tab === 'more' && sub) { sub = null; render(); window.scrollTo(0, 0); return true; }
   if (tab !== 'now') { tab = 'now'; render(); window.scrollTo(0, 0); return true; }
   return false;

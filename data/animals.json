@@ -1,0 +1,893 @@
+{
+ "updated": "2026-12-09",
+ "info": {
+  "unlock": "Bret Vogel meldet sich nach „Kaffeepause“ bei Jason.",
+  "where": "Im Spiel: Karte → Aktivitäten → Jagdset, und Fortschritt → Kontakte → Bret Vogel."
+ },
+ "decks": [
+  {
+   "n": 1,
+   "nameDe": "Nebennieren und Wildfleisch",
+   "nameEn": "Adrenal Glands and Venison",
+   "animals": [
+    "whitetail-buck",
+    "whitetail-doe"
+   ],
+   "areas": [
+    "Mount Kalaga National Park",
+    "Verlassenes Betonwerk"
+   ],
+   "pay": null
+  },
+  {
+   "n": 2,
+   "nameDe": "Hormondrüsen vom Wildschwein",
+   "nameEn": "Hog Endocrine Glands",
+   "animals": [
+    "leonida-wild-white-tom",
+    "eastern-spotted-skunk",
+    "wild-boar"
+   ],
+   "areas": [
+    "Adler Creek",
+    "Bonanza",
+    "Mount Kalaga National Park"
+   ],
+   "pay": null
+  },
+  {
+   "n": 3,
+   "nameDe": "Giftdrüsen der Aga-Kröte",
+   "nameEn": "Cane Toad Venom Glands",
+   "animals": [
+    "cane-toad",
+    "nutria",
+    "nile-monitor"
+   ],
+   "areas": [
+    "Buckskin Swamp",
+    "Pelican Valley"
+   ],
+   "pay": null
+  },
+  {
+   "n": 4,
+   "nameDe": "Klapperschlangengift und Gürteltierpanzer",
+   "nameEn": "Rattlesnake Venom and an Armadillo Shell",
+   "animals": [
+    "golden-fox",
+    "eastern-diamondback-rattlesnake",
+    "nine-banded-armadillo"
+   ],
+   "areas": [
+    "Kelly County"
+   ],
+   "pay": 3100
+  },
+  {
+   "n": 5,
+   "nameDe": "Schwarzes Fell und Raubtierdrüsen",
+   "nameEn": "Black Fur and Predator Glands",
+   "animals": [
+    "northern-black-coyote",
+    "black-fox",
+    "leonida-black-panther"
+   ],
+   "areas": [
+    "Kelly County",
+    "Grassrivers",
+    "Gullet Marsh"
+   ],
+   "pay": 7250
+  },
+  {
+   "n": 6,
+   "nameDe": "Krokodilfleisch und Wassermokassindrüsen",
+   "nameEn": "Crocodile Meat and Cottonmouth Glands",
+   "animals": [
+    "american-crocodile",
+    "leonida-cottonmouth",
+    "marsh-rabbit"
+   ],
+   "areas": [],
+   "pay": 1100
+  },
+  {
+   "n": 7,
+   "nameDe": "Weißes Fell und Federn",
+   "nameEn": "White Fur and Feathers",
+   "animals": [
+    "northern-albino-raccoon",
+    "canada-goose",
+    "white-river-otter"
+   ],
+   "areas": [],
+   "pay": 3755
+  },
+  {
+   "n": 8,
+   "nameDe": "Wildschweinfleisch und Bärenfleisch",
+   "nameEn": "Boar Meat and Bear Meat",
+   "animals": [
+    "gloriana-opossum",
+    "spotted-wild-boar",
+    "american-black-bear"
+   ],
+   "areas": [],
+   "pay": 3500
+  },
+  {
+   "n": 9,
+   "nameDe": "Schildkrötenpanzer und Leguan-Gene",
+   "nameEn": "Turtle Shells and Iguana Genes",
+   "animals": [
+    "gulf-coast-box-turtle",
+    "blue-axanthic-iguana",
+    "leonida-black-bobcat"
+   ],
+   "areas": [],
+   "pay": 5100
+  },
+  {
+   "n": 10,
+   "nameDe": "Moschusdrüsen und Alligatorhaut",
+   "nameEn": "Musk Glands and Gator Skin",
+   "animals": [
+    "round-tailed-muskrat",
+    "albino-american-alligator",
+    "mosaic-mottled-duck"
+   ],
+   "areas": [],
+   "pay": 5600
+  },
+  {
+   "n": 11,
+   "nameDe": "Leguandrüsen und Schildkrötenfleisch",
+   "nameEn": "Iguana Glands and Turtle Meat",
+   "animals": [
+    "super-red-iguana",
+    "softshell-turtle",
+    "piebald-whitetail-buck"
+   ],
+   "areas": [],
+   "pay": 4000
+  },
+  {
+   "n": 12,
+   "nameDe": "Seltene Felle und noch seltenere Drüsen",
+   "nameEn": "Rare Pelts and Rarer Glands",
+   "animals": [
+    "northern-silver-coyote",
+    "soot-spotted-cottontail-rabbit",
+    "albino-spectacled-caiman"
+   ],
+   "areas": [
+    "Gullet Marsh",
+    "Pelican River"
+   ],
+   "pay": 6900
+  },
+  {
+   "n": 13,
+   "nameDe": "Snapmatic-Panther",
+   "nameEn": "Snapmatic Panther",
+   "animals": [
+    "unique-panther"
+   ],
+   "areas": [
+    "Belpoint Island"
+   ],
+   "pay": 15000
+  },
+  {
+   "n": 14,
+   "nameDe": "Snapmatic-Kojote",
+   "nameEn": "Snapmatic Coyote",
+   "animals": [
+    "unique-coyote"
+   ],
+   "areas": [
+    "Belville"
+   ],
+   "pay": 16750
+  },
+  {
+   "n": 15,
+   "nameDe": "Snapmatic-Weißfuchs",
+   "nameEn": "Snapmatic White Fox",
+   "animals": [
+    "unique-white-fox"
+   ],
+   "areas": [
+    "Emerald Springs"
+   ],
+   "pay": 18250
+  }
+ ],
+ "animals": [
+  {
+   "id": "whitetail-buck",
+   "nameDe": "Whitetail Buck",
+   "nameEn": "Whitetail Buck",
+   "kind": "rare",
+   "family": "deer",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "whitetail-doe",
+   "nameDe": "Whitetail Doe",
+   "nameEn": "Whitetail Doe",
+   "kind": "rare",
+   "family": "deer",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "leonida-wild-white-tom",
+   "nameDe": "Leonida Wild White Tom",
+   "nameEn": "Leonida Wild White Tom",
+   "kind": "rare",
+   "family": "bird",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "eastern-spotted-skunk",
+   "nameDe": "Eastern Spotted Skunk",
+   "nameEn": "Eastern Spotted Skunk",
+   "kind": "common",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "night",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "wild-boar",
+   "nameDe": "Wild Boar",
+   "nameEn": "Wild Boar",
+   "kind": "common",
+   "family": "boar",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "cane-toad",
+   "nameDe": "Cane Toad",
+   "nameEn": "Cane Toad",
+   "kind": "common",
+   "family": "amphibian",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "nutria",
+   "nameDe": "Nutria",
+   "nameEn": "Nutria",
+   "kind": "common",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "nile-monitor",
+   "nameDe": "Nile Monitor",
+   "nameEn": "Nile Monitor",
+   "kind": "common",
+   "family": "lizard",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "golden-fox",
+   "nameDe": "Golden Fox",
+   "nameEn": "Golden Fox",
+   "kind": "rare",
+   "family": "fox",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "eastern-diamondback-rattlesnake",
+   "nameDe": "Eastern Diamondback Rattlesnake",
+   "nameEn": "Eastern Diamondback Rattlesnake",
+   "kind": "common",
+   "family": "snake",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "nine-banded-armadillo",
+   "nameDe": "Nine-Banded Armadillo",
+   "nameEn": "Nine-Banded Armadillo",
+   "kind": "common",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "northern-black-coyote",
+   "nameDe": "Northern Black Coyote",
+   "nameEn": "Northern Black Coyote",
+   "kind": "rare",
+   "family": "coyote",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "black-fox",
+   "nameDe": "Black Fox",
+   "nameEn": "Black Fox",
+   "kind": "rare",
+   "family": "fox",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "leonida-black-panther",
+   "nameDe": "Leonida Black Panther",
+   "nameEn": "Leonida Black Panther",
+   "kind": "rare",
+   "family": "cat",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "american-crocodile",
+   "nameDe": "American Crocodile",
+   "nameEn": "American Crocodile",
+   "kind": "common",
+   "family": "crocodilian",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "leonida-cottonmouth",
+   "nameDe": "Leonida Cottonmouth",
+   "nameEn": "Leonida Cottonmouth",
+   "kind": "common",
+   "family": "snake",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "marsh-rabbit",
+   "nameDe": "Marsh Rabbit",
+   "nameEn": "Marsh Rabbit",
+   "kind": "common",
+   "family": "rabbit",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "northern-albino-raccoon",
+   "nameDe": "Northern Albino Raccoon",
+   "nameEn": "Northern Albino Raccoon",
+   "kind": "rare",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "night",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "canada-goose",
+   "nameDe": "Canada Goose",
+   "nameEn": "Canada Goose",
+   "kind": "common",
+   "family": "bird",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "white-river-otter",
+   "nameDe": "White River Otter",
+   "nameEn": "White River Otter",
+   "kind": "rare",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "gloriana-opossum",
+   "nameDe": "Gloriana Opossum",
+   "nameEn": "Gloriana Opossum",
+   "kind": "common",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "night",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "spotted-wild-boar",
+   "nameDe": "Spotted Wild Boar",
+   "nameEn": "Spotted Wild Boar",
+   "kind": "rare",
+   "family": "boar",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "american-black-bear",
+   "nameDe": "American Black Bear",
+   "nameEn": "American Black Bear",
+   "kind": "rare",
+   "family": "bear",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "gulf-coast-box-turtle",
+   "nameDe": "Gulf Coast Box Turtle",
+   "nameEn": "Gulf Coast Box Turtle",
+   "kind": "common",
+   "family": "turtle",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "blue-axanthic-iguana",
+   "nameDe": "Blue Axanthic Iguana",
+   "nameEn": "Blue Axanthic Iguana",
+   "kind": "rare",
+   "family": "lizard",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "leonida-black-bobcat",
+   "nameDe": "Leonida Black Bobcat",
+   "nameEn": "Leonida Black Bobcat",
+   "kind": "rare",
+   "family": "cat",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "round-tailed-muskrat",
+   "nameDe": "Round-Tailed Muskrat",
+   "nameEn": "Round-Tailed Muskrat",
+   "kind": "common",
+   "family": "small-mammal",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "albino-american-alligator",
+   "nameDe": "Albino American Alligator",
+   "nameEn": "Albino American Alligator",
+   "kind": "rare",
+   "family": "crocodilian",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "mosaic-mottled-duck",
+   "nameDe": "Mosaic Mottled Duck",
+   "nameEn": "Mosaic Mottled Duck",
+   "kind": "rare",
+   "family": "bird",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "super-red-iguana",
+   "nameDe": "Super Red Iguana",
+   "nameEn": "Super Red Iguana",
+   "kind": "rare",
+   "family": "lizard",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "softshell-turtle",
+   "nameDe": "Softshell Turtle",
+   "nameEn": "Softshell Turtle",
+   "kind": "common",
+   "family": "turtle",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "piebald-whitetail-buck",
+   "nameDe": "Piebald Whitetail Buck",
+   "nameEn": "Piebald Whitetail Buck",
+   "kind": "rare",
+   "family": "deer",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "northern-silver-coyote",
+   "nameDe": "Northern Silver Coyote",
+   "nameEn": "Northern Silver Coyote",
+   "kind": "rare",
+   "family": "coyote",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "soot-spotted-cottontail-rabbit",
+   "nameDe": "Soot-Spotted Cottontail Rabbit",
+   "nameEn": "Soot-Spotted Cottontail Rabbit",
+   "kind": "rare",
+   "family": "rabbit",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "albino-spectacled-caiman",
+   "nameDe": "Albino Spectacled Caiman",
+   "nameEn": "Albino Spectacled Caiman",
+   "kind": "rare",
+   "family": "crocodilian",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "unique-panther",
+   "nameDe": "Unique Panther",
+   "nameEn": "Unique Panther",
+   "kind": "unique",
+   "family": "cat",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "unique-coyote",
+   "nameDe": "Unique Coyote",
+   "nameEn": "Unique Coyote",
+   "kind": "unique",
+   "family": "coyote",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  },
+  {
+   "id": "unique-white-fox",
+   "nameDe": "Unique White Fox",
+   "nameEn": "Unique White Fox",
+   "kind": "unique",
+   "family": "fox",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [],
+   "time": "any",
+   "weapon": "W-22",
+   "transport": "carry",
+   "look": "Platzhalter.",
+   "where": "Platzhalter.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "photo": null
+  }
+ ]
+}

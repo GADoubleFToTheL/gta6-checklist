@@ -6,7 +6,9 @@ import {
   sanitizeState, safeHttpsUrl, nextPonrIndex, missionIndexById, itemChapter, mapTarget,
   moneyPlan, goalMatch, encodeShare, decodeShare, encodeFound, decodeFound, spotFlags, spotLink,
   matchesQuery, similarMissions, normText, sideState, sideExpired,
+  deckProgress, currentDeck, deckAnimalKey, animalMatches,
 } from '../logic.js';
+import { existsSync } from 'node:fs';
 
 const missions = JSON.parse(readFileSync(new URL('../data/missions.json', import.meta.url)));
 const items = JSON.parse(readFileSync(new URL('../data/items.json', import.meta.url)));
@@ -342,4 +344,86 @@ test('Nebenmissionen: Freischalt-Felder verweisen auf vorhandene Missionen', () 
     for (const r of byId.get(id)?.requires || []) seen(r, new Set([...path, id]));
   };
   for (const x of side) seen(x.id);
+});
+
+/* ---------- Jagd & Tiere ---------- */
+
+const hunt = JSON.parse(readFileSync(new URL('../data/animals.json', import.meta.url)));
+
+test('Jagdsets: Fortschritt, aktuelles Set, Abhaken per Set oder per Tier', () => {
+  const decks = [{ n: 1, animals: ['a', 'b'] }, { n: 2, animals: ['c'] }, { n: 3, animals: ['d', 'e'] }];
+  const st = defaultState();
+  assert.equal(currentDeck(decks, st).n, 1);
+  assert.deepEqual(deckProgress(decks[0], st), { got: 0, total: 2, done: false });
+  const one = { ...st, deckAnimals: { [deckAnimalKey(1, 'a')]: true } };
+  assert.deepEqual(deckProgress(decks[0], one), { got: 1, total: 2, done: false });
+  const both = { ...st, deckAnimals: { '1:a': true, '1:b': true } };
+  assert.ok(deckProgress(decks[0], both).done, 'alle Tiere abgegeben = Set erledigt');
+  assert.equal(currentDeck(decks, both).n, 2);
+  const ticked = { ...st, doneDecks: { 1: true, 2: true } };
+  assert.deepEqual(deckProgress(decks[0], ticked), { got: 2, total: 2, done: true });
+  assert.equal(currentDeck(decks, ticked).n, 3);
+  assert.equal(currentDeck(decks, { ...st, doneDecks: { 1: true, 2: true, 3: true } }), null);
+  // ein späteres Set abgehakt, ein früheres offen: das frühere ist aktuell
+  assert.equal(currentDeck(decks, { ...st, doneDecks: { 2: true } }).n, 1);
+});
+
+test('Jagdsets: übersteht Speichern, Link/QR und Import; Müll wird verworfen', () => {
+  const st = { ...defaultState(), doneDecks: { 1: true, 15: true }, deckAnimals: { '2:wild-boar': true } };
+  const back = decodeShare(encodeShare(st), missions);
+  assert.deepEqual(back.doneDecks, { 1: true, 15: true });
+  assert.deepEqual(back.deckAnimals, { '2:wild-boar': true });
+  const dirty = sanitizeState({ doneDecks: { 1: true, 0: true, abc: true, 2: 'yes', 999: true }, deckAnimals: { '1:ok-id': true, 'x:y': true, '3:<script>': true, '4:b': false } }, missions);
+  assert.deepEqual(dirty.doneDecks, { 1: true });
+  assert.deepEqual(dirty.deckAnimals, { '1:ok-id': true });
+  assert.deepEqual(sanitizeState({}, missions).doneDecks, {});
+});
+
+test('Tiersuche: deutsch, englisch, Teilwörter, Umlaute', () => {
+  const a = { nameDe: 'Weißwedelhirsch', nameEn: 'Whitetail Deer', akaDe: ['Hirschkuh'] };
+  assert.ok(animalMatches(a, 'weisswedel'));
+  assert.ok(animalMatches(a, 'Whitetail'));
+  assert.ok(animalMatches(a, 'deer white'));
+  assert.ok(animalMatches(a, 'hirschkuh'));
+  assert.ok(!animalMatches(a, 'fuchs'));
+  assert.ok(!animalMatches(a, ''));
+});
+
+test('Tierdaten: IDs eindeutig, Jagdsets 1–15 vollständig, Verweise gültig', () => {
+  const ids = new Set(hunt.animals.map((a) => a.id));
+  assert.equal(ids.size, hunt.animals.length, 'IDs eindeutig');
+  assert.deepEqual(hunt.decks.map((d) => d.n), Array.from({ length: 15 }, (_, i) => i + 1));
+  for (const d of hunt.decks) {
+    assert.ok(d.nameDe && d.animals.length >= 1 && d.animals.length <= 4, `Jagdset ${d.n}`);
+    for (const id of d.animals) assert.ok(ids.has(id), `Jagdset ${d.n}: ${id} fehlt`);
+    if (d.pay != null) assert.ok(Number.isInteger(d.pay) && d.pay > 0 && d.pay < 100000, `Jagdset ${d.n}: pay`);
+  }
+  for (const a of hunt.animals) {
+    assert.match(a.id, /^[a-z0-9-]{1,60}$/, a.id);
+    assert.ok(a.nameDe && a.nameEn, `${a.id}: Namen`);
+    assert.ok(['common', 'rare', 'unique'].includes(a.kind), `${a.id}: kind`);
+    assert.ok(['day', 'night', 'any'].includes(a.time), `${a.id}: time`);
+    if (a.base) assert.ok(ids.has(a.base) && a.base !== a.id, `${a.id}: base ${a.base}`);
+    if (a.url) assert.ok(safeHttpsUrl(a.url)?.startsWith('https://www.gtabase.com/'), `${a.id}: url`);
+    for (const s of a.sources || []) assert.ok(safeHttpsUrl(s), `${a.id}: Quelle ${s}`);
+    for (const t of [a.look, a.where, a.tip].filter(Boolean)) assert.doesNotMatch(t, /\b(Sie|Ihnen|Ihr(e[mnrs]?)?)\b/, `${a.id}: du-Form`);
+  }
+});
+
+test('Tierfotos: Datei vorhanden, freie Lizenz, Urheber und Quelle angegeben', () => {
+  const FREE = /^(Public domain|PD|CC0|CC BY(-SA)? \d(\.\d)?( [A-Za-z]+)?|CC BY(-SA)?)$/i;
+  for (const a of hunt.animals) {
+    const p = a.photo;
+    if (!p) continue;
+    for (const f of [p.src, p.thumb]) {
+      assert.match(f, /^img\/animals\/[a-z0-9-]+(-s)?\.webp$/, `${a.id}: Pfad ${f}`);
+      assert.ok(existsSync(new URL(`../${f}`, import.meta.url)), `${a.id}: ${f} fehlt`);
+    }
+    assert.match(p.license, FREE, `${a.id}: Lizenz ${p.license}`);
+    assert.doesNotMatch(p.license, /NC|ND/, `${a.id}: keine NC/ND-Lizenz`);
+    assert.ok(p.author && p.author.length < 120, `${a.id}: Urheber`);
+    assert.ok(safeHttpsUrl(p.page)?.startsWith('https://commons.wikimedia.org/wiki/File:'), `${a.id}: Quelle`);
+    if (!/public domain|^PD|CC0/i.test(p.license)) assert.ok(safeHttpsUrl(p.licenseUrl), `${a.id}: Lizenz-Link`);
+    assert.ok(Number.isInteger(p.w) && Number.isInteger(p.h), `${a.id}: Bildgröße`);
+  }
 });
