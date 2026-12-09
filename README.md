@@ -78,6 +78,6 @@ Semantik: Eine Aufgabe ist sichtbar, sobald `availableFrom` gespielt ist, und mu
 - Einträge mit `lostAt: null` haben keinen festen Verlustpunkt: sie bleiben offen und werden nie rot.
 - GTABase-Karte wird nur verlinkt. Eigene Marker-Links stehen im Fortschritt.
 - Bilder: eigene Zeichnungen, keine Spielgrafiken. Logo: eigene „VI“-Bildschirm-Gestaltung. Tierfotos: echte Vorbilder von Wikimedia Commons (freie Lizenzen, Nachweis je Foto); GTABase-Bilder werden nur verlinkt.
-- Jagd (Stand __JAGD_STAND__): Tierliste nach GTABase (Gruppe „Jagd“) und dem Jagd-Tracker im Spiel, Jagdsets, Fundorte, Tageszeiten und Waffen nach PushSquare, PowerPyx, GamePro, PlayCentral, EtalonGame, outputlag, VGC u. a., jeweils gegengeprüft. Deutsche Tiernamen: wie im deutschen Spiel, soweit belegt (Let's Plays, deutsche Guides); GTABase DE ist teils maschinell übersetzt und steht nur in `akaDe`. Bei den Jagdsets weichen die Suchgebiete je nach Guide etwas ab.
+- Jagd (Stand 09.12.2026): Tierliste nach GTABase (Gruppe „Jagd“) und dem Jagd-Tracker im Spiel, Jagdsets, Fundorte, Tageszeiten und Waffen nach PushSquare, PowerPyx, GamePro, PlayCentral, EtalonGame, outputlag, VGC u. a., jeweils gegengeprüft. Deutsche Tiernamen: wie im deutschen Spiel, soweit belegt (Let's Plays, deutsche Guides); GTABase DE ist teils maschinell übersetzt und steht nur in `akaDe`. Bei den Jagdsets weichen die Suchgebiete je nach Guide etwas ab.
 
 Fan-Projekt, nicht mit Rockstar Games verbunden.

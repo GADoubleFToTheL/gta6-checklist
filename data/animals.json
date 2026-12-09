@@ -1,8 +1,9 @@
 {
  "updated": "2026-12-09",
  "info": {
-  "unlock": "Bret Vogel meldet sich nach „Kaffeepause“ bei Jason.",
-  "where": "Im Spiel: Karte → Aktivitäten → Jagdset, und Fortschritt → Kontakte → Bret Vogel."
+  "unlock": "Einige Zeit nach „Kaffeepause“ schreibt Bret Vogel Jason eine SMS. Spiel als Jason allein „Von Veteranen gejagt“ an seiner Hütte im Norden von Lummox County. Danach schickt Bret dir die 15 Jagdsets nacheinander, das nächste immer erst eine Weile nach der Abgabe. Die Tiere kannst du dir schon jetzt ansehen.",
+  "where": "Im Spiel steht das aktive Jagdset auf der Karte unter Aktivitäten (lila Suchzonen) und unter Fortschritt → Kontakte → Bret Vogel. Die Jagdsets bleiben auch nach dem Story-Ende offen und zählen für 100 %.",
+  "rules": "Nur Tiere in gutem oder makellosem Zustand zählen, also sauber und mit der passenden Waffe schießen. Kleine Tiere lädst du ins Auto und bringst sie in seinen Laden. Große Tiere fotografierst du nur und schickst Bret das Foto, sein Team holt sie ab. Bei starkem Regen zeigen sich kaum Tiere."
  },
  "decks": [
   {
@@ -14,14 +15,17 @@
     "whitetail-doe"
    ],
    "areas": [
-    "Mount Kalaga National Park",
+    "Mount Kalaga Nationalpark",
+    "Kalaga River",
     "Verlassenes Betonwerk"
    ],
-   "pay": null
+   "pay": 885,
+   "rewards": "W-22-Jagdgewehr (vorher an der Waffentheke gesperrt)",
+   "note": "Bret will einen Bock und eine Kuh. Im Jagd-Tracker zählen beide als ein Eintrag „Weißwedelhirsch“. Nimm die SM-69. Beide Hirsche passen ins Auto, dann gibst du alles auf einmal im Laden ab."
   },
   {
    "n": 2,
-   "nameDe": "Hormondrüsen vom Wildschwein",
+   "nameDe": "Hormondrüsen von Wildschweinen",
    "nameEn": "Hog Endocrine Glands",
    "animals": [
     "leonida-wild-white-tom",
@@ -31,13 +35,15 @@
    "areas": [
     "Adler Creek",
     "Bonanza",
-    "Mount Kalaga National Park"
+    "Mount Kalaga Nationalpark"
    ],
-   "pay": null
+   "pay": 2350,
+   "rewards": "",
+   "note": "Das Skunk kommt nur nachts raus (ab etwa 20 Uhr). Truthahn und Skunk erlegst du mit der W-22, das Wildschwein mit der SM-69. Das Wildschwein fotografierst du nur, Brets Leute holen es ab."
   },
   {
    "n": 3,
-   "nameDe": "Giftdrüsen der Aga-Kröte",
+   "nameDe": "Giftdrüsen von Aga-Kröten",
    "nameEn": "Cane Toad Venom Glands",
    "animals": [
     "cane-toad",
@@ -45,10 +51,13 @@
     "nile-monitor"
    ],
    "areas": [
-    "Buckskin Swamp",
+    "West Buckskin Swamp",
+    "East Buckskin Swamp",
     "Pelican Valley"
    ],
-   "pay": null
+   "pay": 920,
+   "rewards": "",
+   "note": "Alle drei erlegst du mit der W-22, und alle passen ins Auto. Der Fokus zeigt die Aga-Kröte manchmal nur als normalen Frosch an, also schau genau hin. Der Waran schwimmt auch mal. Pass auf Alligatoren auf."
   },
   {
    "n": 4,
@@ -60,13 +69,18 @@
     "nine-banded-armadillo"
    ],
    "areas": [
-    "Kelly County"
+    "Central West",
+    "East Kelly County",
+    "Kelly River",
+    "South Kelly County"
    ],
-   "pay": 3100
+   "pay": 3100,
+   "rewards": "Killtelligence-Jagdoutfit (Windjacke, T-Shirt, Kappe, Cargohose, Stiefel)",
+   "note": "Zieh das Outfit beim Jagen an, dann bemerken dich die Tiere später. Der Goldfuchs ist selten und rennt gern über offene Felder, such vorher mit dem Fernglas. Für den Fuchs passt der Mediator, die W-22 reicht aber auch."
   },
   {
    "n": 5,
-   "nameDe": "Schwarzes Fell und Raubtierdrüsen",
+   "nameDe": "Schwarzes Fell und Drüsen von Raubtieren",
    "nameEn": "Black Fur and Predator Glands",
    "animals": [
     "northern-black-coyote",
@@ -74,23 +88,31 @@
     "leonida-black-panther"
    ],
    "areas": [
-    "Kelly County",
-    "Grassrivers",
+    "Big Pine",
+    "North Kelly County",
     "Gullet Marsh"
    ],
-   "pay": 7250
+   "pay": 7250,
+   "rewards": "",
+   "note": "Der „Black Fox“ heißt im deutschen Spiel „Silberfuchs“. Normale Kojoten und Füchse zählen nicht, der Goldfuchs aus Set 4 auch nicht. Kojote und Fuchs erlegst du mit dem Mediator. Den Panther erlegst du mit der SM-69 aus sicherer Entfernung, denn er greift an. Danach fotografierst du ihn, und Bret lässt ihn abholen."
   },
   {
    "n": 6,
-   "nameDe": "Krokodilfleisch und Wassermokassindrüsen",
+   "nameDe": "Krokodilfleisch und Drüsen von Wassermokassinottern",
    "nameEn": "Crocodile Meat and Cottonmouth Glands",
    "animals": [
     "american-crocodile",
     "leonida-cottonmouth",
     "marsh-rabbit"
    ],
-   "areas": [],
-   "pay": 1100
+   "areas": [
+    "East Pelican Valley",
+    "South Pelican Valley",
+    "Abismo Key"
+   ],
+   "pay": 1100,
+   "rewards": "",
+   "note": "Das Krokodil erlegst du mit der SM-69 und fotografierst es dann. Schlange und Kaninchen schaffst du mit der W-22. Das Kaninchen ist am schwersten zu finden: Such im Gestrüpp am Wasser, denn andere Tiere fressen es gern."
   },
   {
    "n": 7,
@@ -101,8 +123,14 @@
     "canada-goose",
     "white-river-otter"
    ],
-   "areas": [],
-   "pay": 3755
+   "areas": [
+    "Foothills",
+    "Kelly River",
+    "North Kelly County"
+   ],
+   "pay": 3755,
+   "rewards": "",
+   "note": "Der Albino-Waschbär kommt nur nachts raus (ab etwa 19:30) und sieht einem normalen sehr ähnlich. Alle drei erlegst du mit der W-22. Gans und Otter sind meist im Wasser, und dort lauern Alligatoren. Gänse fliegen weg, wenn sie dich bemerken."
   },
   {
    "n": 8,
@@ -113,8 +141,14 @@
     "spotted-wild-boar",
     "american-black-bear"
    ],
-   "areas": [],
-   "pay": 3500
+   "areas": [
+    "Millport",
+    "Gellhorn",
+    "Grayson"
+   ],
+   "pay": 3500,
+   "rewards": "",
+   "note": "Das Opossum kommt nur nachts raus. Bär und geschecktes Wildschwein sind nachts auch unterwegs, also schaffst du alles in einer Nacht. Das Opossum erlegst du mit der W-22, Wildschwein und Bär mit der SM-69. Beide großen Tiere fotografierst du. Nach dem ersten Foto musst du ein paar Minuten warten, bis die nächste Abholung geht."
   },
   {
    "n": 9,
@@ -125,20 +159,32 @@
     "blue-axanthic-iguana",
     "leonida-black-bobcat"
    ],
-   "areas": [],
-   "pay": 5100
+   "areas": [
+    "Tola Bay",
+    "North Bobcat Key",
+    "Bobcat Creek"
+   ],
+   "pay": 5100,
+   "rewards": "Eine Shrewsbury-Waffe (SMS-01) und ein Killtelligence-Provisions-Shirt",
+   "note": "Die normale Dosenschildkröte zählt nicht, du brauchst die Golfküsten-Variante mit dem leuchtend orangen Panzer. Der blaue Leguan sitzt oft zwischen grünen Leguanen am Wasser. Der schwarze Rotluchs ist selten, vorher triffst du meist mehrere normale. Schildkröte und Leguan erlegst du mit der W-22, den Luchs mit dem Mediator."
   },
   {
    "n": 10,
-   "nameDe": "Moschusdrüsen und Alligatorhaut",
+   "nameDe": "Moschusdrüsen und Alligatorleder",
    "nameEn": "Musk Glands and Gator Skin",
    "animals": [
     "round-tailed-muskrat",
     "albino-american-alligator",
     "mosaic-mottled-duck"
    ],
-   "areas": [],
-   "pay": 5600
+   "areas": [
+    "Buckskin Swamp",
+    "Lake Leonida",
+    "Kelly River"
+   ],
+   "pay": 5600,
+   "rewards": "",
+   "note": "Wasserratte und Ente erlegst du mit der W-22. Die Ratte sitzt meist an Land am Ufer. Die seltene Ente schwimmt oft mitten in einer Gruppe normaler Enten. Der Albino-Alligator treibt manchmal knapp unter der Wasseroberfläche. Den erlegst du mit der SM-69 und fotografierst ihn dann."
   },
   {
    "n": 11,
@@ -149,12 +195,18 @@
     "softshell-turtle",
     "piebald-whitetail-buck"
    ],
-   "areas": [],
-   "pay": 4000
+   "areas": [
+    "Hamlet",
+    "Corsair Key",
+    "Abismo Key"
+   ],
+   "pay": 4000,
+   "rewards": "",
+   "note": "Der rote Leguan ist die seltenste Leguan-Farbe. Such grüne oder blaue Leguane und schau dich daneben um. Leguan und Weichschildkröte erlegst du mit der W-22, beide sind meist am Wasser. Den gescheckten Hirsch erlegst du mit der SM-69; er läuft mit normalen Weißwedelhirschen mit."
   },
   {
    "n": 12,
-   "nameDe": "Seltene Felle und noch seltenere Drüsen",
+   "nameDe": "Seltene Pelze und noch seltenere Drüsen",
    "nameEn": "Rare Pelts and Rarer Glands",
    "animals": [
     "northern-silver-coyote",
@@ -162,10 +214,13 @@
     "albino-spectacled-caiman"
    ],
    "areas": [
-    "Gullet Marsh",
-    "Pelican River"
+    "Emerald River",
+    "Pelican River",
+    "Gullet Marsh"
    ],
-   "pay": 6900
+   "pay": 6900,
+   "rewards": "",
+   "note": "Das Kaninchen ist das zäheste Tier der ganzen Reihe. Pro Gebiet gibt es nur wenige, oft nahe an Straßen, und es kommt wohl nur nachts raus. Fahr langsam mit Fokus zwischen Gullet Marsh und Pelican River hin und her. Der silberne Kojote versteckt sich in normalen Kojoten-Rudeln, der Albino-Kaiman taucht ab, sobald er dich sieht."
   },
   {
    "n": 13,
@@ -175,9 +230,11 @@
     "unique-panther"
    ],
    "areas": [
-    "Belpoint Island"
+    "Belpoint Island (westlich von Capri)"
    ],
-   "pay": 15000
+   "pay": 15000,
+   "rewards": "",
+   "note": "Du kommst nur mit Boot oder Heli hin. Lauf dann die Straße in der Inselmitte ab. Der Panther greift an, also Kopfschuss mit der SM-69 aus der Distanz. Danach schickst du Bret ein Foto. Wie viel du bekommst, hängt vom Zustand ab: etwa 8.600 bis 15.000 $."
   },
   {
    "n": 14,
@@ -187,707 +244,3144 @@
     "unique-coyote"
    ],
    "areas": [
-    "Belville"
+    "Felder und Farmen nördlich von Belville"
    ],
-   "pay": 16750
+   "pay": 16750,
+   "rewards": "",
+   "note": "Schau vor allem im Wassergraben östlich vom Feld; er läuft mit einem normalen Rudel. Am besten nimmst du den Mediator mit Zielfernrohr und stellst dich auf deinen Truck. Diesmal reicht kein Foto: Du bringst den Kadaver selbst zu Brets Laden. Beim Studieren steht evtl. nur „Kojote“ da."
   },
   {
    "n": 15,
-   "nameDe": "Snapmatic-Weißfuchs",
+   "nameDe": "Snapmatic Weißer Fuchs",
    "nameEn": "Snapmatic White Fox",
    "animals": [
     "unique-white-fox"
    ],
    "areas": [
-    "Emerald Springs"
+    "Howe Dairy / Felder zwischen Autobahn und Freizeitpark von Emerald Springs"
    ],
-   "pay": 18250
+   "pay": 18250,
+   "rewards": "Brets Truck „Bret's Rebel“ (ein Karin Rebel) – damit ist Brets Reihe abgeschlossen",
+   "note": "Der Fuchs ist oft an einem der zwei kleinen Teiche, manchmal direkt an der Autobahn. Nimm den Mediator und bring den Kadaver selbst zu Bret. Melde den Rebel am besten gleich an, sonst kann er verschwinden."
   }
  ],
  "animals": [
   {
    "id": "whitetail-buck",
-   "nameDe": "Whitetail Buck",
+   "nameDe": "Weißwedelhirschbock",
    "nameEn": "Whitetail Buck",
-   "kind": "rare",
+   "akaDe": [
+    "Weißwedelhirsch",
+    "Hirsch",
+    "Hirschbock",
+    "Whitetail Deer"
+   ],
+   "kind": "common",
+   "base": null,
    "family": "deer",
    "habitat": [
-    "forest"
+    "forest",
+    "field"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
+   "areas": [
+    "Mount Kalaga National Park",
+    "Kalaga River",
+    "Verlassenes Betonwerk",
+    "Gloriana Key"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "large",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    1
+   ],
+   "look": "Brauner Hirsch mit Geweih und weißer Schwanzunterseite, die er bei der Flucht wie eine Fahne hochstellt. Die Hirschkuh sieht gleich aus, nur ohne Geweih.",
+   "where": "Für Jagdset 1 im Mount Kalaga National Park, am Kalaga River und am verlassenen Betonwerk. Sonst fast überall auf dem Land, oft in kleinen Gruppen mit Hirschkühen.",
+   "tip": "SM-69, Schuss in Kopf oder Herz. Hirsche passen in deinen Truck: Bock und Kuh einladen und zusammen bei Bret abgeben.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/hirsche",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:White_Tailed_Deer_Buck_at_Attention_(51839612422).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Weißwedelhirsch-Bock – Geweih, braunes Fell und weiße Schwanzunterseite."
+   }
   },
   {
    "id": "whitetail-doe",
-   "nameDe": "Whitetail Doe",
+   "nameDe": "Weißwedelhirschkuh",
    "nameEn": "Whitetail Doe",
-   "kind": "rare",
+   "akaDe": [
+    "Weißwedelhirsch",
+    "Hirschkuh",
+    "Ricke",
+    "Whitetail Deer"
+   ],
+   "kind": "common",
+   "base": null,
    "family": "deer",
    "habitat": [
-    "forest"
+    "forest",
+    "field"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
+   "areas": [
+    "Mount Kalaga National Park",
+    "Kalaga River",
+    "Verlassenes Betonwerk",
+    "Gloriana Key"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "large",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    1
+   ],
+   "look": "Schlanker brauner Hirsch ohne Geweih, mit weißem Bauch und weißer Schwanzunterseite. Im Jagd-Tracker zählen Bock und Kuh als ein Eintrag „Weißwedelhirsch“.",
+   "where": "Für Jagdset 1 im Mount Kalaga National Park, am Kalaga River und am verlassenen Betonwerk. Sonst fast überall auf dem Land, meist in kleinen Gruppen.",
+   "tip": "SM-69, Schuss in Kopf oder Herz, dann zusammen mit dem Bock ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/hirsche",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Odocoileus_virginianus_clavium_female_graze.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Weißwedelhirschkuh – wie der Bock, nur ohne Geweih."
+   }
   },
   {
-   "id": "leonida-wild-white-tom",
-   "nameDe": "Leonida Wild White Tom",
-   "nameEn": "Leonida Wild White Tom",
+   "id": "piebald-whitetail-buck",
+   "nameDe": "Gescheckter Weißwedelhirschbock",
+   "nameEn": "Piebald Whitetail Buck",
+   "akaDe": [
+    "Schecken-Weißwedelhirschbock",
+    "Gefleckter Weißwedelhirschbock",
+    "Schecke"
+   ],
    "kind": "rare",
-   "family": "bird",
+   "base": "whitetail-buck",
+   "family": "deer",
    "habitat": [
-    "forest"
+    "forest",
+    "field"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
+   "areas": [
+    "Hamlet",
+    "Corsair Key",
+    "Abismo Key",
+    "Grassrivers",
+    "Pelican Valley"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "large",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    11
+   ],
+   "look": "Ein Weißwedelhirsch mit großen weißen Flecken im braunen Fell, wie gescheckt. Läuft oft zwischen normalen Hirschen.",
+   "where": "Für Jagdset 11 an der Uferzone von Hamlet, auf Corsair Key und auf Abismo Key. Außerdem in Grassrivers nördlich vom LTF Airfield beim Manatee Hotel und im Nordosten von Pelican Valley.",
+   "tip": "SM-69 und ein sauberer Schuss, dann selbst einladen. Hirsche passen in deinen Truck.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/schecken-weisswedelhirschbock",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Piebald_White_Tailed_Deer_in_the_Trees_(51841460000).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: ein gescheckter Weißwedelhirsch – große weiße Flecken im braunen Fell."
+   }
   },
   {
-   "id": "eastern-spotted-skunk",
-   "nameDe": "Eastern Spotted Skunk",
-   "nameEn": "Eastern Spotted Skunk",
-   "kind": "common",
-   "family": "small-mammal",
+   "id": "unique-buck",
+   "nameDe": "Einzigartiger Hirschbock",
+   "nameEn": "Unique Buck",
+   "akaDe": [
+    "Einzigartiger Hirsch",
+    "Snapmatic-Hirsch",
+    "Legendärer Hirsch"
+   ],
+   "kind": "unique",
+   "base": "whitetail-buck",
+   "family": "deer",
    "habitat": [
+    "coastal",
     "forest"
    ],
-   "areas": [],
-   "time": "night",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "areas": [
+    "Grayson",
+    "Lummox County",
+    "Killtelligence Provisions"
+   ],
+   "time": "any",
+   "timeNote": "nicht bei Regen",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [],
+   "look": "Riesiger Weißwedelhirsch mit wild wucherndem, übergroßem Geweih. Er stürmt auf dich los.",
+   "where": "Erst nach Brets Snapmatic-Hinweis. An der Küste nordöstlich von Grayson: auf dem Streifen zwischen Highway und Meer westlich von Killtelligence Provisions. Fang an der spitzen Halbinsel bei der kleinen Insel an und lauf die Küste ab.",
+   "tip": "SM-69 und Kopfschuss, sonst ist der Kadaver nur noch „Gut“. Dann Bret ein Foto schicken.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiger-buck",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/unique-buck/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Odocoileus_virginianus_(white-tailed_deer_-_buck_in_velvet)_(17_July_2018)_(Newark,_Ohio,_USA)_1_(43494406981).jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein Weißwedelhirsch mit großem Bastgeweih – der einzigartige Bock im Spiel hat ein noch viel wilderes, übergroßes Geweih."
+   }
   },
   {
    "id": "wild-boar",
-   "nameDe": "Wild Boar",
+   "nameDe": "Gewöhnliches Wildschwein",
    "nameEn": "Wild Boar",
+   "akaDe": [
+    "Wildschwein",
+    "Keiler",
+    "Wildsau",
+    "Bache",
+    "Schwarzwild"
+   ],
    "kind": "common",
+   "base": null,
    "family": "boar",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Mount Kalaga National Park",
+    "Adler Creek",
+    "Bonanza",
+    "Gellhorn",
+    "Grayson",
+    "Lake Leonida"
+   ],
+   "time": "any",
+   "timeNote": "meist nachts, tagsüber im Schatten",
+   "weapon": "SM-69",
+   "size": "medium",
+   "transport": "photo",
+   "decks": [
+    2
+   ],
+   "look": "Bulliges, braunes Wildschwein mit borstigem Fell, langer Schnauze und kurzen Hauern. Einfarbig, ohne Flecken oder Streifen.",
+   "where": "Im ländlichen Westen und in der Mitte von Leonida, in Wald und Sumpf; nicht auf den Keys. Für Jagdset 2 rund um Mount Kalaga National Park, Adler Creek und Bonanza. Meist nachts unterwegs, tagsüber ruht es oft im Schatten.",
+   "tip": "Nimm die SM-69 und schieß aus der Ferne, sonst greift es dich an. Zum Tragen zu schwer: Foto machen, Brets Team holt es ab.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/wildschwein",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite3.html",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Wildschwein (Sus scrofa)"
+   }
+  },
+  {
+   "id": "spotted-wild-boar",
+   "nameDe": "Geschecktes Wildschwein",
+   "nameEn": "Spotted Wild Boar",
+   "akaDe": [
+    "Geflecktes Wildschwein",
+    "Geschecktes Schwein",
+    "Fleckiges Wildschwein",
+    "Wildschwein"
+   ],
+   "kind": "rare",
+   "base": "wild-boar",
+   "family": "boar",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Millport",
+    "Gellhorn",
+    "Grayson",
+    "Lake Leonida"
+   ],
+   "time": "any",
+   "timeNote": "nachts häufiger, aber auch tagsüber",
+   "weapon": "SM-69",
+   "size": "medium",
+   "transport": "photo",
+   "decks": [
+    8
+   ],
+   "look": "Wie ein normales Wildschwein, aber hell grau-weiß mit großen dunklen Flecken. Läuft meist in einer Rotte normaler Wildschweine mit.",
+   "where": "Selten. Such Gruppen von Wildschweinen ab, oft steckt ein geflecktes dazwischen. Für Jagdset 8 rund um Millport, Gellhorn und Grayson, auch am Ufer vom Lake Leonida. Nachts am häufigsten.",
+   "tip": "SM-69 und Abstand halten, es stürmt auf dich los. Foto machen, Brets Team holt es ab. Danach dauert es einige Minuten bis zur nächsten Abholung – plan das beim Bären ein.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/geflecktes-wildschwein",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite9.html",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Wild_hog_(6887959199).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: geflecktes Wildschwein aus Florida – im Spiel heller, grau-weiß"
+   }
+  },
+  {
+   "id": "unique-wild-boar",
+   "nameDe": "Einzigartiges Wildschwein",
+   "nameEn": "Unique Wild Boar",
+   "akaDe": [
+    "Snapmatic-Wildschwein",
+    "Legendäres Wildschwein",
+    "Zebra-Wildschwein",
+    "Wildschwein"
+   ],
+   "kind": "unique",
+   "base": "wild-boar",
+   "family": "boar",
+   "habitat": [
+    "coastal"
+   ],
+   "areas": [
+    "Wild Hog Point",
+    "Port Gellhorn"
+   ],
+   "time": "any",
+   "timeNote": "jederzeit, aber nicht bei Regen",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [],
+   "look": "Großes Wildschwein mit schwarz-weißen Zebrastreifen, langer rotbrauner Mähne und abgebrochenen Hauern. Nicht zu verwechseln.",
+   "where": "Taucht erst nach Brets Hinweis per Nachricht auf. Wild Hog Point westlich von Port Gellhorn: nördlich vom Flugfeld beim alten Radar, nah am Strand, aber nie direkt drauf. Oft auf dem Hügel über dem Flugfeld, mit einer Rotte Wildschweine.",
+   "tip": "SM-69 aus mittlerer Distanz – die ganze Rotte greift an, also komm mit dem Wagen. Danach Foto an Bret schicken oder selbst im Pickup zu Bret bringen.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiges-wildschwein",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations",
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Wildschwein01.JPG",
+    "exact": false,
+    "caption": "Echtes Vorbild: Wildschwein – im Spiel mit Zebrastreifen und Mähne"
+   }
+  },
+  {
+   "id": "american-black-bear",
+   "nameDe": "Amerikanischer Schwarzbär",
+   "nameEn": "American Black Bear",
+   "akaDe": [
+    "Schwarzbär",
+    "Baribal",
+    "Bär",
+    "Amerikanischer Braunbär"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "bear",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Gellhorn",
+    "Mount Kalaga Nationalpark",
+    "Millport",
+    "Grayson",
+    "Buckskin Swamp",
+    "Grassrivers"
+   ],
+   "time": "any",
+   "timeNote": "auch nachts unterwegs",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [
+    8
+   ],
+   "look": "Großer, fast schwarzer Bär. Im Fokus steht nur „Bär“, und er leuchtet dort rot wie die Wildschweine, also genau hinschauen. Hat er ein rot-schwarzes Seil um den Hals, ist es der einzigartige Schwarzbär.",
+   "where": "Meist im Wald, aber auch am Sumpf, tags wie nachts. Gute Chancen hast du rund um den Mount-Kalaga-Nationalpark, bei Gellhorn und im Buckskin Swamp. Für Set 8 suchst du in den markierten Zonen bei Millport, Gellhorn und Grayson.",
+   "tip": "Er greift an, also mit der SM-69 aus Abstand auf den Kopf schießen. Nicht tragen, sondern Bret ein Foto schicken. Im Wald hörst du ihn oft brüllen. Nach einer Abholung braucht Bret ein paar Minuten Pause.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/schwarzbar",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite9.html",
+    "https://www.gtabase.com/animals/gta-6/black-bear",
+    "https://www.gtabase.com/de/tiere/gta-6/schwarzbar",
+    "https://gameta.gg/de/gta6/animals/american-black-bear/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Olympic_black_bear_(Ursus_americanus_altifrontalis)_male_Whistler.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Amerikanischer Schwarzbär"
+   }
+  },
+  {
+   "id": "unique-black-bear",
+   "nameDe": "Einzigartiger Schwarzbär",
+   "nameEn": "Unique Black Bear",
+   "akaDe": [
+    "Snapmatic-Schwarzbär",
+    "Snapmatic-Bär",
+    "Legendärer Schwarzbär",
+    "Legendärer Bär",
+    "Einzigartiger Bär"
+   ],
+   "kind": "unique",
+   "base": "american-black-bear",
+   "family": "bear",
+   "habitat": [
+    "urban",
+    "wetland"
+   ],
+   "areas": [
+    "Hamlet",
+    "East Pelican Valley",
+    "Boone Speedway",
+    "Mariana County"
+   ],
+   "time": "any",
+   "timeNote": "zu jeder Tageszeit, aber nie bei Regen",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [],
+   "look": "Schwarzbär mit rot-schwarzem Seil um den Hals und einem Pfeil in der Flanke. Er ist nicht riesig und wirkt im Fokus von Weitem fast wie ein großes Wildschwein. In der Gegend ist er der einzige Bär.",
+   "where": "Erst nach Brets SMS, dass er südlich von Hamlet gesehen wurde, und nur ohne Regen. Fahr oder lauf mit Fokus die Straßenschleife am Südrand von Hamlet ab, südlich vom Pay 'n' Spray und vom Boone Speedway, bis runter zu den Sumpfinseln. Dort streift er herum.",
+   "tip": "Mit der SM-69 aus sicherer Entfernung auf den Kopf zielen, sonst greift er an. Dann Bret ein Foto schicken, sein Team holt ihn ab. Siehst du ihn nicht, fahr die Strecke noch mal zurück.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiger-schwarzbar",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+    "https://www.eurogamer.net/unique-bear-location-how-to-find-the-legendary-black-bear-in-gta-6",
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Black_bear_alligator_river_nwr_10.5.24_DSC_0566-topaz-rawdenoise.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Amerikanischer Schwarzbär – im Spiel mit rot-schwarzem Seil um den Hals"
+   }
+  },
+  {
+   "id": "leonida-panther",
+   "nameDe": "Leonida-Puma",
+   "nameEn": "Leonida Panther",
+   "akaDe": [
+    "Leonida-Panther",
+    "Puma",
+    "Florida-Panther",
+    "Panther",
+    "Raubkatze"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "cat",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Gellhorn",
+    "North Kelly County",
+    "Buckskin Swamp",
+    "Mount Kalaga National Park",
+    "Emerald Springs"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [],
+   "look": "Große, schlanke Raubkatze mit einfarbig hellbraunem Fell und langem Schwanz, im Fokus als „Raubkatze“ markiert. Viel größer als ein Rotluchs. Die seltene Variante ist fast schwarz.",
+   "where": "In dichten Wäldern und an Sumpfrändern. Gute Chancen hast du in Grassrivers auf den Inseln nördlich und westlich vom Jagdgebiet Pelican Valley und in North Kelly County westlich der nördlichen Überführung bei Gellhorn. Auch im Buckskin Swamp, im Mount Kalaga National Park und bei Emerald Springs.",
+   "tip": "Nimm die SM-69 und schieß aus großer Entfernung, denn der Puma greift an. Er ist zu schwer zum Tragen: Schick Bret ein Foto, sein Team holt ihn ab. Zählt auch für die Herausforderung „Jagdserie“.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/puma-florida-panther",
+   "sources": [
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
+    "https://gameta.gg/de/gta6/animals/leonida-panther/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Adult_Male_Florida_Panther_in_Florida_Panther_National_Wildlife_Refuge_(26972040445).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Florida-Panther (Puma)"
+   }
+  },
+  {
+   "id": "leonida-bobcat",
+   "nameDe": "Leonida-Rotluchs",
+   "nameEn": "Leonida Bobcat",
+   "akaDe": [
+    "Rotluchs",
+    "Luchs",
+    "Bobcat",
+    "Leonida Bobcat"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "cat",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Bobcat Key",
+    "Buckskin Swamp",
+    "North Kelly County",
+    "Gellhorn",
+    "Grassrivers",
+    "Saint Attaway Islands"
+   ],
+   "time": "night",
+   "timeNote": "von der Abenddämmerung bis zum Morgengrauen",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [],
+   "look": "Mittelgroße Wildkatze mit kurzem Stummelschwanz, Haarbüscheln an den Ohren und struppigem, hellbraun geflecktem Fell. Viel kleiner als der Puma und nicht schwarz wie die seltene Variante.",
+   "where": "Am sichersten auf Bobcat Key, im Gestrüpp und am Sumpfrand. Auf dem Festland streifen Luchse auch durch die Wälder im Buckskin Swamp, in North Kelly County, um Gellhorn und in Grassrivers. Pro Waldstück ist meist nur ein Luchs unterwegs.",
+   "tip": "Nimm den Mediator und triff aus der Distanz Kopf oder Herz. Der Luchs ist scheu, greift aber an, wenn du ihn in die Enge treibst. Er passt in den Kofferraum.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/luchs",
+   "sources": [
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
+    "https://gameta.gg/de/gta6/animals/leonida-bobcat/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Bobcat_photo.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Rotluchs"
+   }
+  },
+  {
+   "id": "leonida-black-panther",
+   "nameDe": "Schwarzer Leonida-Puma",
+   "nameEn": "Leonida Black Panther",
+   "akaDe": [
+    "Schwarzer Panther",
+    "Schwarzer Leonida-Panther",
+    "Leonida, der schwarze Panther",
+    "Schwarzer Puma",
+    "Raubkatze"
+   ],
+   "kind": "rare",
+   "base": "leonida-panther",
+   "family": "cat",
    "habitat": [
     "forest"
    ],
-   "areas": [],
+   "areas": [
+    "North Kelly County",
+    "Big Pine",
+    "Gullet Marsh",
+    "Grassrivers",
+    "Pelican Valley",
+    "Port Gellhorn"
+   ],
+   "time": "day",
+   "timeNote": "am ehesten tagsüber",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [
+    5
+   ],
+   "look": "Gebaut wie der normale Leonida-Puma, aber fast schwarz. Bei gutem Licht siehst du dunkle Flecken im Fell. Der Fokus zeigt nur „Raubkatze“, also studier das Tier, bevor du schießt.",
+   "where": "Meist allein im dichtesten Wald der Gebiete aus Set 5: North Kelly County, Big Pine und Gullet Marsh. Gute Stellen sind auch die Insel nordwestlich vom Sunrise RV Park in Grassrivers und der Wald nördlich der Straße bei Port Gellhorn.",
+   "tip": "SM-69 mit Zielfernrohr, Schuss aus sicherer Entfernung, denn er greift an. Danach schickst du Bret ein Foto. Vom Hochsitz im Jagdwald bei Port Gellhorn siehst du ihn früh kommen.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/leonida-der-schwarze-panther",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite6.html",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.ign.com/wikis/gta-6/Animals",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Melanistic_leopard_at_Tadoba.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel ein dunkler Puma mit Flecken"
+   }
+  },
+  {
+   "id": "leonida-black-bobcat",
+   "nameDe": "Schwarzer Leonida-Rotluchs",
+   "nameEn": "Leonida Black Bobcat",
+   "akaDe": [
+    "Schwarzer Rotluchs",
+    "Schwarzer Luchs",
+    "Leonida Schwarzluchs",
+    "Black Bobcat"
+   ],
+   "kind": "rare",
+   "base": "leonida-bobcat",
+   "family": "cat",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Tola Bay",
+    "North Bobcat Key",
+    "Bobcat Creek",
+    "Bobcat Bight"
+   ],
    "time": "any",
-   "weapon": "W-22",
+   "timeNote": "auch tagsüber möglich, Luchse sind aber eher nachts aktiv",
+   "weapon": "Mediator",
+   "size": "medium",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
+   "decks": [
+    9
+   ],
+   "look": "Ein Rotluchs mit komplett schwarzem Fell, sonst gleich gebaut: Stummelschwanz, Haarbüschel an den Ohren. Normale Luchse sind hellbraun gefleckt und zählen für Bret nicht.",
+   "where": "Vor allem auf Bobcat Key: im Norden zwischen Küste und Tola Bay, in der Inselmitte nördlich der Ringstraße und bei Bobcat Creek. Pro Waldstück läuft meist nur ein Luchs rum. Folg jeder Luchs-Fährte; ist er nicht schwarz, zieh weiter zum nächsten Wald.",
+   "tip": "Nimm den Mediator mit Zielfernrohr und schieß aus sicherer Entfernung, denn er greift an, wenn du zu nah kommst. Den Kadaver lädst du selbst ins Auto.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/leonida-black-bobcat",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://gameta.gg/de/gta6/animals/leonida-black-bobcat/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Bobcat_Montana_de_Oro.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Rotluchs – im Spiel ganz schwarz"
+   }
+  },
+  {
+   "id": "unique-panther",
+   "nameDe": "Einzigartiger Panther",
+   "nameEn": "Unique Panther",
+   "akaDe": [
+    "Snapmatic-Panther",
+    "Einzigartiger Puma",
+    "Lila Panther",
+    "Legendärer Panther",
+    "Säbelzahn-Panther"
+   ],
+   "kind": "unique",
+   "base": "leonida-panther",
+   "family": "cat",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [
+    "Belpoint Island",
+    "Mariana County"
+   ],
+   "time": "any",
+   "timeNote": "nicht bei Regen",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "photo",
+   "decks": [
+    13
+   ],
+   "look": "Größer und unheimlicher als ein normaler Puma: lila Fell und lange Säbelzähne. Verwechseln kannst du ihn kaum, auf der Insel leben nur wenige andere Tiere.",
+   "where": "Nur auf Belpoint Island westlich von Capri, du kommst mit Boot oder Heli hin. Lauf die Hauptstraße durch die Inselmitte ab. Er streift zwischen der Retreat-Anlage im Süden und der einsamen Hütte im Norden herum. Er ist erst nach Brets Nachricht zu Set 13 da.",
+   "tip": "Er greift oft zuerst an, also halte die SM-69 bereit. Kopfschuss aus der Distanz, dann Foto an Bret. Je sauberer der Schuss, desto mehr Geld: etwa 8.600 bis 15.000 $.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiger-panther",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://conquestcapped.com/guides/de/gta-6/legendary-animals/",
+    "https://paradrew.com/de/gta-6/guides/legendary-animals/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_puma_JF2.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Puma – im Spiel lila mit Säbelzähnen"
+   }
+  },
+  {
+   "id": "gang-panther",
+   "nameDe": "Gang-Panther",
+   "nameEn": "Gang Panther",
+   "akaDe": [
+    "Gang Panther",
+    "Panther mit Halsband",
+    "Panther mit Perlenhalsband",
+    "Schwarzer Panther mit Halsband",
+    "Beaded Leonida Panther"
+   ],
+   "kind": "unique",
+   "base": "leonida-panther",
+   "family": "cat",
+   "habitat": [
+    "field",
+    "coastal"
+   ],
+   "areas": [
+    "Frampton Islands",
+    "East Lummox County",
+    "Lummox County"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "large",
+   "transport": "deliver",
+   "decks": [],
+   "look": "Ein schwarzer Panther mit einem Halsband aus Perlen. Am Halsband erkennst du ihn sicher, und er ist extrem angriffslustig.",
+   "where": "Auf der größten der Frampton Islands ganz im Nordosten der Karte, im Grasland auf der Südostseite. Bret gibt dir keinen Hinweis, und das Tier gehört zu keinem Jagdset.",
+   "tip": "Ein Foto reicht hier nicht, du bringst ihn selbst zu Bret. Fahr mit einem Truck mit Schnorchel bei The Steel Drop durchs Wasser zur Insel. Halt die SM-69 bereit, er springt dich aus dem Gras an.",
+   "url": null,
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.ign.com/wikis/gta-6/All_Snapmatic_Animal_Locations",
+    "https://conquestcapped.com/guides/de/gta-6/legendary-animals/",
+    "https://showgamer.com/en/guides/8903-gde-nayti-banditskuyu-panteru-v-gta-6-sekretnoe-unikalnoe-zhivotnoe",
+    "https://paradrew.com/de/gta-6/guides/legendary-animals/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Panther_-_India.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel mit Perlenhalsband"
+   }
+  },
+  {
+   "id": "american-red-fox",
+   "nameDe": "Amerikanischer Rotfuchs",
+   "nameEn": "American Red Fox",
+   "akaDe": [
+    "Rotfuchs",
+    "Fuchs",
+    "Red Fox"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "fox",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [
+    "Kelly County",
+    "Mount Kalaga",
+    "Millport",
+    "Waning Sands",
+    "Belville"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [],
+   "look": "Rotbraunes Fell, schwarze Beine und Ohrenrückseiten, langer buschiger Schwanz mit weißer Spitze. Größer und kräftiger rot als der Graufuchs.",
+   "where": "Auf dem Land in Kelly County, in den Wäldern am Mount Kalaga und westlich von Millport. Auch nordwestlich von Waning Sands und südöstlich von Belville.",
+   "tip": "Mit dem Mediator aus der Distanz, dann selbst ins Auto laden. Gold- und Silberfuchs sind Farbvarianten davon.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/fuchs",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.radiotimes.com/technology/gaming/gta-6-hunting-guide/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_ssp_fulvus.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: amerikanischer Rotfuchs – orangerotes Fell, schwarze „Socken“ und weiße Schwanzspitze."
+   }
+  },
+  {
+   "id": "gray-fox",
+   "nameDe": "Graufuchs",
+   "nameEn": "Gray Fox",
+   "akaDe": [
+    "Grauer Fuchs",
+    "Fuchs"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "fox",
+   "habitat": [
+    "forest"
+   ],
+   "areas": [
+    "Bobcat Key",
+    "Emerald Springs",
+    "Buckskin Swamp",
+    "Bonanza",
+    "Tortoise Head Power Plant"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [],
+   "look": "Kleiner als der Rotfuchs, mit grau gesprenkeltem Rücken, rostroten Flanken und Hals und einer schwarzen Linie oben auf dem Schwanz.",
+   "where": "Auf Bobcat Key (auf der Hauptinsel, nicht am Flughafen), südwestlich vom Emerald Springs Country Store nördlich des Buckskin Swamp, an der Spitze von Bonanza bei der Okchiloha Bay und nördlich vom Tortoise-Head-Kraftwerk.",
+   "tip": "Mediator aus der Distanz, dann selbst ins Auto laden. Für Brets Jagdsets brauchst du ihn nicht.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/grauer-fuchs",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/gray-fox/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Gray_fox.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Graufuchs – grau gesprenkelter Rücken, rostrote Flanken und eine dunkle Linie auf dem Schwanz."
+   }
+  },
+  {
+   "id": "golden-fox",
+   "nameDe": "Goldfuchs",
+   "nameEn": "Golden Fox",
+   "akaDe": [
+    "Goldener Fuchs",
+    "Golden Fox"
+   ],
+   "kind": "rare",
+   "base": "american-red-fox",
+   "family": "fox",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "Central West",
+    "East Kelly County",
+    "Kelly River",
+    "South Kelly County",
+    "Frogswater"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [
+    4
+   ],
+   "look": "Wie ein Rotfuchs, aber goldgelb bis hell cremefarben statt rotbraun. Auf offenen Feldern fällt er schon von Weitem auf.",
+   "where": "Für Jagdset 4 in Central West, East Kelly County und am Kelly River. Ein guter Ort ist South Kelly County nordöstlich vom Hog House Bar beim Basketballkorb. Oft ist nur ein Goldfuchs pro Gebiet unterwegs.",
+   "tip": "Erst mit dem Fernglas suchen, er läuft gern auf freie Felder. Mediator oder W-22, sauber treffen und selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/goldfuchs",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.ign.com/wikis/gta-6/Hunting"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: ein sehr heller Rotfuchs – im Spiel ist der Goldfuchs goldgelb bis cremefarben."
+   }
+  },
+  {
+   "id": "black-fox",
+   "nameDe": "Silberfuchs",
+   "nameEn": "Black Fox",
+   "akaDe": [
+    "Schwarzer Fuchs",
+    "Schwarzfuchs",
+    "Black Fox"
+   ],
+   "kind": "rare",
+   "base": "american-red-fox",
+   "family": "fox",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "North Kelly County",
+    "Big Pine",
+    "Gullet Marsh",
+    "Watson Bay",
+    "Port Gellhorn"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [
+    5
+   ],
+   "look": "Ein Fuchs mit schwarzem Fell und silbrig-grauen Haarspitzen, oft mit weißer Schwanzspitze. Im Spiel heißt er Silberfuchs, auch wenn er fast schwarz aussieht.",
+   "where": "Für Jagdset 5 in North Kelly County, Big Pine und Gullet Marsh, dort meist auf den Feldern. Außerdem auf der Insel nördlich von Watson Bay bei der Mill Station Radar Base und am Hügel östlich der Polizeiwache von Port Gellhorn.",
+   "tip": "Mediator mit Zielfernrohr, Schuss aus der Distanz. Den Fuchs lädst du selbst ins Auto.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/schwarzer-fuchs",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Fire_Lake_01.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: ein Silberfuchs, also ein fast schwarzer Rotfuchs – im Spiel wirkt er dunkel mit buschigem Schwanz."
+   }
+  },
+  {
+   "id": "unique-white-fox",
+   "nameDe": "Einzigartiger Weißer Fuchs",
+   "nameEn": "Unique White Fox",
+   "akaDe": [
+    "Einzigartiger Weißfuchs",
+    "Weißer Fuchs",
+    "Snapmatic-Weißfuchs"
+   ],
+   "kind": "unique",
+   "base": null,
+   "family": "fox",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "Emerald Springs",
+    "Howe Dairy",
+    "Emerald River"
+   ],
+   "time": "any",
+   "timeNote": "nicht bei Regen",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "deliver",
+   "decks": [
+    15
+   ],
+   "look": "Schneeweißer Fuchs mit auffällig langen Ohren. Mit einem anderen Fuchs kannst du ihn nicht verwechseln.",
+   "where": "Erst wenn Bret dir Jagdset 15 schickt. In Emerald Springs bei der Howe Dairy: auf dem Feld zwischen Autobahn und Freizeitpark, oft an einem der zwei kleinen Teiche, manchmal direkt an der Autobahn.",
+   "tip": "Mediator und ein sauberer Schuss. Diesmal reicht kein Foto: Bring den Kadaver selbst zu Brets Laden. Als Belohnung gibt es Brets Truck.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiger-weisser-fuchs",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://outputlag.com/guides/gta-6-hunting-bret-vogel/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Arctic_fox_(6565982351).jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein Polarfuchs im weißen Winterfell – der weiße Fuchs im Spiel hat dazu auffällig lange Ohren."
+   }
+  },
+  {
+   "id": "northern-coyote",
+   "nameDe": "Nordamerikanischer Kojote",
+   "nameEn": "Northern Coyote",
+   "akaDe": [
+    "Kojote",
+    "Nördlicher Kojote"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "coyote",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Kelly County",
+    "Lummox County",
+    "Waning Sands",
+    "Hamlet"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [],
+   "look": "Schlanker, hundeartiger Jäger mit grau-rötlichem Fell, großen spitzen Ohren und buschigem Schwanz mit dunkler Spitze. Läuft oft im Rudel.",
+   "where": "Auf dem Land in Grassrivers, Kelly County und überall in Lummox County, außerdem bei Waning Sands und zwischen Hamlet und dem Tortoise-Head-Kraftwerk.",
+   "tip": "Mediator aus der Distanz, Rudel greifen auch an. In solchen Rudeln stecken manchmal der schwarze, der silberne und der einzigartige Kojote.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/northern-coyote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/northern-coyote/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Mother_Coyote_Sitting,_Watching_Over_Den,_Photo_1_of_2_(47924154788).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Kojote – grau-rötliches Fell, große spitze Ohren und buschiger Schwanz."
+   }
+  },
+  {
+   "id": "northern-black-coyote",
+   "nameDe": "Schwarzer Nordamerikanischer Kojote",
+   "nameEn": "Northern Black Coyote",
+   "akaDe": [
+    "Schwarzer Kojote",
+    "Nördlicher Schwarzer Kojote"
+   ],
+   "kind": "rare",
+   "base": "northern-coyote",
+   "family": "coyote",
+   "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "North Kelly County",
+    "Big Pine",
+    "Gullet Marsh",
+    "Watson Bay",
+    "Port Gellhorn"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [
+    5
+   ],
+   "look": "Ein Kojote mit fast ganz schwarzem Fell, sonst wie ein normaler gebaut. Aggressiv.",
+   "where": "Für Jagdset 5 in North Kelly County, Big Pine und Gullet Marsh. Außerdem in den Feuchtgebieten nördlich von Watson Bay bei der Mill Station Radar Base und westlich vom Scarlet Hotel an der North Gellhorn Overpass.",
+   "tip": "Mediator mit Zielfernrohr und Abstand halten, er greift an. Danach selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/nordlicher-schwarzer-kojote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
    "photo": null
   },
   {
-   "id": "cane-toad",
-   "nameDe": "Cane Toad",
-   "nameEn": "Cane Toad",
-   "kind": "common",
-   "family": "amphibian",
+   "id": "northern-silver-coyote",
+   "nameDe": "Silberner Nordamerikanischer Kojote",
+   "nameEn": "Northern Silver Coyote",
+   "akaDe": [
+    "Silberkojote",
+    "Nördlicher Silberkojote"
+   ],
+   "kind": "rare",
+   "base": "northern-coyote",
+   "family": "coyote",
    "habitat": [
+    "forest",
+    "wetland"
+   ],
+   "areas": [
+    "Gullet Marsh",
+    "Pelican River",
+    "Emerald River",
+    "Watson Bay",
+    "Hamlet",
+    "Buckskin Swamp"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "carry",
+   "decks": [
+    12
+   ],
+   "look": "Ein Kojote mit hellem, silbergrauem Fell statt grau-rötlich. Versteckt sich meist in einem Rudel normaler Kojoten.",
+   "where": "Für Jagdset 12 in Gullet Marsh, am Pelican River und am Emerald River. Außerdem im Sumpfland zwischen Watson Bay und Hamlet und südwestlich vom Buckskin Swamp an der Brücke zum Muspachee River.",
+   "tip": "Rudel mit dem Fernglas absuchen, dann mit dem Mediator gezielt den silbernen treffen. Danach selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/nordlicher-silberkojote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Coyote_(12)_(387173113).jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein sehr grauer Kojote – im Spiel ist das Fell noch heller, fast silbern."
+   }
+  },
+  {
+   "id": "unique-coyote",
+   "nameDe": "Einzigartiger Kojote",
+   "nameEn": "Unique Coyote",
+   "akaDe": [
+    "Snapmatic-Kojote",
+    "Legendärer Kojote"
+   ],
+   "kind": "unique",
+   "base": "northern-coyote",
+   "family": "coyote",
+   "habitat": [
+    "field",
+    "urban"
+   ],
+   "areas": [
+    "Belville",
+    "Leonard County"
+   ],
+   "time": "any",
+   "timeNote": "nicht bei Regen",
+   "weapon": "Mediator",
+   "size": "medium",
+   "transport": "deliver",
+   "decks": [
+    14
+   ],
+   "look": "Großer Kojote mit zotteligem, orange-goldenem Fell. Läuft mit einem Rudel normaler Kojoten und greift sofort an.",
+   "where": "Erst wenn Bret dir Jagdset 14 schickt. Auf den Feldern und Farmen nördlich von Belville, oberhalb der großen Häuser. Schau vor allem in den Wassergraben östlich vom Feld, nördlich der Landebahn.",
+   "tip": "Mediator mit Zielfernrohr, am sichersten vom Dach deines Trucks aus. Diesmal reicht kein Foto: Bring den Kadaver selbst zu Brets Laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiger-kojote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
+    "https://etalongame.com/de/gta-6-brets-target-decks/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Out_of_the_Shadows_(41361522744).jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein Kojote mit dichtem, rötlichem Fell – der einzigartige Kojote im Spiel ist größer, zotteliger und orange-golden."
+   }
+  },
+  {
+   "id": "gloriana-opossum",
+   "nameDe": "Gloriana-Opossum",
+   "nameEn": "Gloriana Opossum",
+   "akaDe": [
+    "Opossum",
+    "Gloriana Opossum",
+    "Nordopossum",
+    "Beutelratte",
+    "Possum"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "small-mammal",
+   "habitat": [
+    "forest",
+    "urban",
+    "wetland",
+    "coastal"
+   ],
+   "areas": [
+    "Millport",
+    "Gellhorn",
+    "Grayson",
+    "Bobcat Key",
+    "Waning Sands",
+    "Watson Bay"
+   ],
+   "time": "night",
+   "timeNote": "nur nachts",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    8
+   ],
+   "look": "Struppiges, grau-weißes Fell, ein fast weißes, spitzes Gesicht mit rosa Nase und schwarzen Knopfaugen, dazu ein nackter, rosa Rattenschwanz. Der Waschbär hat dagegen eine schwarze Maske.",
+   "where": "Nur nachts. Für Set 8 such in den Zonen bei Millport (vor allem im Norden), Gellhorn und Grayson. Auch gut: die Brücke an der Loggerhead Road beim Flugfeld südlich von Bobcat Key und die Gegend nördlich von Waning Sands.",
+   "tip": "W-22 und ein Schuss auf Kopf oder Herz. Das Opossum passt in den Kofferraum. Bär und geschecktes Wildschwein aus Set 8 sind nachts auch unterwegs, so schaffst du alles in einer Nacht.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/opossum",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.powerpyx.com/wp-content/uploads/gta-6-animals-hunting-18.jpg",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://itemlevel.net/gta-6-how-to-hunt-gloriana-opossum-location-gellhorn-target-deck/",
+    "https://gameta.gg/gta6/animals/gloriana-opossum/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Didelphis_virginiana_189957925.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Nordopossum (Virginia-Opossum)"
+   }
+  },
+  {
+   "id": "round-tailed-muskrat",
+   "nameDe": "Leonida-Wasserratte",
+   "nameEn": "Round-Tailed Muskrat",
+   "akaDe": [
+    "Rundschwanzbisamratte",
+    "Bisamratte",
+    "Wasserratte"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "small-mammal",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Buckskin Swamp",
+    "Lake Leonida",
+    "Kelly River",
+    "Grassrivers",
+    "Lummox County"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    10
+   ],
+   "look": "Kleiner, dunkelbrauner Nager mit dichtem Fell und rundem, fast nacktem Schwanz. Viel kleiner als eine Nutria.",
+   "where": "Für Jagdset 10 im Buckskin Swamp, am Rand vom Lake Leonida und am Kelly River. Sitzt meist an Land am Ufer, nicht im Wasser. Auch in Grassrivers und an den Flüssen in Lummox County.",
+   "tip": "Klein und flink: W-22 und ruhig zielen. Danach einfach mitnehmen.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/rundschwanzbisamratte",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/round-tailed-muskrat/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BD%D0%B4%D0%B0%D1%82%D1%80%D0%B0_(Ondatra_zibethicus)_01.jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: eine Bisamratte – die Leonida-Wasserratte im Spiel ist kleiner und hat einen runden Schwanz."
+   }
+  },
+  {
+   "id": "nine-banded-armadillo",
+   "nameDe": "Neunbinden-Gürteltier",
+   "nameEn": "Nine-Banded Armadillo",
+   "akaDe": [
+    "Gürteltier",
+    "Armadillo"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "small-mammal",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "South Kelly County",
+    "East Kelly County",
+    "Central West",
+    "Kelly River",
+    "Lummox County",
+    "Mount Kalaga"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    4
+   ],
+   "look": "Kleines, graubraunes Tier mit einem Panzer aus Querringen, spitzer Schnauze, langen Ohren und geschupptem Schwanz. Im Fokus steht nur „Gürteltier“.",
+   "where": "Im Wald und am Waldrand, gern auf Pfaden durchs Gestrüpp. Für Set 4 suchst du in den lila Zonen in Kelly County. Sonst triffst du es überall in Lummox County, rund um Mount Kalaga und bei Breakwater Quarry.",
+   "tip": "Nimm die W-22 und ziel auf den Kopf, sonst leidet der Kadaver. Kommst du zu nah, rennt es weg. Danach packst du es einfach ins Auto.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/gurteltier",
+   "sources": [
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite5.html",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://meowdb.com/gta6/wildlife/hunting"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Nine-banded_Armadillo.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Neunbinden-Gürteltier in Florida"
+   }
+  },
+  {
+   "id": "north-american-river-otter",
+   "nameDe": "Nordamerikanischer Fischotter",
+   "nameEn": "North American River Otter",
+   "akaDe": [
+    "Otter",
+    "Fischotter",
+    "Nordamerikanischer Flussotter",
+    "Flussotter"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "small-mammal",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Pelican Valley",
+    "Saputka River",
+    "Buckskin Swamp",
+    "Lake Leonida",
+    "Kelly River"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Langer, flacher Körper mit dunkelbraunem Fell, hellerer Kehle und dickem, spitz zulaufendem Schwanz. Nutria und Wasserratte haben dagegen einen runden, kaum behaarten Rattenschwanz.",
+   "where": "Am Wasser in Sümpfen und an Flüssen, oft schwimmend oder am Ufer. Viele gibt es in Grassrivers rund um Pelican Valley, am Saputka River nordwestlich von Walker Farm und im Buckskin Swamp.",
+   "tip": "Mit der W-22 erlegen und ins Auto packen. Liegt er im Wasser, schau vor dem Bergen nach Alligatoren. Für Brets Set 7 zählt nur der weiße Otter.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/otter",
+   "sources": [
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://gameta.gg/de/gta6/animals/north-american-river-otter/",
+    "https://wikily.gg/gta-6/animals/north-american-river-otter",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:North_American_River_Otter_(Lontra_canadensis)_(6852453154).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Nordamerikanischer Fischotter in Florida"
+   }
+  },
+  {
+   "id": "northern-raccoon",
+   "nameDe": "Nordamerikanischer Waschbär",
+   "nameEn": "Northern Raccoon",
+   "akaDe": [
+    "Waschbär",
+    "Nördlicher Waschbär"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "small-mammal",
+   "habitat": [
+    "coastal",
+    "urban",
     "forest"
    ],
-   "areas": [],
-   "time": "any",
+   "areas": [
+    "Mount Kalaga",
+    "Kelly County",
+    "Lummox County"
+   ],
+   "time": "night",
+   "timeNote": "",
    "weapon": "W-22",
+   "size": "moderate",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [],
+   "look": "Grauer Waschbär mit schwarzer Maske um die Augen und schwarz-weiß geringeltem Schwanz.",
+   "where": "Praktisch überall, auch in Städten und in den Wäldern am Mount Kalaga. Nachts unterwegs.",
+   "tip": "W-22, dann ins Auto. Studier ihn einmal mit dem Fokus, dann erkennst du später den Albino für Jagdset 7.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/waschbar",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.ign.com/wikis/gta-6/Hunting_Animals",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Waschbär – schwarze Gesichtsmaske und geringelter Schwanz."
+   }
   },
   {
    "id": "nutria",
    "nameDe": "Nutria",
    "nameEn": "Nutria",
+   "akaDe": [
+    "Biberratte",
+    "Sumpfbiber"
+   ],
    "kind": "common",
+   "base": null,
    "family": "small-mammal",
    "habitat": [
-    "forest"
+    "wetland",
+    "freshwater"
    ],
-   "areas": [],
-   "time": "any",
+   "areas": [
+    "West Buckskin Swamp",
+    "East Buckskin Swamp",
+    "Pelican Valley",
+    "Grassrivers"
+   ],
+   "time": "day",
+   "timeNote": "",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    3
+   ],
+   "look": "Sieht aus wie eine riesige braune Ratte mit langem, rundem Schwanz und auffällig orangen Schneidezähnen.",
+   "where": "Für Jagdset 3 im West und East Buckskin Swamp und in Pelican Valley. Auch in Grassrivers östlich vom Sunrise RV Park. Meist am Ufer oder im flachen Wasser.",
+   "tip": "W-22, dann einfach ins Auto. Im Fokus steht nur „Nager“.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/nutria",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Coypus.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Nutria – wie eine riesige Ratte mit orangen Schneidezähnen und langen Schnurrhaaren."
+   }
   },
   {
-   "id": "nile-monitor",
-   "nameDe": "Nile Monitor",
-   "nameEn": "Nile Monitor",
+   "id": "eastern-spotted-skunk",
+   "nameDe": "Östlicher Fleckenskunk",
+   "nameEn": "Eastern Spotted Skunk",
+   "akaDe": [
+    "Stinktier",
+    "Skunk",
+    "Fleckenskunk",
+    "Östliches Fleckenskunk"
+   ],
    "kind": "common",
-   "family": "lizard",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "golden-fox",
-   "nameDe": "Golden Fox",
-   "nameEn": "Golden Fox",
-   "kind": "rare",
-   "family": "fox",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "eastern-diamondback-rattlesnake",
-   "nameDe": "Eastern Diamondback Rattlesnake",
-   "nameEn": "Eastern Diamondback Rattlesnake",
-   "kind": "common",
-   "family": "snake",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "nine-banded-armadillo",
-   "nameDe": "Nine-Banded Armadillo",
-   "nameEn": "Nine-Banded Armadillo",
-   "kind": "common",
+   "base": null,
    "family": "small-mammal",
    "habitat": [
-    "forest"
+    "forest",
+    "field",
+    "urban",
+    "wetland"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "northern-black-coyote",
-   "nameDe": "Northern Black Coyote",
-   "nameEn": "Northern Black Coyote",
-   "kind": "rare",
-   "family": "coyote",
-   "habitat": [
-    "forest"
+   "areas": [
+    "Mount Kalaga National Park",
+    "Adler Creek",
+    "Bonanza",
+    "Moreau",
+    "Kelly County",
+    "Belpoint Island"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "black-fox",
-   "nameDe": "Black Fox",
-   "nameEn": "Black Fox",
-   "kind": "rare",
-   "family": "fox",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "leonida-black-panther",
-   "nameDe": "Leonida Black Panther",
-   "nameEn": "Leonida Black Panther",
-   "kind": "rare",
-   "family": "cat",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "american-crocodile",
-   "nameDe": "American Crocodile",
-   "nameEn": "American Crocodile",
-   "kind": "common",
-   "family": "crocodilian",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "leonida-cottonmouth",
-   "nameDe": "Leonida Cottonmouth",
-   "nameEn": "Leonida Cottonmouth",
-   "kind": "common",
-   "family": "snake",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "marsh-rabbit",
-   "nameDe": "Marsh Rabbit",
-   "nameEn": "Marsh Rabbit",
-   "kind": "common",
-   "family": "rabbit",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "northern-albino-raccoon",
-   "nameDe": "Northern Albino Raccoon",
-   "nameEn": "Northern Albino Raccoon",
-   "kind": "rare",
-   "family": "small-mammal",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
    "time": "night",
+   "timeNote": "ab etwa 20 Uhr, selten auch tagsüber",
    "weapon": "W-22",
+   "size": "medium",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    2
+   ],
+   "look": "Kleiner als eine Katze: schwarzes Fell mit vielen weißen, unterbrochenen Streifen und Flecken, ein weißer Fleck auf der Stirn und ein buschiger Schwanz mit viel Weiß am Ende.",
+   "where": "Nachts in Grasflächen und an Waldrändern. Für Set 2 such in den markierten Zonen bei Adler Creek, Bonanza und im Mount Kalaga National Park, am besten im nördlichsten Gebiet bei Moreau. Skunks gibt es auch in Kelly County und auf Belpoint Island.",
+   "tip": "Nur die W-22 nehmen, die SM-69 zerstört den Kadaver. Im Fokus heißt die Fährte erst „Stinktier“, bis du das Tier studiert hast. Es passt in den Kofferraum.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/stinktier",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.powerpyx.com/wp-content/uploads/gta-6-animals-hunting-17.jpg",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.gamepro.de/artikel/gta-6-oestlicher-fleckenskunk,3463921.html",
+    "https://www.gamestar.de/artikel/gta-6-oestlichen-fleckenskunk-finden-guide,3464362.html"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Spotted_Skunk_(48934800418)_(cropped).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Östlicher Fleckenskunk"
+   }
   },
   {
-   "id": "canada-goose",
-   "nameDe": "Canada Goose",
-   "nameEn": "Canada Goose",
-   "kind": "common",
-   "family": "bird",
-   "habitat": [
-    "forest"
+   "id": "eastern-gray-squirrel",
+   "nameDe": "Östliches Grauhörnchen",
+   "nameEn": "Eastern Gray Squirrel",
+   "akaDe": [
+    "Grauhörnchen",
+    "Eichhörnchen",
+    "Hörnchen"
    ],
-   "areas": [],
-   "time": "any",
+   "kind": "common",
+   "base": null,
+   "family": "small-mammal",
+   "habitat": [
+    "forest",
+    "urban",
+    "coastal",
+    "wetland"
+   ],
+   "areas": [
+    "Mount Kalaga National Park",
+    "North Kelly County",
+    "Gellhorn",
+    "Grassrivers",
+    "Buckskin Swamp",
+    "Emerald Springs"
+   ],
+   "time": "day",
+   "timeNote": "am ehesten tagsüber",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [],
+   "look": "Kleines graues Hörnchen mit hellem Bauch, leicht bräunlichem Rücken und dickem, buschigem Schwanz. Sitzt oft an Baumstämmen oder hüpft über Wiesen und Wege.",
+   "where": "Fast überall, wo Bäume stehen: Wälder, Parks und Gärten am Ortsrand. Besonders viele gibt es in North Kelly County, rund um Gellhorn, in den Grassrivers und im Mount Kalaga National Park nahe Brets Laden.",
+   "tip": "Nimm die W-22, alles Größere zerfetzt den Kadaver. Das Tier ist winzig, also mit Zielfernrohr auf Kopf oder Herz zielen. Es passt in den Kofferraum.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/eichhornchen",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.powerpyx.com/wp-content/uploads/gta-6-animals-hunting-16.jpg",
+    "https://gameta.gg/gta6/animals/eastern-gray-squirrel/",
+    "https://gameta.gg/de/gta6/animals/eastern-gray-squirrel/",
+    "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/eastern-gray-squirrel/",
+    "https://www.radiotimes.com/technology/gaming/gta-6-hunting-guide/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Sciurus_carolinensis_-_2012-07-13.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Grauhörnchen"
+   }
   },
   {
    "id": "white-river-otter",
-   "nameDe": "White River Otter",
+   "nameDe": "Weißer Nordamerikanischer Fischotter",
    "nameEn": "White River Otter",
+   "akaDe": [
+    "Weißer Fischotter",
+    "Weißer Flussotter",
+    "Weißer Otter",
+    "Albino-Otter"
+   ],
    "kind": "rare",
+   "base": "north-american-river-otter",
    "family": "small-mammal",
    "habitat": [
-    "forest"
+    "wetland",
+    "freshwater"
    ],
-   "areas": [],
+   "areas": [
+    "Kelly River",
+    "North Kelly County",
+    "Foothills",
+    "Frogswater",
+    "Graffiti Bridge"
+   ],
    "time": "any",
+   "timeNote": "auch nachts unterwegs, passt zum Albino-Waschbär aus Set 7",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    7
+   ],
+   "look": "Wie ein normaler Fischotter, nur mit weißem statt dunkelbraunem Fell. Im Fokus steht bloß „Otter“, schau also genau auf die Farbe.",
+   "where": "Selten. Such in den lila Zonen von Set 7 Flussufer und kleine Wasserstellen ab, vor allem am Kelly River westlich der Brücke, nordwestlich der Graffiti Bridge, in North Kelly County und bei Frogswater. Meist ist er im Wasser.",
+   "tip": "Er hinterlässt im Wasser keine Fährte, such also mit den Augen. Ein sauberer Treffer mit der W-22, dann ab ins Auto. Vorsicht beim Bergen: Im Wasser lauern Alligatoren.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/weisser-flussotter",
+   "sources": [
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite8.html",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://meowdb.com/gta6/wildlife/hunting"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Lontra_canadensis_side_view.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Nordamerikanischer Fischotter – im Spiel weiß"
+   }
   },
   {
-   "id": "gloriana-opossum",
-   "nameDe": "Gloriana Opossum",
-   "nameEn": "Gloriana Opossum",
-   "kind": "common",
+   "id": "northern-albino-raccoon",
+   "nameDe": "Nordamerikanischer Albino-Waschbär",
+   "nameEn": "Northern Albino Raccoon",
+   "akaDe": [
+    "Albino-Waschbär",
+    "Nördlicher Albino-Waschbär",
+    "Weißer Waschbär"
+   ],
+   "kind": "rare",
+   "base": "northern-raccoon",
    "family": "small-mammal",
    "habitat": [
+    "coastal",
     "forest"
    ],
-   "areas": [],
+   "areas": [
+    "Foothills",
+    "Kelly River",
+    "North Kelly County",
+    "Saputka River",
+    "Frogswater"
+   ],
    "time": "night",
+   "timeNote": "ab etwa 19:30 Uhr",
    "weapon": "W-22",
+   "size": "moderate",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "spotted-wild-boar",
-   "nameDe": "Spotted Wild Boar",
-   "nameEn": "Spotted Wild Boar",
-   "kind": "rare",
-   "family": "boar",
-   "habitat": [
-    "forest"
+   "decks": [
+    7
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "american-black-bear",
-   "nameDe": "American Black Bear",
-   "nameEn": "American Black Bear",
-   "kind": "rare",
-   "family": "bear",
-   "habitat": [
-    "forest"
+   "look": "Weißgrauer Waschbär mit rosa Nase und roten Augen. Maske und Schwanzringe sind nur blass grau angedeutet, nicht schwarz. Nachts wirkt er schnell wie ein normaler Waschbär, schau ihn dir also erst mit Fernglas oder Zielfernrohr genau an.",
+   "where": "Für Jagdset 7 in Foothills, am Kelly River und in North Kelly County. Ein guter Ort ist der Saputka River nordwestlich der Kreuzung bei der Walker Farm, auch bei Frogswater und am Thrillbilly Mud Club.",
+   "tip": "W-22 und ein sauberer Schuss, dann selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/nordamerikanischer-albino-waschbar",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Columbus_zoo_albino_raccoon_-_DPLA_-_703705e0f583f2b77de7e37a3f31cc1f.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: ein Albino-Waschbär – weißes Fell, rosa Nase, Maske und Ringe kaum zu sehen."
+   }
   },
   {
-   "id": "gulf-coast-box-turtle",
-   "nameDe": "Gulf Coast Box Turtle",
-   "nameEn": "Gulf Coast Box Turtle",
+   "id": "eastern-cottontail-rabbit",
+   "nameDe": "Leonida-Waldkaninchen",
+   "nameEn": "Eastern Cottontail Rabbit",
+   "akaDe": [
+    "Östliches Baumwollschwanzkaninchen",
+    "Florida-Waldkaninchen",
+    "Waldkaninchen",
+    "Baumwollschwanzkaninchen",
+    "Kaninchen"
+   ],
    "kind": "common",
-   "family": "turtle",
+   "base": null,
+   "family": "rabbit",
    "habitat": [
-    "forest"
+    "forest",
+    "wetland"
    ],
-   "areas": [],
+   "areas": [
+    "Lummox County",
+    "Kelly County",
+    "Buckskin Swamp",
+    "Mount Kalaga",
+    "Leonard County"
+   ],
    "time": "any",
+   "timeNote": "",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [],
+   "look": "Das normale Wildkaninchen: graubraunes Fell, lange Ohren und ein flauschiger, weißer Puschelschwanz. Größer und langohriger als das Marschkaninchen und ohne schwarz-weiße Flecken.",
+   "where": "Fast überall auf dem Land, nur in Vice-Dale eher selten. Besonders viele gibt es in Lummox County und Kelly County, etwa rund um Buckskin Swamp und am Mount Kalaga. Schau auf Wiesen und an Waldrändern.",
+   "tip": "Nimm die W-22, mit dem großen Gewehr ist das Fell hin. Es rennt schnell weg: Fokus an, Spur folgen, ruhig zielen. Danach einfach ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/ostliches-baumwollschwanzkaninchen",
+   "sources": [
+    "https://gameta.gg/de/gta6/animals/eastern-cottontail-rabbit/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/eastern-cottontail-rabbit/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.ign.com/wikis/gta-6/Hunting",
+    "https://www.radiotimes.com/technology/gaming/gta-6-hunting-guide/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Cottontail_(Sylvilagus_floridanus),_Wildwood_by_the_Lake,_Morpeth,_Ontario,_2025-07-05.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Florida-Waldkaninchen"
+   }
   },
   {
-   "id": "blue-axanthic-iguana",
-   "nameDe": "Blue Axanthic Iguana",
-   "nameEn": "Blue Axanthic Iguana",
-   "kind": "rare",
-   "family": "lizard",
-   "habitat": [
-    "forest"
+   "id": "marsh-rabbit",
+   "nameDe": "Marschkaninchen",
+   "nameEn": "Marsh Rabbit",
+   "akaDe": [
+    "Sumpfkaninchen",
+    "Kaninchen"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "leonida-black-bobcat",
-   "nameDe": "Leonida Black Bobcat",
-   "nameEn": "Leonida Black Bobcat",
-   "kind": "rare",
-   "family": "cat",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "round-tailed-muskrat",
-   "nameDe": "Round-Tailed Muskrat",
-   "nameEn": "Round-Tailed Muskrat",
    "kind": "common",
-   "family": "small-mammal",
+   "base": null,
+   "family": "rabbit",
    "habitat": [
-    "forest"
+    "coastal",
+    "wetland"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "albino-american-alligator",
-   "nameDe": "Albino American Alligator",
-   "nameEn": "Albino American Alligator",
-   "kind": "rare",
-   "family": "crocodilian",
-   "habitat": [
-    "forest"
+   "areas": [
+    "Grassrivers",
+    "East Pelican Valley",
+    "South Pelican Valley",
+    "Abismo Key",
+    "Key Lento",
+    "Cottonmouth Lake"
    ],
-   "areas": [],
-   "time": "any",
+   "time": "day",
+   "timeNote": "",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "mosaic-mottled-duck",
-   "nameDe": "Mosaic Mottled Duck",
-   "nameEn": "Mosaic Mottled Duck",
-   "kind": "rare",
-   "family": "bird",
-   "habitat": [
-    "forest"
+   "decks": [
+    6
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "super-red-iguana",
-   "nameDe": "Super Red Iguana",
-   "nameEn": "Super Red Iguana",
-   "kind": "rare",
-   "family": "lizard",
-   "habitat": [
-    "forest"
+   "look": "Kleiner als das normale Waldkaninchen, mit kürzeren Ohren und eher dunklem Fell. Achte im Fokus auf den Namen der Spur, denn dort laufen auch andere Kaninchen herum.",
+   "where": "Im Sumpf- und Küstenland im Süden: Grassrivers, Pelican Valley und die Keys wie Abismo Key oder Key Lento. Such tagsüber im dichten Gestrüpp direkt am Wasser. Andere Tiere fressen es gern, daher gibt es nur wenige.",
+   "tip": "Nimm die W-22. Am besten von einer Anhöhe mit dem Fernglas suchen, dann der Spur im Fokus folgen. Pass auf Krokodile und Wassermokassinottern auf.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/sumpfkaninchen",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://gameta.gg/de/gta6/animals/marsh-rabbit/",
+    "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/marsh-rabbit/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/"
    ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "softshell-turtle",
-   "nameDe": "Softshell Turtle",
-   "nameEn": "Softshell Turtle",
-   "kind": "common",
-   "family": "turtle",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "piebald-whitetail-buck",
-   "nameDe": "Piebald Whitetail Buck",
-   "nameEn": "Piebald Whitetail Buck",
-   "kind": "rare",
-   "family": "deer",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
-  },
-  {
-   "id": "northern-silver-coyote",
-   "nameDe": "Northern Silver Coyote",
-   "nameEn": "Northern Silver Coyote",
-   "kind": "rare",
-   "family": "coyote",
-   "habitat": [
-    "forest"
-   ],
-   "areas": [],
-   "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Marsh_Rabbit.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Sumpfkaninchen aus Florida"
+   }
   },
   {
    "id": "soot-spotted-cottontail-rabbit",
-   "nameDe": "Soot-Spotted Cottontail Rabbit",
+   "nameDe": "Schwarz-weißes Waldkaninchen",
    "nameEn": "Soot-Spotted Cottontail Rabbit",
+   "akaDe": [
+    "Rußgeflecktes Baumwollschwanzkaninchen",
+    "Rußfleckkaninchen",
+    "Schwarz-weißes Kaninchen",
+    "Geflecktes Waldkaninchen",
+    "Seltenes Kaninchen"
+   ],
    "kind": "rare",
+   "base": "eastern-cottontail-rabbit",
    "family": "rabbit",
    "habitat": [
-    "forest"
+    "forest",
+    "wetland"
    ],
-   "areas": [],
+   "areas": [
+    "Pelican River",
+    "Gullet Marsh",
+    "Hamlet",
+    "Buckskin Swamp",
+    "Emerald River",
+    "Draper Island"
+   ],
    "time": "any",
+   "timeNote": "Klappt es tagsüber nicht, versuch es nachts.",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    12
+   ],
+   "look": "Ein Waldkaninchen mit schwarz-weiß geflecktem Fell statt graubraun. Form und Größe sind gleich, also schau dir im Fokus jedes Kaninchen genau an.",
+   "where": "Selten und meist nur einzeln. Gute Chancen hast du im offenen Grasland am Pelican River nordwestlich von Hamlet, sonst am Gullet Marsh an Büschen, Waldrändern und Straßenrändern. Es taucht auch außerhalb der lila Zonen auf.",
+   "tip": "W-22 nehmen, aber nicht ewig auf den perfekten Schuss warten. Langsam schleichen, mit Fernglas suchen. Nichts da? Fahr langsam mit Fokus die Straßen zwischen Gullet Marsh und Pelican River ab.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/russfleckkaninchen",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://gameta.gg/de/gta6/animals/soot-spotted-cottontail-rabbit/",
+    "https://www.dexerto.com/wikis/gta-6/animals/hunting-animals/soot-spotted-cottontail-rabbit/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://copsandpalms.com/guide/wildlife/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Adult_Eastern_Cottontail_(Sylvilagus_floridanus).jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Florida-Waldkaninchen – im Spiel schwarz-weiß gefleckt"
+   }
+  },
+  {
+   "id": "american-alligator",
+   "nameDe": "Amerikanischer Alligator",
+   "nameEn": "American Alligator",
+   "akaDe": [
+    "Alligator",
+    "Mississippi-Alligator",
+    "Hechtalligator",
+    "Gator"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "crocodilian",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Buckskin Swamp",
+    "Pelican Valley",
+    "Watson Bay",
+    "Balsero",
+    "Lake Leonida"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [],
+   "look": "Riesiges, fast schwarzes Reptil mit breiter, runder Schnauze und hellem Bauch. Dunkler und mit breiterer Schnauze als das Spitzkrokodil, viel größer als der Brillenkaiman.",
+   "where": "In allen großen Sümpfen, am meisten in Grassrivers, im Buckskin Swamp und um Pelican Valley. Liegt am Ufer in der Sonne, versteckt sich im hohen Gras oder treibt im Wasser. Taucht auch mal an Teichen auf Golfplätzen oder in Pools auf.",
+   "tip": "Nimm die SM-69 und schieß von trockenem Boden aus, nie aus dem Wasser. Nicht zu nah ran, der Alligator greift an. Zu schwer zum Tragen: Foto an Bret, seine Leute holen ihn.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/alligator",
+   "sources": [
+    "https://www.gtabase.com/gta-6/animals/alligator",
+    "https://www.gtabase.com/de/gta-6/tiere/alligator",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://bo3.gg/games/articles/grand-theft-auto-6-alligators-where-to-find-them-in-leonida",
+    "https://copsandpalms.com/guide/wildlife/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:American_Alligator_at_Shark_Valley_(38846393800).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Amerikanischer Alligator in den Everglades"
+   }
+  },
+  {
+   "id": "spectacled-caiman",
+   "nameDe": "Nördlicher Brillenkaiman",
+   "nameEn": "Spectacled Caiman",
+   "akaDe": [
+    "Brillenkaiman",
+    "Kaiman"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "crocodilian",
+   "habitat": [
+    "wetland"
+   ],
+   "areas": [
+    "Buckskin Swamp",
+    "Grassrivers"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "medium",
+   "transport": "unknown",
+   "decks": [],
+   "look": "Kleines Krokodil mit schmaler Schnauze und einem Knochensteg zwischen den Augen, der wie eine Brille aussieht. Graugrün bis olivbraun und deutlich kleiner als Alligator und Spitzkrokodil.",
+   "where": "In den Sümpfen von Leonida, vor allem im Buckskin Swamp, seltener in Grassrivers. Meist am Ufer oder knapp unter der Wasseroberfläche.",
+   "tip": "Trotz der Größe zäh: SM-69 und Kopfschuss. Merk dir das Aussehen, dann erkennst du später den Albino für Jagdset 12.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/brillenkaiman",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/spectacled-caiman/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Spectacled_caiman_in_Costa_Rica_02.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Brillenkaiman – achte auf den Knochenwulst zwischen den Augen, der wie ein Brillensteg aussieht."
+   }
+  },
+  {
+   "id": "american-crocodile",
+   "nameDe": "Spitzkrokodil",
+   "nameEn": "American Crocodile",
+   "akaDe": [
+    "Amerikanisches Krokodil",
+    "Krokodil",
+    "Spitzkopfkrokodil"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "crocodilian",
+   "habitat": [
+    "coastal"
+   ],
+   "areas": [
+    "East Pelican Valley",
+    "South Pelican Valley",
+    "Abismo Key",
+    "Grassrivers",
+    "Hamlet",
+    "Buckskin Swamp"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [
+    6
+   ],
+   "look": "Großes Krokodil mit schmaler, spitzer Schnauze und heller, graugrüner Haut. Ein Alligator ist dunkler und hat eine breite, runde Schnauze. Im Fokus heißt die Fährte nur „Krokodil“.",
+   "where": "Lebt an Küsten, auf kleinen Inseln und im Brackwasser. Für Jagdset 6 suchst du in den lila Zonen East und South Pelican Valley oder auf Abismo Key. Sonst oft rund um Hamlet, an den Küsten von Grassrivers und im Buckskin Swamp.",
+   "tip": "SM-69 und Kopfschuss aus sicherer Entfernung, denn es greift an, wenn du zu nah kommst. Danach machst du ein Foto für Bret, sein Team holt es ab.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/amerikanisches-krokodil",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite7.html",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://meowdb.com/gta6/wildlife/hunting"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:American_Crocodile_(Crocodylus_acutus)_(9725737311).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Spitzkrokodil (Amerikanisches Krokodil)"
+   }
+  },
+  {
+   "id": "albino-american-alligator",
+   "nameDe": "Amerikanischer Albino-Alligator",
+   "nameEn": "Albino American Alligator",
+   "akaDe": [
+    "Albino-Alligator",
+    "Weißer Alligator",
+    "Albino-Amerikanischer Alligator",
+    "Albino-Mississippi-Alligator"
+   ],
+   "kind": "rare",
+   "base": "american-alligator",
+   "family": "crocodilian",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Buckskin Swamp",
+    "Kelly River",
+    "Lake Leonida",
+    "Grassrivers",
+    "Hamlet"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [
+    10
+   ],
+   "look": "Wie ein normaler Alligator, aber komplett cremeweiß bis hellgelb. Im dunklen Sumpfwasser fällt er sofort auf, auch wenn nur der Rücken rausschaut.",
+   "where": "Selten, zwischen normalen Alligatoren. Am besten im Buckskin Swamp rund um Swamp Meditation Point, am Kelly River und am Lake Leonida. Liegt selten am Ufer, sondern treibt oft knapp unter der Wasseroberfläche. Lauf langsam durchs flache Wasser und such mit dem Fokus.",
+   "tip": "Erst mit dem Fernglas untersuchen, dann ein Kopfschuss mit der SM-69 vom Ufer aus. Behalte die anderen Alligatoren im Blick. Danach schickst du Bret ein Foto, seine Leute holen ihn ab.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/amerikanischer-albino-alligator",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://etalongame.com/de/gta-6-brets-target-decks/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://www.gtabase.com/gta-6/animals/albino-american-alligator"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Rico_-_Albino_Alligator.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Amerikanischer Alligator (Albino)"
+   }
   },
   {
    "id": "albino-spectacled-caiman",
-   "nameDe": "Albino Spectacled Caiman",
+   "nameDe": "Nördlicher Albino-Brillenkaiman",
    "nameEn": "Albino Spectacled Caiman",
+   "akaDe": [
+    "Albino-Brillenkaiman",
+    "Albino-Kaiman"
+   ],
    "kind": "rare",
+   "base": "spectacled-caiman",
    "family": "crocodilian",
    "habitat": [
-    "forest"
+    "wetland"
    ],
-   "areas": [],
+   "areas": [
+    "Gullet Marsh",
+    "Pelican River",
+    "Emerald River",
+    "Grassrivers",
+    "Buckskin Swamp"
+   ],
    "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "medium",
+   "transport": "unknown",
+   "decks": [
+    12
+   ],
+   "look": "Kleiner als ein Alligator, mit schmaler Schnauze und einem Knochensteg zwischen den Augen wie eine Brille. Diese Variante ist ganz hell, fast weiß bis blassgelb.",
+   "where": "Für Jagdset 12 in Gullet Marsh, am Pelican River und am Emerald River. Sonst in Grassrivers unter der Brücke westlich von Hamlet und am Fluss südwestlich vom Buckskin Swamp. Liegt am Ufer und taucht ab, sobald er dich bemerkt.",
+   "tip": "Langsam anschleichen und aus Abstand mit der SM-69 auf den Kopf schießen, bevor er abtaucht.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/albino-brillenkaiman",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Jacar%C3%A9-do-pantanal_Albino_(11776522496).jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: ein Albino-Kaiman aus Südamerika – im Spiel fast weiß mit hellen Augen."
+   }
   },
   {
-   "id": "unique-panther",
-   "nameDe": "Unique Panther",
-   "nameEn": "Unique Panther",
-   "kind": "unique",
-   "family": "cat",
-   "habitat": [
-    "forest"
+   "id": "unique-swamp-alligator",
+   "nameDe": "Einzigartiger Sumpfalligator",
+   "nameEn": "Unique Swamp Alligator",
+   "akaDe": [
+    "Sumpfalligator",
+    "Snapmatic-Sumpfalligator",
+    "Snapmatic-Alligator",
+    "Einzigartiger Alligator",
+    "Legendärer Alligator"
    ],
-   "areas": [],
+   "kind": "unique",
+   "base": "american-alligator",
+   "family": "crocodilian",
+   "habitat": [
+    "wetland"
+   ],
+   "areas": [
+    "Buckskin Swamp",
+    "Swamp Meditation Point"
+   ],
    "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "timeNote": "Tag und Nacht, nur nicht bei Regen",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [],
+   "look": "Riesiger Alligator, grün-gelb und mit Sumpfpflanzen bewachsen, dazu viele Narben. Er ist super getarnt und sieht am Ufer fast aus wie ein Haufen Grünzeug.",
+   "where": "Erscheint erst nach Brets SMS-Hinweis und nie bei Regen. Tief im Buckskin Swamp: Vom Swamp Meditation Point aus die sechs großen Inseln direkt südlich davon absuchen, vor allem die mittleren und östlichen. Er wechselt den Platz, also Ufer und Wasser mit Fokus prüfen.",
+   "tip": "Mit Airboat oder Geländewagen hin und von festem Boden aus schießen. SM-69, Kopfschuss knapp hinter die Augen. Dann Foto an Bret schicken, sein Team holt ihn ab.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiger-sumpfalligator",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/",
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://itemlevel.net/gta-6-where-to-find-snapmatic-swamp-alligator-location/",
+    "https://raiderking.com/gta-vi-where-to-find-the-snapmatic-swamp-alligator/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Alligator_in_duckweed_(7729770080).jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Mississippi-Alligator mit Wasserlinsen – im Spiel größer und voller Narben"
+   }
   },
   {
-   "id": "unique-coyote",
-   "nameDe": "Unique Coyote",
-   "nameEn": "Unique Coyote",
-   "kind": "unique",
-   "family": "coyote",
-   "habitat": [
-    "forest"
+   "id": "unique-crocodile",
+   "nameDe": "Einzigartiges Krokodil",
+   "nameEn": "Unique Crocodile",
+   "akaDe": [
+    "Snapmatic-Krokodil",
+    "Schwarzes Krokodil",
+    "Legendäres Krokodil",
+    "Einzigartiges Spitzkrokodil"
    ],
-   "areas": [],
+   "kind": "unique",
+   "base": "american-crocodile",
+   "family": "crocodilian",
+   "habitat": [
+    "coastal"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Cottonmouth Lake",
+    "Wetman Bay"
+   ],
    "time": "any",
-   "weapon": "W-22",
-   "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "timeNote": "Tag und Nacht, nur nicht bei Regen",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [],
+   "look": "Das größte Krokodil im Spiel: pechschwarz mit ein paar hellen Flecken. Die riesigen Zähne wachsen ihm durch die eigene Schnauze, es wirkt wie ein Urzeittier.",
+   "where": "Erscheint erst nach Brets SMS-Hinweis und nie bei Regen. Es liegt immer auf derselben Mangroveninsel zwischen Wetman Bay und Cottonmouth Lake, westlich vom See und nordwestlich von Key Lento (Grassrivers). Nimm ein Boot und lauf die Ufer ab.",
+   "tip": "Es bewegt sich kaum: Such im Fokus nach einem riesigen roten Umriss. SM-69, sauberer Kopfschuss aus Distanz, dann Foto an Bret. Bringt bis zu 28.250 $, mehr als jedes andere Tier.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/einzigartiges-krokodil",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/",
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://meowdb.com/gta6/wildlife/hunting"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Crocodylus_acutus_mexico_02.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Spitzkrokodil – im Spiel pechschwarz und noch viel größer"
+   }
   },
   {
-   "id": "unique-white-fox",
-   "nameDe": "Unique White Fox",
-   "nameEn": "Unique White Fox",
+   "id": "golf-course-alligator",
+   "nameDe": "Golfplatz-Alligator",
+   "nameEn": "Golf Course Alligator",
+   "akaDe": [
+    "Snapmatic-Golfplatz-Alligator",
+    "Legendärer Golfplatz-Alligator",
+    "Einzigartiger Alligator",
+    "Weißer Alligator vom Golfplatz",
+    "Golfplatz-Krokodil"
+   ],
    "kind": "unique",
-   "family": "fox",
+   "base": "american-alligator",
+   "family": "crocodilian",
    "habitat": [
+    "urban",
+    "freshwater"
+   ],
+   "areas": [
+    "Leaf Links",
+    "Vice-Dale County"
+   ],
+   "time": "any",
+   "timeNote": "jederzeit, aber nicht bei Regen",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [],
+   "look": "Ein großer, auffallend blasser, fast weißer Alligator. Viel heller als normale Alligatoren, auf dem hellen Sand der Bunker sieht man ihn kaum.",
+   "where": "Nur auf dem Golfplatz Leaf Links, der Insel nordöstlich von Vice City. Such am 4. Loch im Südwesten des Platzes: am Teich und in den Sandbunkern daneben. Er ist erst da, wenn Bret dir den Hinweis geschickt hat.",
+   "tip": "Auf dem Platz rufen Wachleute die Polizei, wenn du mit Gewehr rumläufst. Komm früh morgens, ein Schalldämpfer hilft. Ein sauberer Schuss mit der SM-69, sofort Foto an Bret, dann weg.",
+   "url": null,
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-snapmatic-animals-locations",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://raiderking.com/gta-vi-where-to-find-the-snapmatic-golf-course-alligator/",
+    "https://bo3.gg/games/articles/grand-theft-auto-6-alligators-where-to-find-them-in-leonida",
+    "https://hundomaps.com/locations/legendary-animals/",
+    "https://copsandpalms.com/guide/wildlife/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:White_alligator.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: weißer Amerikanischer Alligator – im Spiel ein Einzelstück auf dem Golfplatz"
+   }
+  },
+  {
+   "id": "eastern-diamondback-rattlesnake",
+   "nameDe": "Diamant-Klapperschlange",
+   "nameEn": "Eastern Diamondback Rattlesnake",
+   "akaDe": [
+    "Östliche Diamantklapperschlange",
+    "Klapperschlange"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "snake",
+   "habitat": [
+    "coastal",
     "forest"
    ],
-   "areas": [],
-   "time": "any",
+   "areas": [
+    "Central West",
+    "East Kelly County",
+    "Kelly River",
+    "South Kelly County",
+    "Grassrivers",
+    "Mount Kalaga"
+   ],
+   "time": "day",
+   "timeNote": "",
    "weapon": "W-22",
+   "size": "small",
    "transport": "carry",
-   "look": "Platzhalter.",
-   "where": "Platzhalter.",
-   "url": "https://www.gtabase.com/de/gta-6/tiere/",
-   "photo": null
+   "decks": [
+    4
+   ],
+   "look": "Dicke, große Klapperschlange mit dunklen, hell umrandeten Rauten auf dem Rücken und einer Rassel am Schwanzende. Meist hörst du sie, bevor du sie siehst.",
+   "where": "Für Jagdset 4 in Central West, East Kelly County und am Kelly River, auch in South Kelly County. Außerdem in Grassrivers westlich vom LTF Airfield und am See beim Mount Kalaga.",
+   "tip": "Achte auf das Rasseln. Abstand halten, W-22 auf den Kopf, dann einpacken.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/ostliche-diamantklapperschlange",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Adult_Crotalus_adamanteus.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Diamant-Klapperschlange – helle Rauten auf dem Rücken und eine Rassel am Schwanz."
+   }
+  },
+  {
+   "id": "corn-snake",
+   "nameDe": "Kornnatter",
+   "nameEn": "Corn Snake",
+   "akaDe": [
+    "Schlange",
+    "Natter"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "snake",
+   "habitat": [
+    "coastal",
+    "forest"
+   ],
+   "areas": [
+    "Kelly County",
+    "Lummox County",
+    "Waning Sands",
+    "Corsair Key",
+    "Goose Key",
+    "Key Lento"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Harmlose Natter in Orange bis Rotbraun mit großen, schwarz umrandeten roten Flecken auf dem Rücken. Keine Rassel und keine Ringe.",
+   "where": "Auf dem Land in Kelly County und in der Mitte von Lummox County, nördlich von Waning Sands, auf Corsair Key und auf der Insel südlich der Aeroplaza zwischen Goose Key und Key Lento.",
+   "tip": "W-22, ein sauberer Schuss reicht. Danach einfach mitnehmen.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/kornnatter",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/corn-snake/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Kornnatter_(Pantherophis_guttatus),_Seitenansicht.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Kornnatter – orangerote Sattelflecken mit dunklem Rand."
+   }
+  },
+  {
+   "id": "leonida-kingsnake",
+   "nameDe": "Leonida-Kettennatter",
+   "nameEn": "Leonida Kingsnake",
+   "akaDe": [
+    "Leonida-Königsnatter",
+    "Königsnatter",
+    "Kettennatter"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "snake",
+   "habitat": [
+    "coastal",
+    "forest"
+   ],
+   "areas": [
+    "Bobcat Key",
+    "Buckskin Swamp",
+    "Millport",
+    "Waning Sands",
+    "Catalan Key",
+    "Gloriana Key"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Kräftige, glänzende Natter in Braun bis Schwarz mit hellen gelben Bändern oder Flecken. Ungiftig.",
+   "where": "An der Küste von Bobcat Key, östlich vom Buckskin Swamp bei The Chomp Stop, am Stadtrand von Millport, nördlich von Waning Sands und auf Catalan Key.",
+   "tip": "W-22, ein Treffer reicht. Danach einfach mitnehmen.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/leonida-kingsnake",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/leonida-kingsnake/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Florida_Kingsnake_(49860531501).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Florida-Königsnatter – glänzend dunkel mit vielen hellgelben Flecken."
+   }
+  },
+  {
+   "id": "leonida-cottonmouth",
+   "nameDe": "Leonida-Wassermokassinotter",
+   "nameEn": "Leonida Cottonmouth",
+   "akaDe": [
+    "Wassermokassinotter",
+    "Leonida Wassermokassinotter",
+    "Schlange"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "snake",
+   "habitat": [
+    "wetland",
+    "coastal"
+   ],
+   "areas": [
+    "East Pelican Valley",
+    "South Pelican Valley",
+    "Abismo Key",
+    "Grassrivers",
+    "Cottonmouth Lake",
+    "Buckskin Swamp"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "moderate",
+   "transport": "carry",
+   "decks": [
+    6
+   ],
+   "look": "Dicke, dunkle Wasserschlange in Oliv bis fast Schwarz mit undeutlichen Bändern. Reißt sie das Maul auf, ist es innen weiß.",
+   "where": "Für Jagdset 6 in East und South Pelican Valley und auf Abismo Key. Sonst in den Sümpfen von Grassrivers, am Cottonmouth Lake, im Buckskin Swamp und am See westlich von Millport.",
+   "tip": "Hochgiftig, nicht zu nah ran. W-22 auf den Kopf, dann einpacken.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/schlange",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Cottonmouth_(Agkistrodon_piscivorus_leucostoma)_(17186477932).jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Wassermokassinotter – dunkel und kräftig, das aufgerissene Maul ist innen weiß."
+   }
+  },
+  {
+   "id": "eastern-coral-snake",
+   "nameDe": "Östliche Korallenotter",
+   "nameEn": "Eastern Coral Snake",
+   "akaDe": [
+    "Östliche Korallenschlange",
+    "Korallenschlange",
+    "Korallenotter"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "snake",
+   "habitat": [
+    "coastal",
+    "forest"
+   ],
+   "areas": [
+    "Goose Key",
+    "Port Gellhorn",
+    "Saint Attaway Islands",
+    "Hyde Island",
+    "Waning Sands",
+    "Gloriana Key"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Schlanke Giftschlange mit breiten roten und schwarzen Ringen, getrennt von schmalen gelben Ringen. Rot grenzt an Gelb, die Schnauze ist schwarz.",
+   "where": "Auf der Insel westlich der Naval Air Station Goose Key, am Flugplatz von Port Gellhorn, auf den Saint Attaway Islands, auf Hyde Island und am Strand nördlich von Waning Sands.",
+   "tip": "Giftig, also Abstand halten. W-22, dann einpacken.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/ostliche-korallenschlange",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/eastern-coral-snake/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Micrurus_fulvius,_Polk_County,_FL,_USA_imported_from_iNaturalist_photo_286627672.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Östliche Korallenotter – Rot berührt Gelb, dazu breite schwarze Ringe."
+   }
+  },
+  {
+   "id": "box-turtle",
+   "nameDe": "Dosenschildkröte",
+   "nameEn": "Box Turtle",
+   "akaDe": [
+    "Boxschildkröte",
+    "Schildkröte"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "turtle",
+   "habitat": [
+    "coastal",
+    "forest"
+   ],
+   "areas": [
+    "Millport",
+    "Lake Leonida",
+    "Bobcat Key",
+    "Belpoint Island",
+    "Draper Island",
+    "Corsair Key"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Kleine Landschildkröte mit hoch gewölbtem, dunkelbraunem Panzer und gelb-orangen Flecken. Die Golfküsten-Dosenschildkröte für Jagdset 9 ist dagegen leuchtend orange.",
+   "where": "Sehr häufig am See westlich von Millport und am Nordufer vom Lake Leonida. Auch an den Küsten von Bobcat Key, Belpoint Island und Draper Island sowie auf Corsair Key.",
+   "tip": "W-22 und ein vorsichtiger Schuss, dann einfach mitnehmen. Für Jagdset 9 zählt diese Art nicht.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/boxschildkrote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/box-turtle/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Terrapene_carolina_ssp._carolina_-_Eastern_Box_Turtle_(5-10-23)_01.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Carolina-Dosenschildkröte – hoher dunkler Panzer mit gelben Flecken."
+   }
+  },
+  {
+   "id": "snapping-turtle",
+   "nameDe": "Schnappschildkröte",
+   "nameEn": "Snapping Turtle",
+   "akaDe": [
+    "Snapping Turtle",
+    "Schildkröte"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "turtle",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Hamlet",
+    "Buckskin Swamp",
+    "Leaf Links",
+    "Little Hardin Island"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Große, dunkle Schildkröte mit gezacktem Panzer, riesigem Kopf, Hakenschnabel und langem, gezacktem Schwanz.",
+   "where": "In Grassrivers, besonders viele bei Snappy's Meat Shack an der Route 82 nordwestlich von Hamlet. Auch im Buckskin Swamp und auf dem Golfplatz Leaf Links.",
+   "tip": "Nicht zu nah ran, sie beißt kräftig. W-22 auf den Kopf, dann ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/animals/snapping-turtle",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/snapping-turtle/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Snapping_Turtle_Heinz.png",
+    "exact": true,
+    "caption": "Echtes Vorbild: Schnappschildkröte – großer Kopf, kräftiger Hakenschnabel und gezackter Schwanz."
+   }
+  },
+  {
+   "id": "softshell-turtle",
+   "nameDe": "Weichschildkröte",
+   "nameEn": "Softshell Turtle",
+   "akaDe": [
+    "Schildkröte"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "turtle",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Hamlet",
+    "Corsair Key",
+    "Watson Bay",
+    "Buckskin Swamp",
+    "Lake Leonida",
+    "Waxman Island"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    11
+   ],
+   "look": "Flache Schildkröte mit weichem, ledrigem Panzer ohne Schuppenplatten und langem Hals mit spitzer Rüsselnase.",
+   "where": "Für Jagdset 11 an der Uferzone von Hamlet und auf Corsair Key. Sonst auf der kleinen Insel südöstlich von Watson Bay, im Buckskin Swamp und am Ufer vom Lake Leonida. Meist direkt am Wasser.",
+   "tip": "W-22 und vorsichtig zielen, dann selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/weichschildkrote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/softshell-turtle/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Apalone_ferox_108163053.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Florida-Weichschildkröte – flacher, lederartiger Panzer und lange Rüsselnase."
+   }
+  },
+  {
+   "id": "gulf-coast-box-turtle",
+   "nameDe": "Golfküsten-Dosenschildkröte",
+   "nameEn": "Gulf Coast Box Turtle",
+   "akaDe": [
+    "Golfküsten-Schildkröte",
+    "Schildkröte"
+   ],
+   "kind": "rare",
+   "base": null,
+   "family": "turtle",
+   "habitat": [
+    "coastal",
+    "wetland"
+   ],
+   "areas": [
+    "North Bobcat Key",
+    "Tola Bay",
+    "Bobcat Creek",
+    "Bobcat Key"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    9
+   ],
+   "look": "Dosenschildkröte mit hohem Panzer in leuchtendem Orange. Die normale Dosenschildkröte ist dunkelbraun und zählt für Bret nicht.",
+   "where": "Nur rund um Bobcat Key: für Jagdset 9 im Norden der Insel, an der Tola Bay und bei Bobcat Creek, auch in der Nähe vom Flughafen. Meist nicht weit vom Wasser.",
+   "tip": "Mit der W-22 vorsichtig schießen, damit der Kadaver gut bleibt. Danach einfach ins Auto.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/golfkusten-dosenschildkrote",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Terrapene_carolina_major_-_52877031219.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: Golfküsten-Dosenschildkröte – im Spiel leuchtet ihr Panzer kräftig orange."
+   }
+  },
+  {
+   "id": "green-iguana",
+   "nameDe": "Grüner Leguan",
+   "nameEn": "Green Iguana",
+   "akaDe": [
+    "Leguan",
+    "Echse"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "lizard",
+   "habitat": [
+    "coastal"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Vice-Dale County",
+    "Buckskin Swamp",
+    "Millport",
+    "Waning Sands",
+    "Little Hardin Island"
+   ],
+   "time": "day",
+   "timeNote": "sonnt sich gern",
+   "weapon": "W-22",
+   "size": "moderate",
+   "transport": "carry",
+   "decks": [],
+   "look": "Großer grüner Leguan mit Stachelkamm auf dem Rücken, einer großen runden Schuppe an der Wange und gestreiftem Schwanz.",
+   "where": "Fast überall in Grassrivers und Vice-Dale County, außerdem in Millport, am Buckskin Swamp, an der Küste von Waning Sands und auf Little Hardin Island.",
+   "tip": "W-22 auf den Kopf. Wo grüne Leguane sind, tauchen auch der blaue und der rote Leguan auf.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/leguan",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/green-iguana/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_Fern_Forest_small.JPG",
+    "exact": true,
+    "caption": "Echtes Vorbild: Grüner Leguan – Stachelkamm, runde Wangenschuppe und geringelter Schwanz."
+   }
+  },
+  {
+   "id": "nile-monitor",
+   "nameDe": "Nilwaran",
+   "nameEn": "Nile Monitor",
+   "akaDe": [
+    "Nilmonitor",
+    "Waran"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "lizard",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "West Buckskin Swamp",
+    "East Buckskin Swamp",
+    "Pelican Valley",
+    "Grassrivers",
+    "Waxman Island"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "moderate",
+   "transport": "carry",
+   "decks": [
+    3
+   ],
+   "look": "Lange, kräftige Echse mit dunkel olivgrüner Haut, gelben Punkten und Bändern und einem langen, seitlich flachen Schwanz. Viel länger und schlanker als ein Leguan.",
+   "where": "Für Jagdset 3 im West und East Buckskin Swamp und in Pelican Valley. Schwimmt oft, also auch die Wasseroberfläche absuchen. Seltener in Grassrivers und auf Waxman Island.",
+   "tip": "W-22 auf den Kopf. Achte im Wasser auf Alligatoren.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/nile-monitor",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.radiotimes.com/technology/gaming/gta-6-hunting-guide/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Nile_monitor_(Varanus_niloticus)_2.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Nilwaran – dunkle Haut mit gelben Punkten, viel länger als ein Leguan."
+   }
+  },
+  {
+   "id": "blue-axanthic-iguana",
+   "nameDe": "Blauer Leguan",
+   "nameEn": "Blue Axanthic Iguana",
+   "akaDe": [
+    "Blauer Axanthischer Leguan",
+    "Axanthischer Leguan"
+   ],
+   "kind": "rare",
+   "base": "green-iguana",
+   "family": "lizard",
+   "habitat": [
+    "coastal"
+   ],
+   "areas": [
+    "North Bobcat Key",
+    "Tola Bay",
+    "Bobcat Creek",
+    "Millport",
+    "Waning Sands",
+    "Little Hardin Island"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "moderate",
+   "transport": "carry",
+   "decks": [
+    9
+   ],
+   "look": "Gebaut wie der Grüne Leguan, aber leuchtend blau bis blaugrau. Sitzt meist mitten in einer Gruppe grüner Leguane.",
+   "where": "Für Jagdset 9 im Norden von Bobcat Key, an der Tola Bay und bei Bobcat Creek, oft am Wasser. Selten auch in Millport, an der Küste von Waning Sands und auf Little Hardin Island.",
+   "tip": "Erst mit dem Fokus studieren, die grünen zählen nicht. Dann mit der W-22 auf den Kopf und selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/blauer-axanthischer-leguan",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Iguana_A.jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein Blauer Leguan von den Cayman-Inseln – im Spiel ist es ein blau gefärbter Grüner Leguan."
+   }
+  },
+  {
+   "id": "super-red-iguana",
+   "nameDe": "Roter Leguan",
+   "nameEn": "Super Red Iguana",
+   "akaDe": [
+    "Superroter Leguan",
+    "Super Red Iguana"
+   ],
+   "kind": "rare",
+   "base": "green-iguana",
+   "family": "lizard",
+   "habitat": [
+    "wetland",
+    "coastal"
+   ],
+   "areas": [
+    "Hamlet",
+    "Corsair Key",
+    "Abismo Key"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "moderate",
+   "transport": "carry",
+   "decks": [
+    11
+   ],
+   "look": "Ein Leguan mit kräftig rot-orangem Körper, gebaut wie der Grüne Leguan. Das ist die seltenste Leguan-Farbe.",
+   "where": "Für Jagdset 11 bei Hamlet im flachen Wasser und auf grasigen Ufern, außerdem auf Corsair Key und Abismo Key. Such dort, wo grüne oder blaue Leguane sitzen.",
+   "tip": "Leise anschleichen, W-22 auf den Kopf und danach selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/superroter-leguan",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana,_with_blue_and_red_coloration.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: ein rot-orange gefärbter Grüner Leguan – im Spiel noch kräftiger rot."
+   }
+  },
+  {
+   "id": "cane-toad",
+   "nameDe": "Aga-Kröte",
+   "nameEn": "Cane Toad",
+   "akaDe": [
+    "Agakröte",
+    "Aga Kröte",
+    "Kröte",
+    "Riesenkröte",
+    "Zuckerrohrkröte"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "amphibian",
+   "habitat": [
+    "wetland",
+    "coastal"
+   ],
+   "areas": [
+    "West Buckskin Swamp",
+    "East Buckskin Swamp",
+    "Pelican Valley",
+    "Grassrivers",
+    "Lake Leonida",
+    "Hamlet"
+   ],
+   "time": "day",
+   "timeNote": "am ehesten tagsüber",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    3
+   ],
+   "look": "Dicke, warzige Kröte in Braun, Oliv oder Grau, klar größer als die kleinen Kröten und Frösche am Ufer. Typisch sind die dicken Wülste direkt hinter den Augen. Im Fokus steht erst nur „Kröte“.",
+   "where": "Tagsüber an Ufern und Sumpfrändern im West Buckskin Swamp, East Buckskin Swamp und in Pelican Valley. Die Kröte hockt meist an Land im Gras, nicht im Wasser. Auch gut: ganz Grassrivers, die Flussmündungen am Lake Leonida und der Sumpf zwischen Hamlet und Southside.",
+   "tip": "Nimm die W-22 mit Zielfernrohr und schieß aus etwas Abstand, sonst hüpft die Kröte weg. Größere Kaliber machen den Kadaver kaputt. Den legst du danach einfach ins Auto. Achte am Ufer auf Alligatoren.",
+   "url": "https://www.gtabase.com/de/tiere/gta-6/aga-krote",
+   "sources": [
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.gamepro.de/artikel/gta-6-jagen-alle-bret-missionen,3463943,seite4.html",
+    "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
+    "https://gamerant.com/gta-6-bret-target-decks-animals-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Cane_toad_(Rhinella_marina)_Taveuni.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Aga-Kröte (Rhinella marina)"
+   }
+  },
+  {
+   "id": "canada-goose",
+   "nameDe": "Kanadagans",
+   "nameEn": "Canada Goose",
+   "akaDe": [
+    "Gans"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "bird",
+   "habitat": [
+    "urban",
+    "freshwater"
+   ],
+   "areas": [
+    "Foothills",
+    "Kelly River",
+    "North Kelly County",
+    "Millport",
+    "Lake Leonida",
+    "Draper Island"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    7
+   ],
+   "look": "Große graubraune Gans mit schwarzem Hals und Kopf und einem weißen Band am Kinn. Viel größer als die Enten.",
+   "where": "Für Jagdset 7 in Foothills (bei den Betontoren), am Kelly River und in North Kelly County. Auch am großen See westlich von Millport und am Lake Leonida. Oft im Wasser, wo auch Alligatoren lauern.",
+   "tip": "Schieß, solange sie still sitzt, sonst fliegt sie weg oder greift an. W-22 und danach ins Auto.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/kanadagans",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Branta_canadensis_-_Canada_goose_-_Kharkiv_Gorky_Park_-_01.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Kanadagans – schwarzer Hals mit weißem Kinnband, brauner Körper."
+   }
+  },
+  {
+   "id": "mottled-duck",
+   "nameDe": "Leonida-Ente",
+   "nameEn": "Mottled Duck",
+   "akaDe": [
+    "Gefleckte Ente",
+    "Ente"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "bird",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Grassrivers",
+    "Buckskin Swamp",
+    "Lake Leonida",
+    "Lummox County",
+    "Vice-Dale County"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Braun gesprenkelte Ente, ähnlich einem Stockenten-Weibchen, mit gelbem Schnabel und einem schillernd blauen Fleck am Flügel.",
+   "where": "In Grassrivers, im Buckskin Swamp, am Lake Leonida und an fast jedem Gewässer in Lummox County und Vice-Dale County.",
+   "tip": "W-22 auf die Ente auf dem Wasser oder am Ufer. Für Jagdset 10 brauchst du die schillernde Variante.",
+   "url": "https://www.gtabase.com/de/gta-6/animals/duck",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/mottled-duck/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Mottled_Duck_at_Bailey_Tract_Pond.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Fleckenente – braun gesprenkelt mit hellerem Kopf und gelbem Schnabel."
+   }
+  },
+  {
+   "id": "leonida-wild-turkey",
+   "nameDe": "Leonida-Wildtruthahn",
+   "nameEn": "Leonida Wild Turkey",
+   "akaDe": [
+    "Wildtruthahn",
+    "Truthahn",
+    "Pute",
+    "Leonida Wild Turkey"
+   ],
+   "kind": "common",
+   "base": null,
+   "family": "bird",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "Lummox County",
+    "Kelly County",
+    "Leonard County",
+    "Grassrivers"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [],
+   "look": "Großer dunkler Vogel mit metallisch schimmerndem, bronzebraunem Gefieder. Der Hahn hat einen nackten blau-roten Kopf und einen Federbart an der Brust.",
+   "where": "Überall in Lummox County und auf dem Land in Kelly County und Leonard County. In Grassrivers beim LTF Airfield und östlich vom Sunrise RV Park.",
+   "tip": "W-22, dann ins Auto. Für Jagdset 2 brauchst du die weiße Variante.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/leonida-wildtruthahn",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/",
+    "https://gameta.gg/de/gta6/animals/leonida-wild-turkey/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_osceola_465757120.jpg",
+    "exact": true,
+    "caption": "Echtes Vorbild: Florida-Truthahn – dunkles, schillerndes Gefieder und nackter rot-blauer Kopf."
+   }
+  },
+  {
+   "id": "mosaic-mottled-duck",
+   "nameDe": "Schillernde Leonida-Ente",
+   "nameEn": "Mosaic Mottled Duck",
+   "akaDe": [
+    "Mosaik-Gefleckte Ente",
+    "Mosaik-Ente",
+    "Ente"
+   ],
+   "kind": "rare",
+   "base": "mottled-duck",
+   "family": "bird",
+   "habitat": [
+    "wetland",
+    "freshwater"
+   ],
+   "areas": [
+    "Buckskin Swamp",
+    "Lake Leonida",
+    "Kelly River",
+    "Grassrivers",
+    "Kelly County"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    10
+   ],
+   "look": "Gebaut wie die normale Leonida-Ente, aber mit auffälliger, schillernd gemusterter Färbung. Schwimmt meist mitten in einer Gruppe normaler Enten, also erst mit dem Fokus studieren.",
+   "where": "Für Jagdset 10 im Buckskin Swamp, am Lake Leonida und am Kelly River. Auch in den Feuchtgebieten von Grassrivers und an Teichen in Kelly County.",
+   "tip": "Erst studieren, dann mit der W-22 schießen. Die anderen Enten fliegen danach weg.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/mosaik-gesprenkelte-ente",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Mottled_Duck_male_RWD3.jpg",
+    "exact": false,
+    "caption": "Echtes Vorbild: eine normale Fleckenente – die Mosaik-Variante im Spiel ist gleich gebaut, aber auffällig bunt gemustert."
+   }
+  },
+  {
+   "id": "leonida-wild-white-tom",
+   "nameDe": "Weißer Leonida-Wildtruthahn",
+   "nameEn": "Leonida Wild White Tom",
+   "akaDe": [
+    "Weißer Truthahn",
+    "Leonida Wild White Tom"
+   ],
+   "kind": "rare",
+   "base": "leonida-wild-turkey",
+   "family": "bird",
+   "habitat": [
+    "forest",
+    "field"
+   ],
+   "areas": [
+    "Bonanza",
+    "Adler Creek",
+    "Mount Kalaga National Park",
+    "Grayson",
+    "Moreau"
+   ],
+   "time": "day",
+   "timeNote": "",
+   "weapon": "W-22",
+   "size": "small",
+   "transport": "carry",
+   "decks": [
+    2
+   ],
+   "look": "Ein Truthahn mit fast ganz weißem Gefieder. Zwischen den dunklen, normalen Truthähnen fällt er sofort auf.",
+   "where": "Für Jagdset 2 vor allem in Bonanza, außerdem an Adler Creek und im Mount Kalaga National Park. Auch nordöstlich von Grayson und rund um Moreau, selten in Grassrivers zwischen normalen Truthähnen.",
+   "tip": "Mit der W-22 schießen, solange er ruhig steht. Danach selbst ins Auto laden.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/leonida-wild-white-tom",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-hunting-animals/",
+    "https://meowdb.com/gta6/wildlife/hunting",
+    "https://www.gamespot.com/articles/all-gta-6-animals-and-wildlife-spawn-locations/",
+    "https://www.pushsquare.com/guides/gta-6-brets-hunting-target-deck-locations",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.ign.com/wikis/gta-6/Hunting"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Turkey_(12340286845).jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein weißer Hausputer – im Spiel ist es ein wilder Truthahn mit fast ganz weißem Gefieder."
+   }
+  },
+  {
+   "id": "karkinos",
+   "nameDe": "Karkinos",
+   "nameEn": "Karkinos",
+   "akaDe": [
+    "Riesenkrabbe",
+    "Krabbe",
+    "Mutierte Krabbe"
+   ],
+   "kind": "unique",
+   "base": null,
+   "family": "other",
+   "habitat": [
+    "coastal"
+   ],
+   "areas": [
+    "Gullet Marsh",
+    "Wetman Bay",
+    "Key Lento",
+    "Cottonmouth Lake"
+   ],
+   "time": "any",
+   "timeNote": "",
+   "weapon": "SM-69",
+   "size": "massive",
+   "transport": "photo",
+   "decks": [],
+   "look": "Eine gigantische, im Labor mutierte Landkrabbe. Beim Zielen mit dem Fokus leuchtet ihre Schwachstelle rot.",
+   "where": "Bret gibt dazu keinen Hinweis. Zuerst überfällt dich die Krabbe an der Forschungsstation Pelican Valley Outpost in Gullet Marsh, dort kannst du sie nicht töten. Danach lebt sie auf einer kleinen Insel in der Wetman Bay nördlich von Key Lento und westlich vom Cottonmouth Lake.",
+   "tip": "SM-69 und auf die rot markierte Schwachstelle zielen, dann Bret ein Foto schicken. Zählt im Spiel unter „Sonstiges“, nicht im Jagd-Tracker.",
+   "url": "https://www.gtabase.com/de/gta-6/tiere/karkinos",
+   "sources": [
+    "https://conquestcapped.com/guides/gta-6/legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-giant-crab-easter-egg",
+    "https://outputlag.com/guides/gta-6-hunting-bret-vogel/",
+    "https://etalongame.com/de/gta-6-all-animals-catalogue/"
+   ],
+   "photo": {
+    "page": "https://commons.wikimedia.org/wiki/File:Cardisoma_guanhumi.jpg",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: eine Landkrabbe aus der Karibik – Karkinos im Spiel ist ein riesiges, im Labor mutiertes Monster."
+   }
   }
  ]
 }
