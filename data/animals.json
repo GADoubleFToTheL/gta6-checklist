@@ -312,7 +312,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:White_Tailed_Deer_Buck_at_Attention_(51839612422).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Weißwedelhirsch-Bock – Geweih, braunes Fell und weiße Schwanzunterseite."
+    "caption": "Echtes Vorbild: Weißwedelhirsch-Bock – Geweih, braunes Fell und weiße Schwanzunterseite.",
+    "src": "img/animals/whitetail-buck.webp",
+    "thumb": "img/animals/whitetail-buck-s.webp",
+    "w": 960,
+    "h": 650,
+    "author": "ShenandoahNPS",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -361,7 +368,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Odocoileus_virginianus_clavium_female_graze.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Weißwedelhirschkuh – wie der Bock, nur ohne Geweih."
+    "caption": "Echtes Vorbild: Weißwedelhirschkuh – wie der Bock, nur ohne Geweih.",
+    "src": "img/animals/whitetail-doe.webp",
+    "thumb": "img/animals/whitetail-doe-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Ianaré Sévi",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   {
@@ -410,7 +424,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Piebald_White_Tailed_Deer_in_the_Trees_(51841460000).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: ein gescheckter Weißwedelhirsch – große weiße Flecken im braunen Fell."
+    "caption": "Echtes Vorbild: ein gescheckter Weißwedelhirsch – große weiße Flecken im braunen Fell.",
+    "src": "img/animals/piebald-whitetail-buck.webp",
+    "thumb": "img/animals/piebald-whitetail-buck-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "ShenandoahNPS",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -455,7 +476,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Odocoileus_virginianus_(white-tailed_deer_-_buck_in_velvet)_(17_July_2018)_(Newark,_Ohio,_USA)_1_(43494406981).jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: ein Weißwedelhirsch mit großem Bastgeweih – der einzigartige Bock im Spiel hat ein noch viel wilderes, übergroßes Geweih."
+    "caption": "Ähnliches Vorbild: ein Weißwedelhirsch mit großem Bastgeweih – der einzigartige Bock im Spiel hat ein noch viel wilderes, übergroßes Geweih.",
+    "src": "img/animals/unique-buck.webp",
+    "thumb": "img/animals/unique-buck-s.webp",
+    "w": 960,
+    "h": 588,
+    "author": "James St. John",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -507,7 +535,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Wildschwein (Sus scrofa)"
+    "caption": "Echtes Vorbild: Wildschwein (Sus scrofa)",
+    "src": "img/animals/wild-boar.webp",
+    "thumb": "img/animals/wild-boar-s.webp",
+    "w": 960,
+    "h": 692,
+    "author": "Valentin Panzirsch",
+    "license": "CC BY-SA 3.0 at",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
    }
   },
   {
@@ -556,7 +591,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Wild_hog_(6887959199).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: geflecktes Wildschwein aus Florida – im Spiel heller, grau-weiß"
+    "caption": "Echtes Vorbild: geflecktes Wildschwein aus Florida – im Spiel heller, grau-weiß",
+    "src": "img/animals/spotted-wild-boar.webp",
+    "thumb": "img/animals/spotted-wild-boar-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "U.S. Fish and Wildlife Service Headquarters",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -600,7 +642,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Wildschwein01.JPG",
     "exact": false,
-    "caption": "Echtes Vorbild: Wildschwein – im Spiel mit Zebrastreifen und Mähne"
+    "caption": "Echtes Vorbild: Wildschwein – im Spiel mit Zebrastreifen und Mähne",
+    "src": "img/animals/unique-wild-boar.webp",
+    "thumb": "img/animals/unique-wild-boar-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Mariofan13",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   {
@@ -651,7 +700,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Olympic_black_bear_(Ursus_americanus_altifrontalis)_male_Whistler.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Amerikanischer Schwarzbär"
+    "caption": "Echtes Vorbild: Amerikanischer Schwarzbär",
+    "src": "img/animals/american-black-bear.webp",
+    "thumb": "img/animals/american-black-bear-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -699,7 +755,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Black_bear_alligator_river_nwr_10.5.24_DSC_0566-topaz-rawdenoise.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Amerikanischer Schwarzbär – im Spiel mit rot-schwarzem Seil um den Hals"
+    "caption": "Echtes Vorbild: Amerikanischer Schwarzbär – im Spiel mit rot-schwarzem Seil um den Hals",
+    "src": "img/animals/unique-black-bear.webp",
+    "thumb": "img/animals/unique-black-bear-s.webp",
+    "w": 960,
+    "h": 768,
+    "author": "lwolfartist",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -749,7 +812,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Adult_Male_Florida_Panther_in_Florida_Panther_National_Wildlife_Refuge_(26972040445).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Florida-Panther (Puma)"
+    "caption": "Echtes Vorbild: Florida-Panther (Puma)",
+    "src": "img/animals/leonida-panther.webp",
+    "thumb": "img/animals/leonida-panther-s.webp",
+    "w": 960,
+    "h": 648,
+    "author": "USFWS/Southeast",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -798,7 +868,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Bobcat_photo.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Rotluchs"
+    "caption": "Echtes Vorbild: Rotluchs",
+    "src": "img/animals/leonida-bobcat.webp",
+    "thumb": "img/animals/leonida-bobcat-s.webp",
+    "w": 960,
+    "h": 686,
+    "author": "Joyce Cory on Flickr as docentjoyce",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -849,7 +926,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Melanistic_leopard_at_Tadoba.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel ein dunkler Puma mit Flecken"
+    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel ein dunkler Puma mit Flecken",
+    "src": "img/animals/leonida-black-panther.webp",
+    "thumb": "img/animals/leonida-black-panther-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Atul.rewild",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -898,7 +982,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Bobcat_Montana_de_Oro.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Rotluchs – im Spiel ganz schwarz"
+    "caption": "Echtes Vorbild: Rotluchs – im Spiel ganz schwarz",
+    "src": "img/animals/leonida-black-bobcat.webp",
+    "thumb": "img/animals/leonida-black-bobcat-s.webp",
+    "w": 960,
+    "h": 636,
+    "author": "Linda Tanner from Los Osos, California, U.S.A.",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -945,7 +1036,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine_puma_JF2.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Puma – im Spiel lila mit Säbelzähnen"
+    "caption": "Echtes Vorbild: Puma – im Spiel lila mit Säbelzähnen",
+    "src": "img/animals/unique-panther.webp",
+    "thumb": "img/animals/unique-panther-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Wolves201",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -992,7 +1090,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Black_Panther_-_India.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel mit Perlenhalsband"
+    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel mit Perlenhalsband",
+    "src": "img/animals/gang-panther.webp",
+    "thumb": "img/animals/gang-panther-s.webp",
+    "w": 960,
+    "h": 645,
+    "author": "Davidvraju",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -1038,7 +1143,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_ssp_fulvus.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: amerikanischer Rotfuchs – orangerotes Fell, schwarze „Socken“ und weiße Schwanzspitze."
+    "caption": "Echtes Vorbild: amerikanischer Rotfuchs – orangerotes Fell, schwarze „Socken“ und weiße Schwanzspitze.",
+    "src": "img/animals/american-red-fox.webp",
+    "thumb": "img/animals/american-red-fox-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "Joanne Redwood",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   {
@@ -1083,7 +1195,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Gray_fox.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Graufuchs – grau gesprenkelter Rücken, rostrote Flanken und eine dunkle Linie auf dem Schwanz."
+    "caption": "Echtes Vorbild: Graufuchs – grau gesprenkelter Rücken, rostrote Flanken und eine dunkle Linie auf dem Schwanz.",
+    "src": "img/animals/gray-fox.webp",
+    "thumb": "img/animals/gray-fox-s.webp",
+    "w": 960,
+    "h": 692,
+    "author": "VJAnderson",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -1131,7 +1250,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Alaska_Red_Fox_(Vulpes_vulpes).jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: ein sehr heller Rotfuchs – im Spiel ist der Goldfuchs goldgelb bis cremefarben."
+    "caption": "Echtes Vorbild: ein sehr heller Rotfuchs – im Spiel ist der Goldfuchs goldgelb bis cremefarben.",
+    "src": "img/animals/golden-fox.webp",
+    "thumb": "img/animals/golden-fox-s.webp",
+    "w": 960,
+    "h": 694,
+    "author": "Gregory \"Slobirdr\" Smith",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    }
   },
   {
@@ -1180,7 +1306,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Fire_Lake_01.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: ein Silberfuchs, also ein fast schwarzer Rotfuchs – im Spiel wirkt er dunkel mit buschigem Schwanz."
+    "caption": "Echtes Vorbild: ein Silberfuchs, also ein fast schwarzer Rotfuchs – im Spiel wirkt er dunkel mit buschigem Schwanz.",
+    "src": "img/animals/black-fox.webp",
+    "thumb": "img/animals/black-fox-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Cephas",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -1227,7 +1360,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Arctic_fox_(6565982351).jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: ein Polarfuchs im weißen Winterfell – der weiße Fuchs im Spiel hat dazu auffällig lange Ohren."
+    "caption": "Ähnliches Vorbild: ein Polarfuchs im weißen Winterfell – der weiße Fuchs im Spiel hat dazu auffällig lange Ohren.",
+    "src": "img/animals/unique-white-fox.webp",
+    "thumb": "img/animals/unique-white-fox-s.webp",
+    "w": 960,
+    "h": 642,
+    "author": "U.S. Fish and Wildlife Service Headquarters",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -1273,7 +1413,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Mother_Coyote_Sitting,_Watching_Over_Den,_Photo_1_of_2_(47924154788).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Kojote – grau-rötliches Fell, große spitze Ohren und buschiger Schwanz."
+    "caption": "Echtes Vorbild: Kojote – grau-rötliches Fell, große spitze Ohren und buschiger Schwanz.",
+    "src": "img/animals/northern-coyote.webp",
+    "thumb": "img/animals/northern-coyote-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "nature80020",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -1366,7 +1513,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Coyote_(12)_(387173113).jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: ein sehr grauer Kojote – im Spiel ist das Fell noch heller, fast silbern."
+    "caption": "Ähnliches Vorbild: ein sehr grauer Kojote – im Spiel ist das Fell noch heller, fast silbern.",
+    "src": "img/animals/northern-silver-coyote.webp",
+    "thumb": "img/animals/northern-silver-coyote-s.webp",
+    "w": 960,
+    "h": 639,
+    "author": "Alberta Armstrong from Billings, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -1411,7 +1565,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Out_of_the_Shadows_(41361522744).jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: ein Kojote mit dichtem, rötlichem Fell – der einzigartige Kojote im Spiel ist größer, zotteliger und orange-golden."
+    "caption": "Ähnliches Vorbild: ein Kojote mit dichtem, rötlichem Fell – der einzigartige Kojote im Spiel ist größer, zotteliger und orange-golden.",
+    "src": "img/animals/unique-coyote.webp",
+    "thumb": "img/animals/unique-coyote-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Mark Gunn from Novato, California, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -1465,7 +1626,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Didelphis_virginiana_189957925.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Nordopossum (Virginia-Opossum)"
+    "caption": "Echtes Vorbild: Nordopossum (Virginia-Opossum)",
+    "src": "img/animals/gloriana-opossum.webp",
+    "thumb": "img/animals/gloriana-opossum-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Lauren McLaurin",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   },
   {
@@ -1514,7 +1682,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BD%D0%B4%D0%B0%D1%82%D1%80%D0%B0_(Ondatra_zibethicus)_01.jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: eine Bisamratte – die Leonida-Wasserratte im Spiel ist kleiner und hat einen runden Schwanz."
+    "caption": "Ähnliches Vorbild: eine Bisamratte – die Leonida-Wasserratte im Spiel ist kleiner und hat einen runden Schwanz.",
+    "src": "img/animals/round-tailed-muskrat.webp",
+    "thumb": "img/animals/round-tailed-muskrat-s.webp",
+    "w": 960,
+    "h": 1200,
+    "author": "Тітаренко Михайло",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   },
   {
@@ -1563,7 +1738,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Nine-banded_Armadillo.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Neunbinden-Gürteltier in Florida"
+    "caption": "Echtes Vorbild: Neunbinden-Gürteltier in Florida",
+    "src": "img/animals/nine-banded-armadillo.webp",
+    "thumb": "img/animals/nine-banded-armadillo-s.webp",
+    "w": 960,
+    "h": 579,
+    "author": "http://www.birdphotos.com",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    }
   },
   {
@@ -1612,7 +1794,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:North_American_River_Otter_(Lontra_canadensis)_(6852453154).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Nordamerikanischer Fischotter in Florida"
+    "caption": "Echtes Vorbild: Nordamerikanischer Fischotter in Florida",
+    "src": "img/animals/north-american-river-otter.webp",
+    "thumb": "img/animals/north-american-river-otter-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "U.S. Fish and Wildlife Service Southeast Region",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -1657,7 +1846,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Waschbär – schwarze Gesichtsmaske und geringelter Schwanz."
+    "caption": "Echtes Vorbild: Waschbär – schwarze Gesichtsmaske und geringelter Schwanz.",
+    "src": "img/animals/northern-raccoon.webp",
+    "thumb": "img/animals/northern-raccoon-s.webp",
+    "w": 960,
+    "h": 752,
+    "author": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -1704,7 +1900,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Coypus.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Nutria – wie eine riesige Ratte mit orangen Schneidezähnen und langen Schnurrhaaren."
+    "caption": "Echtes Vorbild: Nutria – wie eine riesige Ratte mit orangen Schneidezähnen und langen Schnurrhaaren.",
+    "src": "img/animals/nutria.webp",
+    "thumb": "img/animals/nutria-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -1757,7 +1960,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Eastern_Spotted_Skunk_(48934800418)_(cropped).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Östlicher Fleckenskunk"
+    "caption": "Echtes Vorbild: Östlicher Fleckenskunk",
+    "src": "img/animals/eastern-spotted-skunk.webp",
+    "thumb": "img/animals/eastern-spotted-skunk-s.webp",
+    "w": 960,
+    "h": 683,
+    "author": "U.S. Fish and Wildlife Service - Midwest Region",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -1807,7 +2017,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Sciurus_carolinensis_-_2012-07-13.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Grauhörnchen"
+    "caption": "Echtes Vorbild: Grauhörnchen",
+    "src": "img/animals/eastern-gray-squirrel.webp",
+    "thumb": "img/animals/eastern-gray-squirrel-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "PierreSelim",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    }
   },
   {
@@ -1857,7 +2074,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Lontra_canadensis_side_view.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Nordamerikanischer Fischotter – im Spiel weiß"
+    "caption": "Echtes Vorbild: Nordamerikanischer Fischotter – im Spiel weiß",
+    "src": "img/animals/white-river-otter.webp",
+    "thumb": "img/animals/white-river-otter-s.webp",
+    "w": 960,
+    "h": 591,
+    "author": "TimVickers",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -1906,7 +2130,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Columbus_zoo_albino_raccoon_-_DPLA_-_703705e0f583f2b77de7e37a3f31cc1f.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: ein Albino-Waschbär – weißes Fell, rosa Nase, Maske und Ringe kaum zu sehen."
+    "caption": "Echtes Vorbild: ein Albino-Waschbär – weißes Fell, rosa Nase, Maske und Ringe kaum zu sehen.",
+    "src": "img/animals/northern-albino-raccoon.webp",
+    "thumb": "img/animals/northern-albino-raccoon-s.webp",
+    "w": 960,
+    "h": 610,
+    "author": "David E. Lucas",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -1955,7 +2186,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Eastern_Cottontail_(Sylvilagus_floridanus),_Wildwood_by_the_Lake,_Morpeth,_Ontario,_2025-07-05.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Florida-Waldkaninchen"
+    "caption": "Echtes Vorbild: Florida-Waldkaninchen",
+    "src": "img/animals/eastern-cottontail-rabbit.webp",
+    "thumb": "img/animals/eastern-cottontail-rabbit-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Crisco 1492",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -2004,7 +2242,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Marsh_Rabbit.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Sumpfkaninchen aus Florida"
+    "caption": "Echtes Vorbild: Sumpfkaninchen aus Florida",
+    "src": "img/animals/marsh-rabbit.webp",
+    "thumb": "img/animals/marsh-rabbit-s.webp",
+    "w": 960,
+    "h": 827,
+    "author": "Tomfriedel",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
    }
   },
   {
@@ -2056,7 +2301,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Adult_Eastern_Cottontail_(Sylvilagus_floridanus).jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Florida-Waldkaninchen – im Spiel schwarz-weiß gefleckt"
+    "caption": "Echtes Vorbild: Florida-Waldkaninchen – im Spiel schwarz-weiß gefleckt",
+    "src": "img/animals/soot-spotted-cottontail-rabbit.webp",
+    "thumb": "img/animals/soot-spotted-cottontail-rabbit-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Tyler Savitski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -2105,7 +2357,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:American_Alligator_at_Shark_Valley_(38846393800).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Amerikanischer Alligator in den Everglades"
+    "caption": "Echtes Vorbild: Amerikanischer Alligator in den Everglades",
+    "src": "img/animals/american-alligator.webp",
+    "thumb": "img/animals/american-alligator-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "evergladesnps",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -2147,7 +2406,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Spectacled_caiman_in_Costa_Rica_02.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Brillenkaiman – achte auf den Knochenwulst zwischen den Augen, der wie ein Brillensteg aussieht."
+    "caption": "Echtes Vorbild: Brillenkaiman – achte auf den Knochenwulst zwischen den Augen, der wie ein Brillensteg aussieht.",
+    "src": "img/animals/spectacled-caiman.webp",
+    "thumb": "img/animals/spectacled-caiman-s.webp",
+    "w": 960,
+    "h": 627,
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   {
@@ -2196,7 +2462,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:American_Crocodile_(Crocodylus_acutus)_(9725737311).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Spitzkrokodil (Amerikanisches Krokodil)"
+    "caption": "Echtes Vorbild: Spitzkrokodil (Amerikanisches Krokodil)",
+    "src": "img/animals/american-crocodile.webp",
+    "thumb": "img/animals/american-crocodile-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Gregory \"Slobirdr\" Smith",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    }
   },
   {
@@ -2246,7 +2519,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Rico_-_Albino_Alligator.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Amerikanischer Alligator (Albino)"
+    "caption": "Echtes Vorbild: Amerikanischer Alligator (Albino)",
+    "src": "img/animals/albino-american-alligator.webp",
+    "thumb": "img/animals/albino-american-alligator-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "Sherrif2966",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -2293,7 +2573,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Jacar%C3%A9-do-pantanal_Albino_(11776522496).jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: ein Albino-Kaiman aus Südamerika – im Spiel fast weiß mit hellen Augen."
+    "caption": "Echtes Vorbild: ein Albino-Kaiman aus Südamerika – im Spiel fast weiß mit hellen Augen.",
+    "src": "img/animals/albino-spectacled-caiman.webp",
+    "thumb": "img/animals/albino-spectacled-caiman-s.webp",
+    "w": 960,
+    "h": 641,
+    "author": "Douglas Iuri Medeiros Cabral",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    }
   },
   {
@@ -2338,7 +2625,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Alligator_in_duckweed_(7729770080).jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Mississippi-Alligator mit Wasserlinsen – im Spiel größer und voller Narben"
+    "caption": "Echtes Vorbild: Mississippi-Alligator mit Wasserlinsen – im Spiel größer und voller Narben",
+    "src": "img/animals/unique-swamp-alligator.webp",
+    "thumb": "img/animals/unique-swamp-alligator-s.webp",
+    "w": 960,
+    "h": 484,
+    "author": "USFWS/Southeast",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -2383,7 +2677,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Crocodylus_acutus_mexico_02.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Spitzkrokodil – im Spiel pechschwarz und noch viel größer"
+    "caption": "Echtes Vorbild: Spitzkrokodil – im Spiel pechschwarz und noch viel größer",
+    "src": "img/animals/unique-crocodile.webp",
+    "thumb": "img/animals/unique-crocodile-s.webp",
+    "w": 960,
+    "h": 705,
+    "author": "Tomás Castelazo",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
    }
   },
   {
@@ -2429,7 +2730,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:White_alligator.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: weißer Amerikanischer Alligator – im Spiel ein Einzelstück auf dem Golfplatz"
+    "caption": "Echtes Vorbild: weißer Amerikanischer Alligator – im Spiel ein Einzelstück auf dem Golfplatz",
+    "src": "img/animals/golf-course-alligator.webp",
+    "thumb": "img/animals/golf-course-alligator-s.webp",
+    "w": 960,
+    "h": 478,
+    "author": "Ktklin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -2478,7 +2786,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Adult_Crotalus_adamanteus.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Diamant-Klapperschlange – helle Rauten auf dem Rücken und eine Rassel am Schwanz."
+    "caption": "Echtes Vorbild: Diamant-Klapperschlange – helle Rauten auf dem Rücken und eine Rassel am Schwanz.",
+    "src": "img/animals/eastern-diamondback-rattlesnake.webp",
+    "thumb": "img/animals/eastern-diamondback-rattlesnake-s.webp",
+    "w": 960,
+    "h": 698,
+    "author": "Caudatejake",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -2525,7 +2840,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Kornnatter_(Pantherophis_guttatus),_Seitenansicht.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Kornnatter – orangerote Sattelflecken mit dunklem Rand."
+    "caption": "Echtes Vorbild: Kornnatter – orangerote Sattelflecken mit dunklem Rand.",
+    "src": "img/animals/corn-snake.webp",
+    "thumb": "img/animals/corn-snake-s.webp",
+    "w": 960,
+    "h": 624,
+    "author": "Peter Paplanus",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -2573,7 +2895,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Florida_Kingsnake_(49860531501).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Florida-Königsnatter – glänzend dunkel mit vielen hellgelben Flecken."
+    "caption": "Echtes Vorbild: Florida-Königsnatter – glänzend dunkel mit vielen hellgelben Flecken.",
+    "src": "img/animals/leonida-kingsnake.webp",
+    "thumb": "img/animals/leonida-kingsnake-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "evergladesnps",
+    "license": "Public domain",
+    "licenseUrl": ""
    }
   },
   {
@@ -2623,7 +2952,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Western_Cottonmouth_(Agkistrodon_piscivorus_leucostoma)_(17186477932).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Wassermokassinotter – dunkel und kräftig, das aufgerissene Maul ist innen weiß."
+    "caption": "Echtes Vorbild: Wassermokassinotter – dunkel und kräftig, das aufgerissene Maul ist innen weiß.",
+    "src": "img/animals/leonida-cottonmouth.webp",
+    "thumb": "img/animals/leonida-cottonmouth-s.webp",
+    "w": 960,
+    "h": 691,
+    "author": "Peter Paplanus from St. Louis, Missouri",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -2671,7 +3007,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Micrurus_fulvius,_Polk_County,_FL,_USA_imported_from_iNaturalist_photo_286627672.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Östliche Korallenotter – Rot berührt Gelb, dazu breite schwarze Ringe."
+    "caption": "Echtes Vorbild: Östliche Korallenotter – Rot berührt Gelb, dazu breite schwarze Ringe.",
+    "src": "img/animals/eastern-coral-snake.webp",
+    "thumb": "img/animals/eastern-coral-snake-s.webp",
+    "w": 960,
+    "h": 723,
+    "author": "no rights reserved",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   {
@@ -2718,7 +3061,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Terrapene_carolina_ssp._carolina_-_Eastern_Box_Turtle_(5-10-23)_01.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Carolina-Dosenschildkröte – hoher dunkler Panzer mit gelben Flecken."
+    "caption": "Echtes Vorbild: Carolina-Dosenschildkröte – hoher dunkler Panzer mit gelben Flecken.",
+    "src": "img/animals/box-turtle.webp",
+    "thumb": "img/animals/box-turtle-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Jasper Shide",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   {
@@ -2764,7 +3114,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Snapping_Turtle_Heinz.png",
     "exact": true,
-    "caption": "Echtes Vorbild: Schnappschildkröte – großer Kopf, kräftiger Hakenschnabel und gezackter Schwanz."
+    "caption": "Echtes Vorbild: Schnappschildkröte – großer Kopf, kräftiger Hakenschnabel und gezackter Schwanz.",
+    "src": "img/animals/snapping-turtle.webp",
+    "thumb": "img/animals/snapping-turtle-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Chuck Homler, Focus On Wildlife",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -2812,7 +3169,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Apalone_ferox_108163053.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Florida-Weichschildkröte – flacher, lederartiger Panzer und lange Rüsselnase."
+    "caption": "Echtes Vorbild: Florida-Weichschildkröte – flacher, lederartiger Panzer und lange Rüsselnase.",
+    "src": "img/animals/softshell-turtle.webp",
+    "thumb": "img/animals/softshell-turtle-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "Zygy",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   {
@@ -2859,7 +3223,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Terrapene_carolina_major_-_52877031219.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Golfküsten-Dosenschildkröte – im Spiel leuchtet ihr Panzer kräftig orange."
+    "caption": "Echtes Vorbild: Golfküsten-Dosenschildkröte – im Spiel leuchtet ihr Panzer kräftig orange.",
+    "src": "img/animals/gulf-coast-box-turtle.webp",
+    "thumb": "img/animals/gulf-coast-box-turtle-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Viva.Chelonia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
    }
   },
   {
@@ -2905,7 +3276,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_Fern_Forest_small.JPG",
     "exact": true,
-    "caption": "Echtes Vorbild: Grüner Leguan – Stachelkamm, runde Wangenschuppe und geringelter Schwanz."
+    "caption": "Echtes Vorbild: Grüner Leguan – Stachelkamm, runde Wangenschuppe und geringelter Schwanz.",
+    "src": "img/animals/green-iguana.webp",
+    "thumb": "img/animals/green-iguana-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Korall",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   {
@@ -2953,7 +3331,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Nile_monitor_(Varanus_niloticus)_2.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Nilwaran – dunkle Haut mit gelben Punkten, viel länger als ein Leguan."
+    "caption": "Echtes Vorbild: Nilwaran – dunkle Haut mit gelben Punkten, viel länger als ein Leguan.",
+    "src": "img/animals/nile-monitor.webp",
+    "thumb": "img/animals/nile-monitor-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -3001,7 +3386,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Blue_Iguana_A.jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: ein Blauer Leguan von den Cayman-Inseln – im Spiel ist es ein blau gefärbter Grüner Leguan."
+    "caption": "Ähnliches Vorbild: ein Blauer Leguan von den Cayman-Inseln – im Spiel ist es ein blau gefärbter Grüner Leguan.",
+    "src": "img/animals/blue-axanthic-iguana.webp",
+    "thumb": "img/animals/blue-axanthic-iguana-s.webp",
+    "w": 960,
+    "h": 699,
+    "author": "Wiki Commons user https://commons.wikimedia.org/wiki/User_talk:Reveriesun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   },
   {
@@ -3047,7 +3439,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana,_with_blue_and_red_coloration.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: ein rot-orange gefärbter Grüner Leguan – im Spiel noch kräftiger rot."
+    "caption": "Echtes Vorbild: ein rot-orange gefärbter Grüner Leguan – im Spiel noch kräftiger rot.",
+    "src": "img/animals/super-red-iguana.webp",
+    "thumb": "img/animals/super-red-iguana-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "Cary Bass",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
    }
   },
   {
@@ -3099,7 +3498,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Cane_toad_(Rhinella_marina)_Taveuni.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Aga-Kröte (Rhinella marina)"
+    "caption": "Echtes Vorbild: Aga-Kröte (Rhinella marina)",
+    "src": "img/animals/cane-toad.webp",
+    "thumb": "img/animals/cane-toad-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -3147,7 +3553,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Branta_canadensis_-_Canada_goose_-_Kharkiv_Gorky_Park_-_01.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Kanadagans – schwarzer Hals mit weißem Kinnband, brauner Körper."
+    "caption": "Echtes Vorbild: Kanadagans – schwarzer Hals mit weißem Kinnband, brauner Körper.",
+    "src": "img/animals/canada-goose.webp",
+    "thumb": "img/animals/canada-goose-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Lystopad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   },
   {
@@ -3192,7 +3605,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Mottled_Duck_at_Bailey_Tract_Pond.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Fleckenente – braun gesprenkelt mit hellerem Kopf und gelbem Schnabel."
+    "caption": "Echtes Vorbild: Fleckenente – braun gesprenkelt mit hellerem Kopf und gelbem Schnabel.",
+    "src": "img/animals/mottled-duck.webp",
+    "thumb": "img/animals/mottled-duck-s.webp",
+    "w": 960,
+    "h": 640,
+    "author": "Peter Wallack",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   {
@@ -3239,7 +3659,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_osceola_465757120.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Florida-Truthahn – dunkles, schillerndes Gefieder und nackter rot-blauer Kopf."
+    "caption": "Echtes Vorbild: Florida-Truthahn – dunkles, schillerndes Gefieder und nackter rot-blauer Kopf.",
+    "src": "img/animals/leonida-wild-turkey.webp",
+    "thumb": "img/animals/leonida-wild-turkey-s.webp",
+    "w": 960,
+    "h": 1200,
+    "author": "Jen",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
    }
   },
   {
@@ -3288,7 +3715,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Mottled_Duck_male_RWD3.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: eine normale Fleckenente – die Mosaik-Variante im Spiel ist gleich gebaut, aber auffällig bunt gemustert."
+    "caption": "Echtes Vorbild: eine normale Fleckenente – die Mosaik-Variante im Spiel ist gleich gebaut, aber auffällig bunt gemustert.",
+    "src": "img/animals/mosaic-mottled-duck.webp",
+    "thumb": "img/animals/mosaic-mottled-duck-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "DickDaniels (http://theworldbirds.org/)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
    }
   },
   {
@@ -3336,7 +3770,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Turkey_(12340286845).jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: ein weißer Hausputer – im Spiel ist es ein wilder Truthahn mit fast ganz weißem Gefieder."
+    "caption": "Ähnliches Vorbild: ein weißer Hausputer – im Spiel ist es ein wilder Truthahn mit fast ganz weißem Gefieder.",
+    "src": "img/animals/leonida-wild-white-tom.webp",
+    "thumb": "img/animals/leonida-wild-white-tom-s.webp",
+    "w": 960,
+    "h": 638,
+    "author": "shankar s. from Dubai, united arab emirates",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
    }
   },
   {
@@ -3380,7 +3821,14 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Cardisoma_guanhumi.jpg",
     "exact": false,
-    "caption": "Ähnliches Vorbild: eine Landkrabbe aus der Karibik – Karkinos im Spiel ist ein riesiges, im Labor mutiertes Monster."
+    "caption": "Ähnliches Vorbild: eine Landkrabbe aus der Karibik – Karkinos im Spiel ist ein riesiges, im Labor mutiertes Monster.",
+    "src": "img/animals/karkinos.webp",
+    "thumb": "img/animals/karkinos-s.webp",
+    "w": 960,
+    "h": 720,
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   }
  ]

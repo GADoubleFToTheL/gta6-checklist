@@ -74,7 +74,7 @@ def info(title):
     v = lambda k: md.get(k, {}).get('value', '')
     return {
         'thumburl': (ii.get('thumburl') or ii['url']).split('?')[0], 'page': ii['descriptionurl'],
-        'license': clean(v('LicenseShortName')), 'licenseUrl': clean(v('LicenseUrl')),
+        'license': clean(v('LicenseShortName')), 'licenseUrl': re.sub(r'^http://', 'https://', clean(v('LicenseUrl'))),
         'author': clean(v('Artist')) or clean(v('Credit')),
     }
 
