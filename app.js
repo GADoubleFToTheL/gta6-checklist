@@ -1602,6 +1602,7 @@ function viewHunt() {
   page.append(sectionH(cur ? 'Alle Jagdsets' : 'Erledigt', `${doneN} / ${decks.length}`),
     h('div', { class: 'list' }, decks.map((d) => deckRow(d, cur))));
   if (hunt.info?.where) page.append(h('p', { class: 'filter-note' }, hunt.info.where));
+  if (hunt.info?.rules) page.append(h('div', { class: 'note hunt-rules' }, h('b', {}, 'So nimmt Bret die Tiere an: '), hunt.info.rules));
 
   page.append(sectionH('Alle Jagdtiere', hunt.animals.length));
   page.append(h('div', { class: 'seg seg-many', role: 'group', 'aria-label': 'Tiere filtern' },

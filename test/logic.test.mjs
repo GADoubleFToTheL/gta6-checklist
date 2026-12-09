@@ -406,8 +406,16 @@ test('Tierdaten: IDs eindeutig, Jagdsets 1–15 vollständig, Verweise gültig',
     if (a.base) assert.ok(ids.has(a.base) && a.base !== a.id, `${a.id}: base ${a.base}`);
     if (a.url) assert.ok(safeHttpsUrl(a.url)?.startsWith('https://www.gtabase.com/'), `${a.id}: url`);
     for (const s of a.sources || []) assert.ok(safeHttpsUrl(s), `${a.id}: Quelle ${s}`);
-    for (const t of [a.look, a.where, a.tip].filter(Boolean)) assert.doesNotMatch(t, /\b(Sie|Ihnen|Ihr(e[mnrs]?)?)\b/, `${a.id}: du-Form`);
+    for (const t of [a.look, a.where, a.tip, a.timeNote, a.photo?.caption].filter(Boolean)) {
+      assert.doesNotMatch(t, /\b(Sie|Ihnen|Ihr(e[mnrs]?)?)\b/, `${a.id}: du-Form`);
+      assert.doesNotMatch(t, /PushSquare|PowerPyx|GTABase|GamePro|PlayCentral|outputlag|Etalon|meowdb|Sicherheit\)/i, `${a.id}: keine Quellen im Text`);
+    }
+    assert.ok(a.look && a.look.length <= 320, `${a.id}: look (${a.look?.length})`);
+    assert.ok(a.where && a.where.length <= 420, `${a.id}: where (${a.where?.length})`);
+    assert.ok(!a.tip || a.tip.length <= 300, `${a.id}: tip (${a.tip.length})`);
+    assert.deepEqual(a.decks || [], hunt.decks.filter((d) => d.animals.includes(a.id)).map((d) => d.n), `${a.id}: decks passen zu den Jagdsets`);
   }
+  for (const k of ['unlock', 'where', 'rules']) assert.ok(hunt.info?.[k], `info.${k}`);
 });
 
 test('Tierfotos: Datei vorhanden, freie Lizenz, Urheber und Quelle angegeben', () => {
@@ -426,4 +434,6 @@ test('Tierfotos: Datei vorhanden, freie Lizenz, Urheber und Quelle angegeben', (
     if (!/public domain|^PD|CC0/i.test(p.license)) assert.ok(safeHttpsUrl(p.licenseUrl), `${a.id}: Lizenz-Link`);
     assert.ok(Number.isInteger(p.w) && Number.isInteger(p.h), `${a.id}: Bildgröße`);
   }
+  const pages = hunt.animals.filter((a) => a.photo).map((a) => a.photo.page);
+  assert.equal(new Set(pages).size, pages.length, 'jedes Tier hat ein eigenes Foto');
 });

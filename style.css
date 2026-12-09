@@ -570,3 +570,5 @@ dialog.sheet::backdrop { background: rgba(18, 13, 34, .6); animation: fade .2s; 
 .li button.main { text-align: left; }
 a.btn { text-decoration: none; }
 .nw { white-space: nowrap; }
+.note.hunt-rules { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); color: var(--text-2); font-size: 14px; }
+.note.hunt-rules b { color: var(--text); }
