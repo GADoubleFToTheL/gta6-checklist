@@ -1672,7 +1672,7 @@ function showAnimal(a) {
         inCur && h('button', { class: `btn ${got ? '' : 'btn-primary'}`, onclick: () => { toggleDeckAnimal(cur, a); showAnimal(a); } },
           icon(got ? 'rotate-ccw' : 'check', 18), got ? 'Doch nicht abgegeben' : `Für Jagdset ${cur.n} abgegeben`),
         link && h('a', { class: 'btn', href: link, target: '_blank', rel: 'noopener noreferrer' }, icon('external-link', 18), 'So sieht es im Spiel aus')),
-      a.photo && !a.photo.exact && h('p', { class: 'photo-hint' }, 'Das Foto zeigt das echte Vorbild. Im Spiel sieht das Tier anders aus – siehe „So erkennst du es“.'),
+      a.photo && !a.photo.exact && h('p', { class: 'photo-hint' }, 'Das Foto zeigt ein echtes Tier als Vorbild. Im Spiel sieht es etwas anders aus – siehe „So erkennst du es“.'),
       a.sources?.length > 0 && h('div', { class: 'sources' }, 'Quellen: ', a.sources.map((src, i) => {
         const u = safeHttpsUrl(src);
         return u ? [i ? ', ' : '', h('a', { href: u, target: '_blank', rel: 'noopener noreferrer' }, new URL(u).hostname.replace(/^www\./, ''))] : null;
