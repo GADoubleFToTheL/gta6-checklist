@@ -424,7 +424,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Piebald_White_Tailed_Deer_in_the_Trees_(51841460000).jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: ein gescheckter Weißwedelhirsch – große weiße Flecken im braunen Fell.",
+    "caption": "Echtes Vorbild: ein gescheckter Weißwedelhirsch, hier ohne Geweih – der Bock im Spiel hat dieselben weißen Flecken plus Geweih.",
     "src": "img/animals/piebald-whitetail-buck.webp",
     "thumb": "img/animals/piebald-whitetail-buck-s.webp",
     "w": 960,
@@ -590,8 +590,8 @@
    ],
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Wild_hog_(6887959199).jpg",
-    "exact": true,
-    "caption": "Echtes Vorbild: geflecktes Wildschwein aus Florida – im Spiel heller, grau-weiß",
+    "exact": false,
+    "caption": "Ähnliches Vorbild: ein geflecktes Wildschwein-Ferkel – im Spiel ist das Fell heller, grau-weiß mit großen dunklen Flecken.",
     "src": "img/animals/spotted-wild-boar.webp",
     "thumb": "img/animals/spotted-wild-boar-s.webp",
     "w": 960,
@@ -926,7 +926,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Melanistic_leopard_at_Tadoba.jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: Schwarzer Leopard – im Spiel ein dunkler Puma mit Flecken",
+    "caption": "Ähnliches Vorbild: ein schwarzer Leopard – im Spiel ist es ein fast schwarzer Puma, schlanker und mit langem Schwanz.",
     "src": "img/animals/leonida-black-panther.webp",
     "thumb": "img/animals/leonida-black-panther-s.webp",
     "w": 960,
@@ -1900,7 +1900,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Coypus.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Nutria – wie eine riesige Ratte mit orangen Schneidezähnen und langen Schnurrhaaren.",
+    "caption": "Echtes Vorbild: Nutria – wie eine riesige Ratte mit langen weißen Schnurrhaaren.",
     "src": "img/animals/nutria.webp",
     "thumb": "img/animals/nutria-s.webp",
     "w": 960,
@@ -2573,7 +2573,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Jacar%C3%A9-do-pantanal_Albino_(11776522496).jpg",
     "exact": false,
-    "caption": "Echtes Vorbild: ein Albino-Kaiman aus Südamerika – im Spiel fast weiß mit hellen Augen.",
+    "caption": "Ähnliches Vorbild: ein Albino-Yacarékaiman, naher Verwandter des Brillenkaimans – im Spiel fast weiß mit hellen Augen.",
     "src": "img/animals/albino-spectacled-caiman.webp",
     "thumb": "img/animals/albino-spectacled-caiman-s.webp",
     "w": 960,
@@ -2786,7 +2786,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Adult_Crotalus_adamanteus.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Diamant-Klapperschlange – helle Rauten auf dem Rücken und eine Rassel am Schwanz.",
+    "caption": "Echtes Vorbild: Diamant-Klapperschlange – dunkle, hell umrandete Rauten und eine Rassel am Schwanzende.",
     "src": "img/animals/eastern-diamondback-rattlesnake.webp",
     "thumb": "img/animals/eastern-diamondback-rattlesnake-s.webp",
     "w": 960,
@@ -3114,7 +3114,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Snapping_Turtle_Heinz.png",
     "exact": true,
-    "caption": "Echtes Vorbild: Schnappschildkröte – großer Kopf, kräftiger Hakenschnabel und gezackter Schwanz.",
+    "caption": "Echtes Vorbild: Schnappschildkröte – riesiger Kopf, kräftiger Hakenschnabel und dicke, schuppige Beine.",
     "src": "img/animals/snapping-turtle.webp",
     "thumb": "img/animals/snapping-turtle-s.webp",
     "w": 960,
@@ -3276,7 +3276,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_Fern_Forest_small.JPG",
     "exact": true,
-    "caption": "Echtes Vorbild: Grüner Leguan – Stachelkamm, runde Wangenschuppe und geringelter Schwanz.",
+    "caption": "Echtes Vorbild: Grüner Leguan – Stachelkamm auf dem Rücken und große runde Schuppe an der Wange.",
     "src": "img/animals/green-iguana.webp",
     "thumb": "img/animals/green-iguana-s.webp",
     "w": 960,
@@ -3438,8 +3438,8 @@
    ],
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Iguana_iguana,_with_blue_and_red_coloration.jpg",
-    "exact": true,
-    "caption": "Echtes Vorbild: ein rot-orange gefärbter Grüner Leguan – im Spiel noch kräftiger rot.",
+    "exact": false,
+    "caption": "Echtes Vorbild: ein orange gefärbter Grüner Leguan – im Spiel ist er am ganzen Körper kräftig rot.",
     "src": "img/animals/super-red-iguana.webp",
     "thumb": "img/animals/super-red-iguana-s.webp",
     "w": 960,
@@ -3659,7 +3659,7 @@
    "photo": {
     "page": "https://commons.wikimedia.org/wiki/File:Meleagris_gallopavo_osceola_465757120.jpg",
     "exact": true,
-    "caption": "Echtes Vorbild: Florida-Truthahn – dunkles, schillerndes Gefieder und nackter rot-blauer Kopf.",
+    "caption": "Echtes Vorbild: Florida-Truthahn – dunkel schimmerndes Gefieder, nackter roter Kopf und Federbart an der Brust.",
     "src": "img/animals/leonida-wild-turkey.webp",
     "thumb": "img/animals/leonida-wild-turkey-s.webp",
     "w": 960,
